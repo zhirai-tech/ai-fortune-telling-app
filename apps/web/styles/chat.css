@@ -1,0 +1,221 @@
+.chat-page {
+  width: min(520px, 100%);
+  height: 100dvh;
+  min-height: 100dvh;
+  padding-bottom: calc(202px + env(safe-area-inset-bottom));
+  display: flex;
+  flex-direction: column;
+}
+.chat-head {
+  position: relative;
+  flex: 0 0 auto;
+  text-align: center;
+  padding: 19px 2px 7px;
+}
+.chat-new {
+  position: absolute;
+  top: 23px;
+  right: 0;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(19, 27, 41, 0.72);
+  color: var(--muted);
+  padding: 5px 10px;
+  font-family: inherit;
+  font-size: 11px;
+}
+.chat-new:disabled {
+  opacity: 0.45;
+}
+.chat-head h1 {
+  font-family: var(--serif);
+  font-size: 34px;
+  line-height: 1.2;
+  letter-spacing: 0.08em;
+}
+.chat-head .eyebrow {
+  color: var(--faint);
+  font-size: 11px;
+  margin-top: 2px;
+  letter-spacing: 0.06em;
+}
+.chat-main {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+}
+.method-chips {
+  flex: 0 0 auto;
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 6px;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  -webkit-overflow-scrolling: touch;
+  padding: 4px 0 8px;
+  scrollbar-width: none;
+}
+.method-chips::-webkit-scrollbar {
+  display: none;
+}
+.method-chips::-webkit-scrollbar {
+  display: none;
+}
+.chip {
+  flex: 0 0 auto;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(19, 27, 41, 0.78);
+  color: var(--muted);
+  padding: 5px 10px;
+  font-size: 11.5px;
+}
+.chip.active {
+  color: #1b1308;
+  background: linear-gradient(160deg, #d9bb86, #b99559);
+  border-color: transparent;
+  font-weight: 700;
+}
+.chat-messages {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 10px 0 20px;
+  scrollbar-width: none;
+}
+.chat-messages::-webkit-scrollbar {
+  display: none;
+}
+.msg {
+  max-width: 86%;
+  border-radius: 15px;
+  padding: 10px 13px;
+  font-size: 15px;
+  line-height: 1.75;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+.msg.user {
+  align-self: flex-end;
+  background: linear-gradient(160deg, #c7a36b, #b0874d);
+  color: #1b1308;
+  border-bottom-right-radius: 5px;
+}
+.msg.assistant {
+  align-self: flex-start;
+  background: rgba(24, 35, 52, 0.88);
+  border: 1px solid var(--line-soft);
+  color: var(--text);
+  border-bottom-left-radius: 5px;
+}
+.msg.pending {
+  color: var(--muted);
+}
+.msg.error {
+  align-self: flex-start;
+  color: var(--red);
+  border: 1px solid rgba(233, 154, 154, 0.3);
+  background: rgba(80, 25, 25, 0.18);
+}
+.chat-composer {
+  position: fixed;
+  z-index: 70;
+  left: 50%;
+  bottom: calc(108px + env(safe-area-inset-bottom));
+  transform: translateX(-50%);
+  display: flex;
+  align-items: flex-end;
+  gap: 7px;
+  width: min(492px, calc(100% - 28px));
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: rgba(10, 16, 26, 0.97);
+  padding: 8px;
+  backdrop-filter: blur(12px);
+}
+.chat-composer textarea {
+  flex: 1;
+  min-height: 48px;
+  max-height: 120px;
+  resize: none;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--text);
+  font-size: 16px;
+  line-height: 1.5;
+  padding: 8px 5px;
+}
+.chat-composer textarea::placeholder {
+  color: var(--faint);
+}
+.composer-icon {
+  flex: 0 0 auto;
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--muted);
+}
+.composer-icon svg {
+  width: 20px;
+  height: 20px;
+}
+.composer-icon.send {
+  background: linear-gradient(160deg, #d9bb86, #b99559);
+  border-color: transparent;
+  color: #1b1308;
+}
+.composer-icon:disabled {
+  opacity: 0.35;
+}
+@media (max-width: 360px) {
+  .chat-composer {
+    width: calc(100% - 20px);
+  }
+  .chat-composer textarea {
+    font-size: 15px;
+  }
+}
+
+.msg-agent {
+  display: block;
+  color: var(--gold-light);
+  font-size: 10px;
+  letter-spacing: 0.05em;
+  margin-bottom: 3px;
+}
+.msg-body {
+  display: block;
+}
+
+.chat-capability-note {
+  color: var(--faint);
+  font-size: 11px;
+  line-height: 1.65;
+  margin: 2px 0 6px;
+}
+.chip[title] {
+  cursor: help;
+}
+
+.chip:disabled {
+  opacity: 0.38;
+  cursor: not-allowed;
+}
+
+.msg-link {
+  display: inline-block;
+  margin-top: 7px;
+  color: var(--gold-light);
+  font-size: 12px;
+  text-decoration: underline;
+}

@@ -1,0 +1,47 @@
+.library-page {
+  padding-bottom: calc(96px + env(safe-area-inset-bottom));
+}
+.settings-group {
+  margin-top: 4px;
+  padding: 0 14px;
+}
+.setting-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line-soft);
+  font-size: 14px;
+}
+.setting-row:last-child {
+  border-bottom: 0;
+}
+.setting-row strong {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 500;
+}
+.setting-action {
+  display: block;
+  width: 100%;
+  text-align: left;
+  border: 0;
+  border-bottom: 1px solid var(--line-soft);
+  background: transparent;
+  color: var(--text);
+  padding: 14px 0;
+  font-size: 14px;
+}
+.setting-action:last-child {
+  border-bottom: 0;
+}
+.setting-action.danger {
+  color: var(--red);
+}
+.settings-note {
+  color: var(--faint);
+  font-size: 11px;
+  text-align: center;
+  margin-top: 18px;
+}

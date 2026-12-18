@@ -1,0 +1,163 @@
+{
+  "apiBase": "<redacted>",
+  "checks": [
+    {
+      "name": "health 200",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "health dataset",
+      "pass": true,
+      "detail": {
+        "ok": true,
+        "status": "ok",
+        "service": "yijing-agent",
+        "version": "0.1.0",
+        "stage": "stage-2c",
+        "datasetVersion": "1.0.0",
+        "interpretationAvailable": true
+      }
+    },
+    {
+      "name": "interpretation configured",
+      "pass": true,
+      "detail": {
+        "ok": true,
+        "status": "ok",
+        "service": "yijing-agent",
+        "version": "0.1.0",
+        "stage": "stage-2c",
+        "datasetVersion": "1.0.0",
+        "interpretationAvailable": true
+      }
+    },
+    {
+      "name": "cast 200",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "cast all-yin primary",
+      "pass": true,
+      "detail": {
+        "id": 2,
+        "binary": "000000"
+      }
+    },
+    {
+      "name": "cast all-yin relating",
+      "pass": true,
+      "detail": {
+        "id": 1,
+        "binary": "111111"
+      }
+    },
+    {
+      "name": "cast all-yin changing",
+      "pass": true,
+      "detail": [1, 2, 3, 4, 5, 6]
+    },
+    {
+      "name": "random 200",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "random 18 faces",
+      "pass": true,
+      "detail": {
+        "throws": [
+          ["back", "back", "back"],
+          ["front", "front", "back"],
+          ["front", "front", "front"],
+          ["front", "front", "back"],
+          ["front", "back", "front"],
+          ["back", "back", "front"]
+        ]
+      }
+    },
+    {
+      "name": "random deterministic replay",
+      "pass": true,
+      "detail": {
+        "status": 200
+      }
+    },
+    {
+      "name": "hexagram 200",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "hexagram name/binary",
+      "pass": true,
+      "detail": {
+        "id": 1,
+        "name": "乾为天",
+        "binary": "111111"
+      }
+    },
+    {
+      "name": "line 200",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "missing wenyan explicit",
+      "pass": true,
+      "detail": {
+        "datasetVersion": "1.0.0",
+        "hexagramId": 3,
+        "hexagramName": "水雷屯",
+        "language": "zh",
+        "contentType": "wenyan",
+        "position": null,
+        "available": false,
+        "text": null,
+        "verificationStatus": "PARTIALLY_VERIFIED",
+        "sources": [
+          {
+            "id": "legacy:iching64.zh.extras.json",
+            "label": "Legacy backup: iching64.zh.extras.json",
+            "reference": "sealed legacy backup, SHA-256 8ddeeea051526c080fa34a0770a8758259f0f89646fc79197523148d589f040e",
+            "license": "unknown"
+          },
+          {
+            "id": "ctext",
+            "label": "Chinese Text Project reference",
+            "reference": "https://ctext.org/book-of-changes/",
+            "license": "public-domain classical text reference"
+          }
+        ],
+        "revisionInfo": []
+      }
+    },
+    {
+      "name": "name query",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "ambiguous name 409",
+      "pass": true,
+      "detail": 409
+    },
+    {
+      "name": "invalid id 400",
+      "pass": true,
+      "detail": 400
+    },
+    {
+      "name": "invalid line 400",
+      "pass": true,
+      "detail": 400
+    },
+    {
+      "name": "unknown 404",
+      "pass": true,
+      "detail": 404
+    }
+  ],
+  "pass": true
+}

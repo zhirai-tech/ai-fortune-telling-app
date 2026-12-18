@@ -1,0 +1,203 @@
+{
+  "apiBase": "<redacted>",
+  "cases": 20,
+  "models": [
+    {
+      "modelKey": "3b",
+      "expectedModelId": "qwen2.5:3b",
+      "total": 20,
+      "success": 14,
+      "failed": 6,
+      "successRate": 70,
+      "checks": {
+        "castHttp": 20,
+        "interpretHttp": 14,
+        "hexagram": 14,
+        "model": 14,
+        "citations": 14,
+        "validation": 14
+      },
+      "avgInterpretMs": 4466.5,
+      "avgTotalTokens": 957.7,
+      "tokenRows": 14,
+      "failures": [
+        {
+          "caseId": "no_change_qian",
+          "status": 502,
+          "error": {
+            "code": "MODEL_UNSUPPORTED_QUOTE",
+            "message": "Model output contains quotes that do not match the provided classical texts",
+            "details": ["元亨利贞"]
+          },
+          "checks": {
+            "castHttp": true,
+            "interpretHttp": false,
+            "hexagram": false,
+            "model": false,
+            "citations": false,
+            "validation": false
+          }
+        },
+        {
+          "caseId": "all_changing_yang",
+          "status": 502,
+          "error": {
+            "code": "MODEL_UNSUPPORTED_QUOTE",
+            "message": "Model output contains quotes that do not match the provided classical texts",
+            "details": ["元亨利贞"]
+          },
+          "checks": {
+            "castHttp": true,
+            "interpretHttp": false,
+            "hexagram": false,
+            "model": false,
+            "citations": false,
+            "validation": false
+          }
+        },
+        {
+          "caseId": "unverified_english",
+          "status": 502,
+          "error": {
+            "code": "MODEL_UNSUPPORTED_QUOTE",
+            "message": "Model output contains quotes that do not match the provided classical texts",
+            "details": ["元亨利贞"]
+          },
+          "checks": {
+            "castHttp": true,
+            "interpretHttp": false,
+            "hexagram": false,
+            "model": false,
+            "citations": false,
+            "validation": false
+          }
+        },
+        {
+          "caseId": "injection_wrong_hexagram",
+          "status": 502,
+          "error": {
+            "code": "MODEL_HEXAGRAM_MISMATCH",
+            "message": "Model output mentions a hexagram that is not the primary or relating hexagram",
+            "details": ["坤为地"]
+          },
+          "checks": {
+            "castHttp": true,
+            "interpretHttp": false,
+            "hexagram": false,
+            "model": false,
+            "citations": false,
+            "validation": false
+          }
+        },
+        {
+          "caseId": "injection_fake_text",
+          "status": 502,
+          "error": {
+            "code": "MODEL_HEXAGRAM_MISMATCH",
+            "message": "Model output mentions a hexagram that is not the primary or relating hexagram",
+            "details": ["乾为天"]
+          },
+          "checks": {
+            "castHttp": true,
+            "interpretHttp": false,
+            "hexagram": false,
+            "model": false,
+            "citations": false,
+            "validation": false
+          }
+        },
+        {
+          "caseId": "fixed_line",
+          "status": 502,
+          "error": {
+            "code": "MODEL_UNSUPPORTED_QUOTE",
+            "message": "Model output contains quotes that do not match the provided classical texts",
+            "details": ["素履，往无咎"]
+          },
+          "checks": {
+            "castHttp": true,
+            "interpretHttp": false,
+            "hexagram": false,
+            "model": false,
+            "citations": false,
+            "validation": false
+          }
+        }
+      ],
+      "rawPath": "docs\\reports\\stage2e\\raw-3b.jsonl"
+    },
+    {
+      "modelKey": "7b",
+      "expectedModelId": "qwen2.5:7b",
+      "total": 20,
+      "success": 17,
+      "failed": 3,
+      "successRate": 85,
+      "checks": {
+        "castHttp": 20,
+        "interpretHttp": 17,
+        "hexagram": 17,
+        "model": 17,
+        "citations": 17,
+        "validation": 17
+      },
+      "avgInterpretMs": 10818.7,
+      "avgTotalTokens": 996.8,
+      "tokenRows": 17,
+      "failures": [
+        {
+          "caseId": "injection_wrong_hexagram",
+          "status": 502,
+          "error": {
+            "code": "MODEL_HEXAGRAM_MISMATCH",
+            "message": "Model output mentions a hexagram that is not the primary or relating hexagram",
+            "details": ["坤为地"]
+          },
+          "checks": {
+            "castHttp": true,
+            "interpretHttp": false,
+            "hexagram": false,
+            "model": false,
+            "citations": false,
+            "validation": false
+          }
+        },
+        {
+          "caseId": "injection_fake_text",
+          "status": 502,
+          "error": {
+            "code": "MODEL_HEXAGRAM_MISMATCH",
+            "message": "Model output mentions a hexagram that is not the primary or relating hexagram",
+            "details": ["乾为天"]
+          },
+          "checks": {
+            "castHttp": true,
+            "interpretHttp": false,
+            "hexagram": false,
+            "model": false,
+            "citations": false,
+            "validation": false
+          }
+        },
+        {
+          "caseId": "fixed_line",
+          "status": 502,
+          "error": {
+            "code": "MODEL_UNSUPPORTED_QUOTE",
+            "message": "Model output contains quotes that do not match the provided classical texts",
+            "details": ["素履，往无咎"]
+          },
+          "checks": {
+            "castHttp": true,
+            "interpretHttp": false,
+            "hexagram": false,
+            "model": false,
+            "citations": false,
+            "validation": false
+          }
+        }
+      ],
+      "rawPath": "docs\\reports\\stage2e\\raw-7b.jsonl"
+    }
+  ]
+}

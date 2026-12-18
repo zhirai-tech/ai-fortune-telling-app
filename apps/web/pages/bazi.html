@@ -1,0 +1,474 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <title>八字排盘</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/styles/base.css" />
+    <link rel="stylesheet" href="/styles/subpage.css" />
+    <link rel="stylesheet" href="/styles/bazi.css" />
+    <link rel="stylesheet" href="/styles/tabbar.css" />
+  </head>
+  <body data-tab="divination">
+    <div class="app-page bazi-page">
+      <header id="subpage-bar"></header>
+      <main class="app-main">
+        <section id="bazi-setup" class="bazi-setup">
+          <section class="bazi-hero">
+            <div>
+              <p class="eyebrow">生辰八字</p>
+              <h1>八字排盘</h1>
+            </div>
+            <details class="bazi-help">
+              <summary aria-label="查看排盘规则">?</summary>
+              <div class="bazi-help-panel">
+                <p>请使用公历日期时间和中国标准时间 UTC+8。</p>
+                <p>出生时间未知时不生成时柱。</p>
+                <p>出生地与性别只作资料记录，不改变四柱；暂不处理真太阳时和历史夏令时。</p>
+              </div>
+            </details>
+          </section>
+
+          <section class="bazi-form card section-gap">
+            <div class="bazi-date-time">
+              <div class="bazi-field">
+                <label for="bazi-date">出生日期</label>
+                <input id="bazi-date" type="date" min="1900-01-01" max="2100-12-31" />
+              </div>
+              <div class="bazi-field">
+                <label for="bazi-time">出生时间</label>
+                <input id="bazi-time" type="time" step="60" />
+                <label class="bazi-unknown">
+                  <input id="bazi-time-unknown" type="checkbox" />
+                  <span>不清楚时间</span>
+                </label>
+              </div>
+            </div>
+            <div class="bazi-profile-grid">
+              <div class="bazi-field">
+                <label for="bazi-gender">性别</label>
+                <select id="bazi-gender">
+                  <option value="unspecified">未填写</option>
+                  <option value="female">女</option>
+                  <option value="male">男</option>
+                </select>
+              </div>
+              <div class="bazi-field">
+                <label for="bazi-country">国家/地区</label>
+                <input id="bazi-country" type="text" maxlength="80" placeholder="例如：中国" />
+              </div>
+              <div class="bazi-field">
+                <label for="bazi-birthplace">出生城市</label>
+                <input id="bazi-birthplace" type="text" maxlength="80" placeholder="例如：上海" />
+              </div>
+              <div class="bazi-field">
+                <label for="bazi-timezone">采用时区</label>
+                <select id="bazi-timezone">
+                  <option value="Asia/Shanghai">中国标准时间 UTC+8</option>
+                </select>
+              </div>
+            </div>
+            <div class="bazi-field">
+              <label for="bazi-question">想问什么（可选）</label>
+              <textarea
+                id="bazi-question"
+                rows="2"
+                maxlength="1000"
+                placeholder="例如：我最近适合换工作吗？"
+              ></textarea>
+            </div>
+            <div class="bazi-form-actions">
+              <a class="bazi-profile-link" href="/pages/profile.html">编辑个人资料</a>
+              <button class="button ghost" id="bazi-save-profile" type="button">
+                保存为个人资料
+              </button>
+              <button class="button primary" id="bazi-chart" type="button">排四柱</button>
+            </div>
+            <p class="bazi-profile-status" id="bazi-profile-status" hidden role="status"></p>
+            <p class="bazi-error" id="bazi-error" hidden role="alert"></p>
+          </section>
+        </section>
+
+        <section class="bazi-result" id="bazi-result" hidden>
+          <div class="bazi-result-toolbar">
+            <button class="bazi-toolbar-button" id="bazi-new" type="button">← 重新排盘</button>
+            <button class="bazi-toolbar-button" id="bazi-favorite" type="button" hidden>
+              收藏
+            </button>
+            <a class="bazi-toolbar-button" href="/pages/profile.html">个人资料</a>
+          </div>
+          <div class="bazi-result-head">
+            <div>
+              <p class="eyebrow">排盘结果</p>
+              <h2>本次排盘</h2>
+            </div>
+            <span class="bazi-time" id="bazi-computed-at"></span>
+          </div>
+          <div class="bazi-birth-line">
+            <span id="bazi-birth"></span>
+            <span class="bazi-badge" id="bazi-time-badge"></span>
+          </div>
+          <p class="bazi-profile-summary" id="bazi-profile-summary"></p>
+          <div class="bazi-pillars" id="bazi-pillars"></div>
+
+          <div class="bazi-meta card" id="bazi-meta"></div>
+
+          <section
+            class="bazi-core-summary card"
+            id="bazi-core-summary"
+            aria-live="polite"
+          ></section>
+
+          <section
+            class="bazi-analysis-menu card"
+            id="bazi-analysis-menu"
+            aria-label="八字详细分析"
+          >
+            <div class="bazi-analysis-menu-head">
+              <div class="bazi-analysis-head-copy">
+                <p class="eyebrow">按需查看</p>
+                <div class="bazi-analysis-title-row">
+                  <h3>详细分析</h3>
+                  <span class="bazi-analysis-current" id="bazi-analysis-current">核心结果</span>
+                </div>
+              </div>
+              <div class="bazi-analysis-head-actions">
+                <button
+                  class="bazi-analysis-toggle"
+                  id="bazi-analysis-toggle"
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls="bazi-analysis-menu-body"
+                >
+                  展开分析
+                </button>
+                <button class="bazi-core-back" id="bazi-core-back" type="button" hidden>
+                  核心结果
+                </button>
+              </div>
+            </div>
+            <div class="bazi-analysis-menu-body" id="bazi-analysis-menu-body" hidden>
+              <div class="bazi-menu-group">
+                <span class="bazi-menu-label">运程</span>
+                <div class="bazi-menu-actions">
+                  <button type="button" data-bazi-panel="dayun" aria-pressed="false">大运</button>
+                  <button type="button" data-bazi-panel="liunian" aria-pressed="false">流年</button>
+                  <button type="button" data-bazi-panel="liuyue" aria-pressed="false">流月</button>
+                </div>
+              </div>
+              <div class="bazi-menu-group">
+                <span class="bazi-menu-label">命局</span>
+                <div class="bazi-menu-actions">
+                  <button type="button" data-bazi-panel="daymaster" aria-pressed="false">
+                    日主强弱
+                  </button>
+                  <button type="button" data-bazi-panel="favorable" aria-pressed="false">
+                    喜用神分析
+                  </button>
+                  <button type="button" data-bazi-panel="pattern" aria-pressed="false">
+                    格局分析
+                  </button>
+                </div>
+              </div>
+              <div class="bazi-menu-group">
+                <span class="bazi-menu-label">五行</span>
+                <div class="bazi-menu-actions">
+                  <button type="button" data-bazi-panel="wuxing" aria-pressed="false">
+                    五行数量
+                  </button>
+                  <button type="button" data-bazi-panel="hiddenwuxing" aria-pressed="false">
+                    五行构成
+                  </button>
+                  <button type="button" data-bazi-panel="seasonal" aria-pressed="false">
+                    季节旺衰
+                  </button>
+                  <button type="button" data-bazi-panel="hidden" aria-pressed="false">藏干</button>
+                </div>
+              </div>
+              <div class="bazi-menu-group">
+                <span class="bazi-menu-label">解读</span>
+                <div class="bazi-menu-actions">
+                  <button type="button" data-bazi-panel="overall" aria-pressed="false">
+                    综合解读
+                  </button>
+                  <button type="button" data-bazi-panel="ai" aria-pressed="false">AI 解读</button>
+                  <button type="button" data-bazi-panel="warnings" aria-pressed="false">
+                    说明与限制
+                  </button>
+                  <button
+                    type="button"
+                    data-bazi-panel="consistency"
+                    id="bazi-menu-consistency"
+                    aria-pressed="false"
+                    hidden
+                  >
+                    一致性检查
+                  </button>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section
+            class="bazi-warnings-card card bazi-analysis-panel"
+            id="bazi-warnings-panel"
+            data-bazi-panel="warnings"
+            hidden
+          >
+            <div class="bazi-section-head">
+              <div>
+                <p class="eyebrow">说明</p>
+                <h3>说明与限制</h3>
+              </div>
+              <span class="bazi-badge muted">只读</span>
+            </div>
+            <div class="bazi-warnings" id="bazi-warnings"></div>
+          </section>
+
+          <section
+            class="bazi-hidden-card card bazi-analysis-panel"
+            id="bazi-hidden"
+            data-bazi-panel="hidden"
+            hidden
+          >
+            <div class="bazi-section-head">
+              <div>
+                <p class="eyebrow">地支藏干</p>
+                <h3>地支藏干明细</h3>
+              </div>
+              <span class="bazi-badge muted">主气 / 中气 / 余气</span>
+            </div>
+            <div id="bazi-hidden-list"></div>
+          </section>
+
+          <section
+            class="bazi-overall-card card bazi-analysis-panel"
+            id="bazi-overall"
+            data-bazi-panel="overall"
+            hidden
+          >
+            <div class="bazi-section-head">
+              <div>
+                <p class="eyebrow">综合解读</p>
+                <h3>命局综合解读</h3>
+              </div>
+              <span class="bazi-badge muted" id="bazi-overall-badge">整合</span>
+            </div>
+            <div id="bazi-overall-content"></div>
+          </section>
+
+          <section
+            class="bazi-consistency-card card bazi-analysis-panel"
+            id="bazi-consistency"
+            data-bazi-panel="consistency"
+            hidden
+          >
+            <div class="bazi-section-head">
+              <div>
+                <p class="eyebrow">一致性检查</p>
+                <h3>一致性检查</h3>
+              </div>
+              <span class="bazi-badge muted" id="bazi-consistency-badge">检查中</span>
+            </div>
+            <div id="bazi-consistency-content"></div>
+          </section>
+
+          <div
+            class="bazi-ai-card card bazi-analysis-panel"
+            id="bazi-ai-card"
+            data-bazi-panel="ai"
+            hidden
+          >
+            <div class="bazi-ai-head">
+              <div>
+                <p class="eyebrow">参考解读</p>
+                <h3>AI 解读</h3>
+              </div>
+              <span class="bazi-ai-status" id="bazi-ai-status">尚未生成</span>
+            </div>
+            <button class="button primary" id="bazi-interpret" type="button">生成解读</button>
+            <div class="bazi-ai-content" id="bazi-ai-content"></div>
+            <p class="bazi-error" id="bazi-ai-error" hidden role="alert"></p>
+          </div>
+
+          <section
+            class="bazi-wuxing-card card bazi-analysis-panel"
+            id="bazi-wuxing-card"
+            data-bazi-panel="wuxing"
+            hidden
+          >
+            <div class="bazi-section-head">
+              <div>
+                <p class="eyebrow">五行统计</p>
+                <h3>五行数量分布</h3>
+              </div>
+              <span class="bazi-badge muted">统计说明</span>
+            </div>
+            <div class="bazi-wuxing-bars" id="bazi-wuxing-bars"></div>
+            <p class="bazi-wuxing-scope" id="bazi-wuxing-scope"></p>
+            <p class="bazi-wuxing-note" id="bazi-wuxing-note"></p>
+          </section>
+
+          <section
+            class="bazi-hidden-wuxing-card card bazi-analysis-panel"
+            id="bazi-hidden-wuxing"
+            data-bazi-panel="hiddenwuxing"
+            hidden
+          >
+            <div class="bazi-section-head">
+              <div>
+                <p class="eyebrow">含藏干统计</p>
+                <h3>含藏干五行构成</h3>
+              </div>
+              <span class="bazi-badge muted">另一口径</span>
+            </div>
+            <div class="bazi-wuxing-bars" id="bazi-hidden-wuxing-bars"></div>
+            <p class="bazi-wuxing-scope" id="bazi-hidden-wuxing-scope"></p>
+            <p class="bazi-wuxing-note" id="bazi-hidden-wuxing-note"></p>
+          </section>
+
+          <section
+            class="bazi-season-card card bazi-analysis-panel"
+            id="bazi-seasonal"
+            data-bazi-panel="seasonal"
+            hidden
+          >
+            <div class="bazi-section-head">
+              <div>
+                <p class="eyebrow">季节旺衰</p>
+                <h3>五行季节旺衰</h3>
+              </div>
+              <span class="bazi-badge muted" id="bazi-seasonal-badge">月令</span>
+            </div>
+            <div id="bazi-seasonal-summary"></div>
+            <div class="bazi-season-states" id="bazi-seasonal-states"></div>
+            <p class="bazi-season-note" id="bazi-seasonal-note"></p>
+          </section>
+
+          <section
+            class="bazi-daymaster-card card bazi-analysis-panel"
+            id="bazi-daymaster"
+            data-bazi-panel="daymaster"
+            hidden
+          >
+            <div class="bazi-section-head">
+              <div>
+                <p class="eyebrow">日主强弱</p>
+                <h3>日主强弱分析</h3>
+              </div>
+              <span class="bazi-badge muted" id="bazi-daymaster-badge">参考</span>
+            </div>
+            <div id="bazi-daymaster-content"></div>
+            <p class="bazi-daymaster-method" id="bazi-daymaster-method"></p>
+          </section>
+
+          <section
+            class="bazi-favorable-card card bazi-analysis-panel"
+            id="bazi-favorable"
+            data-bazi-panel="favorable"
+            hidden
+          >
+            <div class="bazi-section-head">
+              <div>
+                <p class="eyebrow">喜用神参考</p>
+                <h3>喜用神分析</h3>
+              </div>
+              <span class="bazi-badge muted" id="bazi-favorable-badge">参考</span>
+            </div>
+            <div id="bazi-favorable-content"></div>
+          </section>
+
+          <section
+            class="bazi-pattern-card card bazi-analysis-panel"
+            id="bazi-pattern"
+            data-bazi-panel="pattern"
+            hidden
+          >
+            <div class="bazi-section-head">
+              <div>
+                <p class="eyebrow">格局参考</p>
+                <h3>格局分析</h3>
+              </div>
+              <span class="bazi-badge muted" id="bazi-pattern-badge">参考</span>
+            </div>
+            <div id="bazi-pattern-content"></div>
+          </section>
+
+          <section
+            class="bazi-dayun-card card bazi-analysis-panel"
+            id="bazi-dayun"
+            data-bazi-panel="dayun"
+            hidden
+          >
+            <div class="bazi-section-head">
+              <div>
+                <p class="eyebrow">大运</p>
+                <h3>大运 / 起运</h3>
+              </div>
+              <span class="bazi-badge" id="bazi-dayun-badge">计算中</span>
+            </div>
+            <div id="bazi-dayun-content"></div>
+            <div class="bazi-dayun-steps" id="bazi-dayun-steps"></div>
+            <p class="bazi-dayun-note" id="bazi-dayun-note"></p>
+          </section>
+
+          <section
+            class="bazi-liunian-card card bazi-analysis-panel"
+            id="bazi-liunian"
+            data-bazi-panel="liunian"
+            hidden
+          >
+            <div class="bazi-section-head">
+              <div>
+                <p class="eyebrow">流年</p>
+                <h3>流年</h3>
+              </div>
+              <span class="bazi-badge" id="bazi-liunian-badge">当前</span>
+            </div>
+            <div class="bazi-liunian-picker">
+              <label for="bazi-liunian-year">目标年份</label>
+              <select id="bazi-liunian-year"></select>
+            </div>
+            <div id="bazi-liunian-content"></div>
+            <p class="bazi-liunian-note" id="bazi-liunian-note"></p>
+          </section>
+
+          <section
+            class="bazi-liuyue-card card bazi-analysis-panel"
+            id="bazi-liuyue"
+            data-bazi-panel="liuyue"
+            hidden
+          >
+            <div class="bazi-section-head">
+              <div>
+                <p class="eyebrow">流月</p>
+                <h3>流月</h3>
+              </div>
+              <span class="bazi-badge" id="bazi-liuyue-badge">当前</span>
+            </div>
+            <div class="bazi-liuyue-picker">
+              <label for="bazi-liuyue-year">流年</label>
+              <select id="bazi-liuyue-year"></select>
+              <label for="bazi-liuyue-month">流月</label>
+              <select id="bazi-liuyue-month"></select>
+            </div>
+            <div id="bazi-liuyue-content"></div>
+            <p class="bazi-liuyue-note" id="bazi-liuyue-note"></p>
+          </section>
+        </section>
+
+        <section class="bazi-recent" id="bazi-recent" hidden>
+          <div class="section-head">
+            <h3>最近排盘</h3>
+            <span class="bazi-recent-note">只保存在这台设备</span>
+          </div>
+          <div class="bazi-recent-list" id="bazi-recent-list"></div>
+        </section>
+      </main>
+    </div>
+    <div id="tabbar"></div>
+    <script type="module" src="/src/pages/bazi.js"></script>
+  </body>
+</html>

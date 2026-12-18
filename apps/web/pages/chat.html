@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <title>灵语问答</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/styles/base.css" />
+    <link rel="stylesheet" href="/styles/tabbar.css" />
+    <link rel="stylesheet" href="/styles/chat.css" />
+  </head>
+  <body data-tab="chat">
+    <div class="app-page chat-page">
+      <header class="chat-head">
+        <h1>灵语问答</h1>
+        <p class="eyebrow">知命 · 对话</p>
+        <button class="chat-new" id="chat-new" type="button">新对话</button>
+      </header>
+
+      <main class="app-main chat-main">
+        <div class="method-chips" id="chat-methods" aria-label="对话方式">
+          <button type="button" class="chip" data-method="iching">易经运势</button>
+          <button type="button" class="chip" data-method="tarot">塔罗占卜</button>
+          <button type="button" class="chip" data-method="astrology">星座运势</button>
+          <button type="button" class="chip" data-method="bazi">八字命理</button>
+          <button type="button" class="chip" data-method="ziwei">紫微斗数</button>
+          <button type="button" class="chip" data-method="qimen">奇门遁甲</button>
+        </div>
+
+        <section class="chat-messages" id="chat-messages" aria-live="polite"></section>
+      </main>
+    </div>
+
+    <form class="chat-composer" id="chat-form">
+      <textarea id="chat-input" rows="2" maxlength="2000" placeholder="说点什么…"></textarea>
+      <button class="composer-icon" id="chat-voice" type="button" aria-label="语音输入">
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.9"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <rect x="9" y="3" width="6" height="12" rx="3" />
+          <path d="M5 11a7 7 0 0 0 14 0" />
+          <path d="M12 18v3" />
+          <path d="M8 21h8" />
+        </svg>
+      </button>
+      <button class="composer-icon send" id="chat-send" type="submit" aria-label="发送">
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.9"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M21 3 10.5 13.5" />
+          <path d="M21 3 14 21l-3.5-7.5L3 10Z" />
+        </svg>
+      </button>
+    </form>
+
+    <div id="tabbar"></div>
+    <script type="module" src="/src/pages/chat.js"></script>
+  </body>
+</html>

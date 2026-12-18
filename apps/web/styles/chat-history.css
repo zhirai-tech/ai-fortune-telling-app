@@ -1,0 +1,78 @@
+.library-page {
+  padding-bottom: calc(96px + env(safe-area-inset-bottom));
+}
+.library-list {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+.session-card {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: rgba(19, 27, 41, 0.74);
+  padding: 12px 14px;
+}
+.session-card summary {
+  cursor: pointer;
+  list-style: none;
+}
+.session-card summary::-webkit-details-marker {
+  display: none;
+}
+.session-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  align-items: center;
+}
+.session-title {
+  font-size: 14px;
+  font-weight: 600;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.session-time {
+  color: var(--faint);
+  font-size: 10px;
+  white-space: nowrap;
+}
+.session-preview {
+  color: var(--muted);
+  font-size: 11px;
+  margin-top: 4px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.session-messages {
+  border-top: 1px solid var(--line-soft);
+  margin-top: 9px;
+  padding-top: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.session-msg {
+  font-size: 12px;
+  line-height: 1.65;
+  color: var(--text);
+}
+.session-msg.user {
+  color: var(--gold-light);
+}
+.session-clear {
+  margin-top: 10px;
+  color: var(--red);
+  background: transparent;
+  border: 0;
+  font-size: 11px;
+}
+
+.session-continue {
+  display: inline-block;
+  margin-top: 9px;
+  color: var(--gold-light);
+  font-size: 11px;
+  text-decoration: none;
+}

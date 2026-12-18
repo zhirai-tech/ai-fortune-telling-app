@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <title>我的</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/styles/base.css" />
+    <link rel="stylesheet" href="/styles/tabbar.css" />
+    <link rel="stylesheet" href="/styles/me.css" />
+  </head>
+  <body data-tab="me">
+    <div class="app-page">
+      <header class="me-header">
+        <h1 class="page-title">我的</h1>
+        <p class="page-sub">记录 · 收藏 · 设置</p>
+      </header>
+
+      <main class="app-main">
+        <section class="profile-card card">
+          <div class="avatar" aria-hidden="true">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="12" cy="8" r="3.4" />
+              <path d="M5 20a7 7 0 0 1 14 0" />
+            </svg>
+          </div>
+          <div class="profile-copy">
+            <h2>本地访客</h2>
+            <p>所有记录只保存在这台设备。</p>
+          </div>
+        </section>
+
+        <section class="stat-row">
+          <a class="stat-cell" href="/pages/history.html">
+            <strong id="stat-history">0</strong>
+            <span>测算记录</span>
+          </a>
+          <a class="stat-cell" href="/pages/favorites.html">
+            <strong id="stat-favorites">0</strong>
+            <span>收藏</span>
+          </a>
+          <div class="stat-cell">
+            <strong id="stat-chat">0</strong>
+            <span>对话</span>
+          </div>
+        </section>
+
+        <section class="menu-card card">
+          <a class="menu-row" href="/pages/profile.html">
+            <span class="menu-icon">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <circle cx="12" cy="8" r="3.4" />
+                <path d="M5 20a7 7 0 0 1 14 0" /></svg
+            ></span>
+            <span class="menu-text">
+              <b>个人资料</b>
+              <small>仅保存在这台设备</small>
+            </span>
+            <span class="menu-arrow">›</span>
+          </a>
+          <a class="menu-row" href="/pages/history.html">
+            <span class="menu-icon"
+              ><svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M3 12a9 9 0 1 0 3-6.7L3 8" />
+                <path d="M3 3v5h5" />
+                <path d="M12 8v4l3 2" /></svg
+            ></span>
+            <span class="menu-text">
+              <b>测算历史</b>
+              <small>查看过往卦象与问题</small>
+            </span>
+            <span class="menu-arrow">›</span>
+          </a>
+          <a class="menu-row" href="/pages/decision-history.html">
+            <span class="menu-icon">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M9 5h6M9 3h6v4H9z" />
+                <path d="M7 5H5v16h14V5h-2" />
+                <path d="M9 12h6M9 16h4" />
+              </svg>
+            </span>
+            <span class="menu-text">
+              <b>决策记录</b>
+              <small>回看分析与复盘</small>
+            </span>
+            <span class="menu-arrow">›</span>
+          </a>
+          <a class="menu-row" href="/pages/favorites.html">
+            <span class="menu-icon"
+              ><svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M19 21 12 16l-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2Z" /></svg
+            ></span>
+            <span class="menu-text">
+              <b>收藏</b>
+              <small>收藏重要卦象</small>
+            </span>
+            <span class="menu-arrow">›</span>
+          </a>
+          <a class="menu-row" href="/pages/chat-history.html">
+            <span class="menu-icon"
+              ><svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5H8l-5 3v-5.8A8.5 8.5 0 1 1 21 11.5Z" />
+                <path d="M8 10h8M8 14h5" /></svg
+            ></span>
+            <span class="menu-text">
+              <b>对话记录</b>
+              <small>查看与灵语的会话</small>
+            </span>
+            <span class="menu-arrow">›</span>
+          </a>
+          <a class="menu-row" href="/pages/settings.html">
+            <span class="menu-icon"
+              ><svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M4 7h10M18 7h2M4 17h2M10 17h10" />
+                <circle cx="16" cy="7" r="2" />
+                <circle cx="8" cy="17" r="2" /></svg
+            ></span>
+            <span class="menu-text">
+              <b>设置</b>
+              <small>主题、隐私与本地数据</small>
+            </span>
+            <span class="menu-arrow">›</span>
+          </a>
+          <a class="menu-row" href="/pages/feedback.html">
+            <span class="menu-icon"
+              ><svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <rect x="3" y="5" width="18" height="14" rx="2" />
+                <path d="m3 7 9 6 9-6" /></svg
+            ></span>
+            <span class="menu-text">
+              <b>意见反馈</b>
+              <small>告诉开发者哪里不对</small>
+            </span>
+            <span class="menu-arrow">›</span>
+          </a>
+        </section>
+      </main>
+    </div>
+
+    <div id="tabbar"></div>
+    <script type="module" src="/src/pages/me.js"></script>
+  </body>
+</html>

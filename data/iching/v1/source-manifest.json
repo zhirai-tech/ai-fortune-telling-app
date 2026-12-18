@@ -1,0 +1,36 @@
+{
+  "datasetVersion": "1.0.0",
+  "sourceRoot": "E:\\archive\\yijing_dataset_2026-10-25\\api\\src",
+  "files": [
+    {
+      "file": "iching64.zh.json",
+      "sha256": "041a2e5e338ce9bac035ba2197b055004f7bec78d16c6c2727106cf64cfa137f",
+      "bytes": 30670
+    },
+    {
+      "file": "iching64.en.json",
+      "sha256": "eb5444ec01d322fe8ce0c459835bc92257c19487f00f47413f13270d9dc86445",
+      "bytes": 49541
+    },
+    {
+      "file": "iching64.zh.extras.json",
+      "sha256": "8ddeeea051526c080fa34a0770a8758259f0f89646fc79197523148d589f040e",
+      "bytes": 36768
+    },
+    {
+      "file": "iching64.en.extras.json",
+      "sha256": "08f425c53e4ad63d9cf552d334b32454bb1a94d5d3a107fc8f172dc6579d86bf",
+      "bytes": 17749
+    },
+    {
+      "file": "iching_trigrams.zh.json",
+      "sha256": "d61a7c7beb279f98b54b1e8ffa6857e18bd926f3c465db402ab7259e828d12ee",
+      "bytes": 920
+    }
+  ],
+  "references": {
+    "qiuqian-skill": "https://github.com/Kenn-W/qiuqian-skill @ d527d87d9a3c3e5720475796f7e9784010a322db; MIT; data source note: ctext.org/book-of-changes/",
+    "iching-divination": "https://github.com/wenyili/iching @ a3c38432561abc1e2aa6325da563ca8c3ff07ffd; MIT; candidate name/pinyin reference only; text mapping rejected",
+    "ctext": "https://ctext.org/book-of-changes/ (reference noted by qiuqian-skill)"
+  }
+}

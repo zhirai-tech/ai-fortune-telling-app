@@ -1,0 +1,72 @@
+{
+  "datasetId": "iching-v1",
+  "version": "1.0.0",
+  "generatedBy": "scripts/import-iching-data.ts",
+  "counts": {
+    "hexagramsZh": 64,
+    "hexagramsEn": 64,
+    "extrasZh": 64,
+    "extrasEn": 64,
+    "trigrams": 8,
+    "names": 64,
+    "revisions": 140
+  },
+  "verification": {
+    "zh.structure": "VERIFIED",
+    "zh.judgment": "PARTIALLY_VERIFIED",
+    "zh.lines": "PARTIALLY_VERIFIED",
+    "zh.extras": "PARTIALLY_VERIFIED",
+    "zh.useNine": "VERIFIED",
+    "zh.useSix": "VERIFIED",
+    "en.structure": "VERIFIED",
+    "en.text": "UNVERIFIED",
+    "trigrams": "VERIFIED",
+    "names": "UNVERIFIED"
+  },
+  "knownIssues": [
+    {
+      "code": "ZH_JUDGMENT_REFERENCE_VARIANTS",
+      "field": "hexagramsZh.judgment",
+      "description": "Four judgment texts differ from the qiuqian candidate reference: three references omit the opening phrase for 履/否/同人, and the 巽 wording differs by 有. The legacy wording is retained where the reference is incomplete or likely wrong.",
+      "status": "UNVERIFIED"
+    },
+    {
+      "code": "ZH_LINES_VARIANTS",
+      "field": "hexagramsZh.lines",
+      "description": "24 line texts differ from the qiuqian candidate reference after normalization (variant characters or uncertain readings). They are preserved and marked UNVERIFIED rather than silently rewritten.",
+      "status": "UNVERIFIED"
+    },
+    {
+      "code": "ZH_EXTRAS_BODY_UNVERIFIED",
+      "field": "extrasZh.tuan/xiang/wenyan",
+      "description": "Commentary labels and the Qian 干干 correction are verified; the full commentary body has not been independently proofread against a print edition.",
+      "status": "UNVERIFIED"
+    },
+    {
+      "code": "EN_TRANSLATION_PROVENANCE",
+      "field": "hexagramsEn",
+      "description": "The English text is retained from the legacy backup, but its translation provenance and redistribution licence are not established. It must not be presented as an authoritative translation.",
+      "status": "UNVERIFIED"
+    },
+    {
+      "code": "NAMES_EN_CANDIDATE",
+      "field": "names.entries.nameEn",
+      "description": "English names are candidate labels from iching-divination; they are not authoritative translations.",
+      "status": "UNVERIFIED"
+    },
+    {
+      "code": "JUDGMENT_57_REFERENCE_VARIANT",
+      "field": "hexagramsZh[id=57].judgment",
+      "description": "The legacy 巽 judgment includes 有; the qiuqian candidate reference omits it. The legacy wording is retained and marked UNVERIFIED.",
+      "status": "UNVERIFIED"
+    },
+    {
+      "code": "QIAN_WENYAN_OTHER_GAN",
+      "field": "extrasZh[id=1].wenyan",
+      "description": "Only the confirmed 乾乾 phrase was corrected. Other 干 characters in the Qian Wenyan are preserved and remain subject to editorial review.",
+      "status": "UNVERIFIED"
+    }
+  ],
+  "sourceManifest": "source-manifest.json",
+  "revisions": "REVISIONS.json"
+}

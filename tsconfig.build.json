@@ -1,0 +1,18 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "rootDir": ".",
+    "outDir": "dist",
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true
+  },
+  "include": [
+    "apps/**/*.ts",
+    "infrastructure/**/*.ts",
+    "shared/**/*.ts",
+    "shared/**/*.js",
+    "modules/**/*.ts"
+  ],
+  "exclude": ["node_modules", "dist", "coverage", "tests", "**/*.test.ts"]
+}

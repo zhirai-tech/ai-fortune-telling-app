@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <title>塔罗占卜</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/styles/base.css" />
+    <link rel="stylesheet" href="/styles/subpage.css" />
+    <link rel="stylesheet" href="/styles/tarot.css" />
+    <link rel="stylesheet" href="/styles/tabbar.css" />
+  </head>
+  <body data-tab="divination">
+    <div class="app-page tarot-page">
+      <header id="subpage-bar"></header>
+      <main class="app-main">
+        <section id="tarot-setup">
+          <section class="tarot-hero">
+            <p class="eyebrow">塔罗 · 三牌阵</p>
+            <h1>塔罗占卜</h1>
+            <p class="tarot-sub">抽三张牌，看过去、现在与未来的可能走向。</p>
+          </section>
+
+          <section class="tarot-form-card card section-gap">
+            <label for="tarot-question">你想问什么？</label>
+            <textarea
+              id="tarot-question"
+              rows="2"
+              maxlength="1000"
+              placeholder="例如：我该不该接受现在这份工作机会？"
+            ></textarea>
+
+            <div class="spread-head">
+              <span class="spread-label">当前牌阵</span>
+              <strong>三牌阵 · 过去 / 现在 / 未来</strong>
+            </div>
+            <div class="spread-positions" aria-label="三牌阵位置">
+              <div class="spread-position">
+                <span>1</span>
+                <b>过去</b>
+                <small>背景与模式</small>
+              </div>
+              <div class="spread-position">
+                <span>2</span>
+                <b>现在</b>
+                <small>当前处境</small>
+              </div>
+              <div class="spread-position">
+                <span>3</span>
+                <b>未来</b>
+                <small>可能趋势</small>
+              </div>
+            </div>
+            <p class="tarot-hint">三张牌不重复，正逆位随机抽取，解读仅供本次参考。</p>
+            <button class="button primary tarot-draw-button" id="tarot-draw" type="button">
+              抽三张牌
+            </button>
+            <p class="tarot-error" id="tarot-error" hidden role="alert"></p>
+            <button class="tarot-history-button" id="tarot-history-toggle" type="button">
+              查看历史记录
+            </button>
+            <div class="tarot-facts">
+              <span><b>78</b> 张标准牌</span>
+              <span>三张牌阵</span>
+              <span>仅供自我探索</span>
+            </div>
+            <div class="tarot-steps" aria-label="抽牌流程">
+              <span><b>1</b> 写下问题</span>
+              <span><b>2</b> 抽三张牌</span>
+              <span><b>3</b> 生成解读</span>
+            </div>
+          </section>
+        </section>
+
+        <section class="tarot-result" id="tarot-result" hidden>
+          <div class="tarot-result-toolbar">
+            <button class="tarot-back" id="tarot-new" type="button">← 重新抽牌</button>
+            <button class="tarot-back" id="tarot-favorite" type="button">收藏</button>
+            <button class="tarot-back" id="tarot-history-toggle-result" type="button">
+              历史记录
+            </button>
+          </div>
+          <div class="tarot-result-head">
+            <div>
+              <p class="eyebrow">本次牌面</p>
+              <h2>本次牌面</h2>
+            </div>
+            <span class="tarot-time" id="tarot-time"></span>
+          </div>
+          <p class="tarot-question-echo" id="tarot-question-echo"></p>
+          <div class="tarot-cards" id="tarot-cards"></div>
+
+          <details class="tarot-card-details" id="tarot-card-details">
+            <summary>查看三张牌义</summary>
+            <div id="tarot-card-meanings"></div>
+          </details>
+
+          <div class="tarot-ai-card card">
+            <div class="tarot-ai-head">
+              <div>
+                <p class="eyebrow">参考解读</p>
+                <h3>AI 解读</h3>
+              </div>
+              <span class="tarot-ai-status" id="tarot-ai-status">尚未生成</span>
+            </div>
+            <p class="tarot-ai-note">基于本次牌面，不重新抽牌，也不保证未来。</p>
+            <button class="button primary" id="tarot-interpret" type="button">生成解读</button>
+            <div class="tarot-ai-content" id="tarot-ai-content"></div>
+            <p class="tarot-error" id="tarot-ai-error" hidden role="alert"></p>
+          </div>
+        </section>
+
+        <section class="tarot-recent" id="tarot-recent" hidden>
+          <div class="section-head">
+            <h3>历史记录</h3>
+            <button class="tarot-back" id="tarot-history-close" type="button">收起</button>
+          </div>
+          <div class="tarot-recent-list" id="tarot-recent-list"></div>
+        </section>
+      </main>
+    </div>
+    <div id="tabbar"></div>
+    <script type="module" src="/src/pages/tarot.js"></script>
+  </body>
+</html>

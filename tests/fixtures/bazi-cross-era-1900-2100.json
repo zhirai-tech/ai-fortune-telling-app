@@ -1,0 +1,7637 @@
+{
+  "tool": "sxtwl 2.0.7",
+  "random": [
+    {
+      "input": {
+        "date": "1900-02-15",
+        "time": "06:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚子",
+        "month": "戊寅",
+        "day": "己未",
+        "hour": "丁卯"
+      }
+    },
+    {
+      "input": {
+        "date": "1900-05-15",
+        "time": "12:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚子",
+        "month": "辛巳",
+        "day": "戊子",
+        "hour": "戊午"
+      }
+    },
+    {
+      "input": {
+        "date": "1900-08-15",
+        "time": "18:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚子",
+        "month": "甲申",
+        "day": "庚申",
+        "hour": "乙酉"
+      }
+    },
+    {
+      "input": {
+        "date": "1900-11-15",
+        "time": "00:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚子",
+        "month": "丁亥",
+        "day": "壬辰",
+        "hour": "庚子"
+      }
+    },
+    {
+      "input": {
+        "date": "1910-02-15",
+        "time": "06:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚戌",
+        "month": "戊寅",
+        "day": "辛亥",
+        "hour": "辛卯"
+      }
+    },
+    {
+      "input": {
+        "date": "1910-05-15",
+        "time": "12:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚戌",
+        "month": "辛巳",
+        "day": "庚辰",
+        "hour": "壬午"
+      }
+    },
+    {
+      "input": {
+        "date": "1910-08-15",
+        "time": "18:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚戌",
+        "month": "甲申",
+        "day": "壬子",
+        "hour": "己酉"
+      }
+    },
+    {
+      "input": {
+        "date": "1910-11-15",
+        "time": "00:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚戌",
+        "month": "丁亥",
+        "day": "甲申",
+        "hour": "甲子"
+      }
+    },
+    {
+      "input": {
+        "date": "1920-02-15",
+        "time": "06:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚申",
+        "month": "戊寅",
+        "day": "癸卯",
+        "hour": "乙卯"
+      }
+    },
+    {
+      "input": {
+        "date": "1920-05-15",
+        "time": "12:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚申",
+        "month": "辛巳",
+        "day": "癸酉",
+        "hour": "戊午"
+      }
+    },
+    {
+      "input": {
+        "date": "1920-08-15",
+        "time": "18:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚申",
+        "month": "甲申",
+        "day": "乙巳",
+        "hour": "乙酉"
+      }
+    },
+    {
+      "input": {
+        "date": "1920-11-15",
+        "time": "00:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚申",
+        "month": "丁亥",
+        "day": "丁丑",
+        "hour": "庚子"
+      }
+    },
+    {
+      "input": {
+        "date": "1930-02-15",
+        "time": "06:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚午",
+        "month": "戊寅",
+        "day": "丙申",
+        "hour": "辛卯"
+      }
+    },
+    {
+      "input": {
+        "date": "1930-05-15",
+        "time": "12:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚午",
+        "month": "辛巳",
+        "day": "乙丑",
+        "hour": "壬午"
+      }
+    },
+    {
+      "input": {
+        "date": "1930-08-15",
+        "time": "18:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚午",
+        "month": "甲申",
+        "day": "丁酉",
+        "hour": "己酉"
+      }
+    },
+    {
+      "input": {
+        "date": "1930-11-15",
+        "time": "00:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚午",
+        "month": "丁亥",
+        "day": "己巳",
+        "hour": "甲子"
+      }
+    },
+    {
+      "input": {
+        "date": "1940-02-15",
+        "time": "06:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚辰",
+        "month": "戊寅",
+        "day": "戊子",
+        "hour": "乙卯"
+      }
+    },
+    {
+      "input": {
+        "date": "1940-05-15",
+        "time": "12:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚辰",
+        "month": "辛巳",
+        "day": "戊午",
+        "hour": "戊午"
+      }
+    },
+    {
+      "input": {
+        "date": "1940-08-15",
+        "time": "18:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚辰",
+        "month": "甲申",
+        "day": "庚寅",
+        "hour": "乙酉"
+      }
+    },
+    {
+      "input": {
+        "date": "1940-11-15",
+        "time": "00:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚辰",
+        "month": "丁亥",
+        "day": "壬戌",
+        "hour": "庚子"
+      }
+    },
+    {
+      "input": {
+        "date": "1950-02-15",
+        "time": "06:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚寅",
+        "month": "戊寅",
+        "day": "辛巳",
+        "hour": "辛卯"
+      }
+    },
+    {
+      "input": {
+        "date": "1950-05-15",
+        "time": "12:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚寅",
+        "month": "辛巳",
+        "day": "庚戌",
+        "hour": "壬午"
+      }
+    },
+    {
+      "input": {
+        "date": "1950-08-15",
+        "time": "18:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚寅",
+        "month": "甲申",
+        "day": "壬午",
+        "hour": "己酉"
+      }
+    },
+    {
+      "input": {
+        "date": "1950-11-15",
+        "time": "00:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚寅",
+        "month": "丁亥",
+        "day": "甲寅",
+        "hour": "甲子"
+      }
+    },
+    {
+      "input": {
+        "date": "1960-02-15",
+        "time": "06:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚子",
+        "month": "戊寅",
+        "day": "癸酉",
+        "hour": "乙卯"
+      }
+    },
+    {
+      "input": {
+        "date": "1960-05-15",
+        "time": "12:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚子",
+        "month": "辛巳",
+        "day": "癸卯",
+        "hour": "戊午"
+      }
+    },
+    {
+      "input": {
+        "date": "1960-08-15",
+        "time": "18:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚子",
+        "month": "甲申",
+        "day": "乙亥",
+        "hour": "乙酉"
+      }
+    },
+    {
+      "input": {
+        "date": "1960-11-15",
+        "time": "00:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚子",
+        "month": "丁亥",
+        "day": "丁未",
+        "hour": "庚子"
+      }
+    },
+    {
+      "input": {
+        "date": "1970-02-15",
+        "time": "06:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚戌",
+        "month": "戊寅",
+        "day": "丙寅",
+        "hour": "辛卯"
+      }
+    },
+    {
+      "input": {
+        "date": "1970-05-15",
+        "time": "12:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚戌",
+        "month": "辛巳",
+        "day": "乙未",
+        "hour": "壬午"
+      }
+    },
+    {
+      "input": {
+        "date": "1970-08-15",
+        "time": "18:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚戌",
+        "month": "甲申",
+        "day": "丁卯",
+        "hour": "己酉"
+      }
+    },
+    {
+      "input": {
+        "date": "1970-11-15",
+        "time": "00:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚戌",
+        "month": "丁亥",
+        "day": "己亥",
+        "hour": "甲子"
+      }
+    },
+    {
+      "input": {
+        "date": "1980-02-15",
+        "time": "06:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚申",
+        "month": "戊寅",
+        "day": "戊午",
+        "hour": "乙卯"
+      }
+    },
+    {
+      "input": {
+        "date": "1980-05-15",
+        "time": "12:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚申",
+        "month": "辛巳",
+        "day": "戊子",
+        "hour": "戊午"
+      }
+    },
+    {
+      "input": {
+        "date": "1980-08-15",
+        "time": "18:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚申",
+        "month": "甲申",
+        "day": "庚申",
+        "hour": "乙酉"
+      }
+    },
+    {
+      "input": {
+        "date": "1980-11-15",
+        "time": "00:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚申",
+        "month": "丁亥",
+        "day": "壬辰",
+        "hour": "庚子"
+      }
+    },
+    {
+      "input": {
+        "date": "1990-02-15",
+        "time": "06:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚午",
+        "month": "戊寅",
+        "day": "辛亥",
+        "hour": "辛卯"
+      }
+    },
+    {
+      "input": {
+        "date": "1990-05-15",
+        "time": "12:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚午",
+        "month": "辛巳",
+        "day": "庚辰",
+        "hour": "壬午"
+      }
+    },
+    {
+      "input": {
+        "date": "1990-08-15",
+        "time": "18:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚午",
+        "month": "甲申",
+        "day": "壬子",
+        "hour": "己酉"
+      }
+    },
+    {
+      "input": {
+        "date": "1990-11-15",
+        "time": "00:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚午",
+        "month": "丁亥",
+        "day": "甲申",
+        "hour": "甲子"
+      }
+    },
+    {
+      "input": {
+        "date": "2000-02-15",
+        "time": "06:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚辰",
+        "month": "戊寅",
+        "day": "癸卯",
+        "hour": "乙卯"
+      }
+    },
+    {
+      "input": {
+        "date": "2000-05-15",
+        "time": "12:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚辰",
+        "month": "辛巳",
+        "day": "癸酉",
+        "hour": "戊午"
+      }
+    },
+    {
+      "input": {
+        "date": "2000-08-15",
+        "time": "18:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚辰",
+        "month": "甲申",
+        "day": "乙巳",
+        "hour": "乙酉"
+      }
+    },
+    {
+      "input": {
+        "date": "2000-11-15",
+        "time": "00:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚辰",
+        "month": "丁亥",
+        "day": "丁丑",
+        "hour": "庚子"
+      }
+    },
+    {
+      "input": {
+        "date": "2010-02-15",
+        "time": "06:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚寅",
+        "month": "戊寅",
+        "day": "丙申",
+        "hour": "辛卯"
+      }
+    },
+    {
+      "input": {
+        "date": "2010-05-15",
+        "time": "12:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚寅",
+        "month": "辛巳",
+        "day": "乙丑",
+        "hour": "壬午"
+      }
+    },
+    {
+      "input": {
+        "date": "2010-08-15",
+        "time": "18:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚寅",
+        "month": "甲申",
+        "day": "丁酉",
+        "hour": "己酉"
+      }
+    },
+    {
+      "input": {
+        "date": "2010-11-15",
+        "time": "00:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚寅",
+        "month": "丁亥",
+        "day": "己巳",
+        "hour": "甲子"
+      }
+    },
+    {
+      "input": {
+        "date": "2020-02-15",
+        "time": "06:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚子",
+        "month": "戊寅",
+        "day": "戊子",
+        "hour": "乙卯"
+      }
+    },
+    {
+      "input": {
+        "date": "2020-05-15",
+        "time": "12:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚子",
+        "month": "辛巳",
+        "day": "戊午",
+        "hour": "戊午"
+      }
+    },
+    {
+      "input": {
+        "date": "2020-08-15",
+        "time": "18:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚子",
+        "month": "甲申",
+        "day": "庚寅",
+        "hour": "乙酉"
+      }
+    },
+    {
+      "input": {
+        "date": "2020-11-15",
+        "time": "00:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚子",
+        "month": "丁亥",
+        "day": "壬戌",
+        "hour": "庚子"
+      }
+    },
+    {
+      "input": {
+        "date": "2030-02-15",
+        "time": "06:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚戌",
+        "month": "戊寅",
+        "day": "辛巳",
+        "hour": "辛卯"
+      }
+    },
+    {
+      "input": {
+        "date": "2030-05-15",
+        "time": "12:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚戌",
+        "month": "辛巳",
+        "day": "庚戌",
+        "hour": "壬午"
+      }
+    },
+    {
+      "input": {
+        "date": "2030-08-15",
+        "time": "18:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚戌",
+        "month": "甲申",
+        "day": "壬午",
+        "hour": "己酉"
+      }
+    },
+    {
+      "input": {
+        "date": "2030-11-15",
+        "time": "00:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚戌",
+        "month": "丁亥",
+        "day": "甲寅",
+        "hour": "甲子"
+      }
+    },
+    {
+      "input": {
+        "date": "2040-02-15",
+        "time": "06:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚申",
+        "month": "戊寅",
+        "day": "癸酉",
+        "hour": "乙卯"
+      }
+    },
+    {
+      "input": {
+        "date": "2040-05-15",
+        "time": "12:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚申",
+        "month": "辛巳",
+        "day": "癸卯",
+        "hour": "戊午"
+      }
+    },
+    {
+      "input": {
+        "date": "2040-08-15",
+        "time": "18:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚申",
+        "month": "甲申",
+        "day": "乙亥",
+        "hour": "乙酉"
+      }
+    },
+    {
+      "input": {
+        "date": "2040-11-15",
+        "time": "00:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚申",
+        "month": "丁亥",
+        "day": "丁未",
+        "hour": "庚子"
+      }
+    },
+    {
+      "input": {
+        "date": "2050-02-15",
+        "time": "06:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚午",
+        "month": "戊寅",
+        "day": "丙寅",
+        "hour": "辛卯"
+      }
+    },
+    {
+      "input": {
+        "date": "2050-05-15",
+        "time": "12:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚午",
+        "month": "辛巳",
+        "day": "乙未",
+        "hour": "壬午"
+      }
+    },
+    {
+      "input": {
+        "date": "2050-08-15",
+        "time": "18:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚午",
+        "month": "甲申",
+        "day": "丁卯",
+        "hour": "己酉"
+      }
+    },
+    {
+      "input": {
+        "date": "2050-11-15",
+        "time": "00:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚午",
+        "month": "丁亥",
+        "day": "己亥",
+        "hour": "甲子"
+      }
+    },
+    {
+      "input": {
+        "date": "2060-02-15",
+        "time": "06:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚辰",
+        "month": "戊寅",
+        "day": "戊午",
+        "hour": "乙卯"
+      }
+    },
+    {
+      "input": {
+        "date": "2060-05-15",
+        "time": "12:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚辰",
+        "month": "辛巳",
+        "day": "戊子",
+        "hour": "戊午"
+      }
+    },
+    {
+      "input": {
+        "date": "2060-08-15",
+        "time": "18:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚辰",
+        "month": "甲申",
+        "day": "庚申",
+        "hour": "乙酉"
+      }
+    },
+    {
+      "input": {
+        "date": "2060-11-15",
+        "time": "00:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚辰",
+        "month": "丁亥",
+        "day": "壬辰",
+        "hour": "庚子"
+      }
+    },
+    {
+      "input": {
+        "date": "2070-02-15",
+        "time": "06:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚寅",
+        "month": "戊寅",
+        "day": "辛亥",
+        "hour": "辛卯"
+      }
+    },
+    {
+      "input": {
+        "date": "2070-05-15",
+        "time": "12:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚寅",
+        "month": "辛巳",
+        "day": "庚辰",
+        "hour": "壬午"
+      }
+    },
+    {
+      "input": {
+        "date": "2070-08-15",
+        "time": "18:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚寅",
+        "month": "甲申",
+        "day": "壬子",
+        "hour": "己酉"
+      }
+    },
+    {
+      "input": {
+        "date": "2070-11-15",
+        "time": "00:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚寅",
+        "month": "丁亥",
+        "day": "甲申",
+        "hour": "甲子"
+      }
+    },
+    {
+      "input": {
+        "date": "2080-02-15",
+        "time": "06:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚子",
+        "month": "戊寅",
+        "day": "癸卯",
+        "hour": "乙卯"
+      }
+    },
+    {
+      "input": {
+        "date": "2080-05-15",
+        "time": "12:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚子",
+        "month": "辛巳",
+        "day": "癸酉",
+        "hour": "戊午"
+      }
+    },
+    {
+      "input": {
+        "date": "2080-08-15",
+        "time": "18:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚子",
+        "month": "甲申",
+        "day": "乙巳",
+        "hour": "乙酉"
+      }
+    },
+    {
+      "input": {
+        "date": "2080-11-15",
+        "time": "00:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚子",
+        "month": "丁亥",
+        "day": "丁丑",
+        "hour": "庚子"
+      }
+    },
+    {
+      "input": {
+        "date": "2090-02-15",
+        "time": "06:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚戌",
+        "month": "戊寅",
+        "day": "丙申",
+        "hour": "辛卯"
+      }
+    },
+    {
+      "input": {
+        "date": "2090-05-15",
+        "time": "12:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚戌",
+        "month": "辛巳",
+        "day": "乙丑",
+        "hour": "壬午"
+      }
+    },
+    {
+      "input": {
+        "date": "2090-08-15",
+        "time": "18:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚戌",
+        "month": "甲申",
+        "day": "丁酉",
+        "hour": "己酉"
+      }
+    },
+    {
+      "input": {
+        "date": "2090-11-15",
+        "time": "00:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚戌",
+        "month": "丁亥",
+        "day": "己巳",
+        "hour": "甲子"
+      }
+    },
+    {
+      "input": {
+        "date": "2100-02-15",
+        "time": "06:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚申",
+        "month": "戊寅",
+        "day": "戊子",
+        "hour": "乙卯"
+      }
+    },
+    {
+      "input": {
+        "date": "2100-05-15",
+        "time": "12:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚申",
+        "month": "辛巳",
+        "day": "丁巳",
+        "hour": "丙午"
+      }
+    },
+    {
+      "input": {
+        "date": "2100-08-15",
+        "time": "18:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚申",
+        "month": "甲申",
+        "day": "己丑",
+        "hour": "癸酉"
+      }
+    },
+    {
+      "input": {
+        "date": "2100-11-15",
+        "time": "00:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚申",
+        "month": "丁亥",
+        "day": "辛酉",
+        "hour": "戊子"
+      }
+    }
+  ],
+  "jieBoundaries": [
+    {
+      "input": {
+        "date": "1900-01-06",
+        "time": "01:03:57"
+      },
+      "expected": {
+        "month": "子"
+      },
+      "term": "1900-01-06 02:03:57",
+      "jie": "小寒"
+    },
+    {
+      "input": {
+        "date": "1900-01-06",
+        "time": "03:03:57"
+      },
+      "expected": {
+        "month": "丑"
+      },
+      "term": "1900-01-06 02:03:57",
+      "jie": "小寒"
+    },
+    {
+      "input": {
+        "date": "1900-02-04",
+        "time": "12:51:30"
+      },
+      "expected": {
+        "month": "丑"
+      },
+      "term": "1900-02-04 13:51:30",
+      "jie": "立春"
+    },
+    {
+      "input": {
+        "date": "1900-02-04",
+        "time": "14:51:30"
+      },
+      "expected": {
+        "month": "寅"
+      },
+      "term": "1900-02-04 13:51:30",
+      "jie": "立春"
+    },
+    {
+      "input": {
+        "date": "1900-03-06",
+        "time": "07:21:51"
+      },
+      "expected": {
+        "month": "寅"
+      },
+      "term": "1900-03-06 08:21:51",
+      "jie": "惊蛰"
+    },
+    {
+      "input": {
+        "date": "1900-03-06",
+        "time": "09:21:51"
+      },
+      "expected": {
+        "month": "卯"
+      },
+      "term": "1900-03-06 08:21:51",
+      "jie": "惊蛰"
+    },
+    {
+      "input": {
+        "date": "1900-04-05",
+        "time": "12:52:40"
+      },
+      "expected": {
+        "month": "卯"
+      },
+      "term": "1900-04-05 13:52:40",
+      "jie": "清明"
+    },
+    {
+      "input": {
+        "date": "1900-04-05",
+        "time": "14:52:40"
+      },
+      "expected": {
+        "month": "辰"
+      },
+      "term": "1900-04-05 13:52:40",
+      "jie": "清明"
+    },
+    {
+      "input": {
+        "date": "1900-05-06",
+        "time": "06:55:11"
+      },
+      "expected": {
+        "month": "辰"
+      },
+      "term": "1900-05-06 07:55:11",
+      "jie": "立夏"
+    },
+    {
+      "input": {
+        "date": "1900-05-06",
+        "time": "08:55:11"
+      },
+      "expected": {
+        "month": "巳"
+      },
+      "term": "1900-05-06 07:55:11",
+      "jie": "立夏"
+    },
+    {
+      "input": {
+        "date": "1900-06-06",
+        "time": "11:38:55"
+      },
+      "expected": {
+        "month": "巳"
+      },
+      "term": "1900-06-06 12:38:55",
+      "jie": "芒种"
+    },
+    {
+      "input": {
+        "date": "1900-06-06",
+        "time": "13:38:55"
+      },
+      "expected": {
+        "month": "午"
+      },
+      "term": "1900-06-06 12:38:55",
+      "jie": "芒种"
+    },
+    {
+      "input": {
+        "date": "1900-07-07",
+        "time": "22:10:08"
+      },
+      "expected": {
+        "month": "午"
+      },
+      "term": "1900-07-07 23:10:08",
+      "jie": "小暑"
+    },
+    {
+      "input": {
+        "date": "1900-07-08",
+        "time": "00:10:08"
+      },
+      "expected": {
+        "month": "未"
+      },
+      "term": "1900-07-07 23:10:08",
+      "jie": "小暑"
+    },
+    {
+      "input": {
+        "date": "1900-08-08",
+        "time": "07:50:34"
+      },
+      "expected": {
+        "month": "未"
+      },
+      "term": "1900-08-08 08:50:34",
+      "jie": "立秋"
+    },
+    {
+      "input": {
+        "date": "1900-08-08",
+        "time": "09:50:34"
+      },
+      "expected": {
+        "month": "申"
+      },
+      "term": "1900-08-08 08:50:34",
+      "jie": "立秋"
+    },
+    {
+      "input": {
+        "date": "1900-09-08",
+        "time": "10:16:37"
+      },
+      "expected": {
+        "month": "申"
+      },
+      "term": "1900-09-08 11:16:37",
+      "jie": "白露"
+    },
+    {
+      "input": {
+        "date": "1900-09-08",
+        "time": "12:16:37"
+      },
+      "expected": {
+        "month": "酉"
+      },
+      "term": "1900-09-08 11:16:37",
+      "jie": "白露"
+    },
+    {
+      "input": {
+        "date": "1900-10-09",
+        "time": "01:13:08"
+      },
+      "expected": {
+        "month": "酉"
+      },
+      "term": "1900-10-09 02:13:08",
+      "jie": "寒露"
+    },
+    {
+      "input": {
+        "date": "1900-10-09",
+        "time": "03:13:08"
+      },
+      "expected": {
+        "month": "戌"
+      },
+      "term": "1900-10-09 02:13:08",
+      "jie": "寒露"
+    },
+    {
+      "input": {
+        "date": "1900-11-08",
+        "time": "03:39:43"
+      },
+      "expected": {
+        "month": "戌"
+      },
+      "term": "1900-11-08 04:39:43",
+      "jie": "立冬"
+    },
+    {
+      "input": {
+        "date": "1900-11-08",
+        "time": "05:39:43"
+      },
+      "expected": {
+        "month": "亥"
+      },
+      "term": "1900-11-08 04:39:43",
+      "jie": "立冬"
+    },
+    {
+      "input": {
+        "date": "1900-12-07",
+        "time": "19:55:50"
+      },
+      "expected": {
+        "month": "亥"
+      },
+      "term": "1900-12-07 20:55:50",
+      "jie": "大雪"
+    },
+    {
+      "input": {
+        "date": "1900-12-07",
+        "time": "21:55:50"
+      },
+      "expected": {
+        "month": "子"
+      },
+      "term": "1900-12-07 20:55:50",
+      "jie": "大雪"
+    },
+    {
+      "input": {
+        "date": "1910-01-06",
+        "time": "11:37:56"
+      },
+      "expected": {
+        "month": "子"
+      },
+      "term": "1910-01-06 12:37:56",
+      "jie": "小寒"
+    },
+    {
+      "input": {
+        "date": "1910-01-06",
+        "time": "13:37:56"
+      },
+      "expected": {
+        "month": "丑"
+      },
+      "term": "1910-01-06 12:37:56",
+      "jie": "小寒"
+    },
+    {
+      "input": {
+        "date": "1910-02-04",
+        "time": "23:27:22"
+      },
+      "expected": {
+        "month": "丑"
+      },
+      "term": "1910-02-05 00:27:22",
+      "jie": "立春"
+    },
+    {
+      "input": {
+        "date": "1910-02-05",
+        "time": "01:27:22"
+      },
+      "expected": {
+        "month": "寅"
+      },
+      "term": "1910-02-05 00:27:22",
+      "jie": "立春"
+    },
+    {
+      "input": {
+        "date": "1910-03-06",
+        "time": "17:56:30"
+      },
+      "expected": {
+        "month": "寅"
+      },
+      "term": "1910-03-06 18:56:30",
+      "jie": "惊蛰"
+    },
+    {
+      "input": {
+        "date": "1910-03-06",
+        "time": "19:56:30"
+      },
+      "expected": {
+        "month": "卯"
+      },
+      "term": "1910-03-06 18:56:30",
+      "jie": "惊蛰"
+    },
+    {
+      "input": {
+        "date": "1910-04-05",
+        "time": "23:22:55"
+      },
+      "expected": {
+        "month": "卯"
+      },
+      "term": "1910-04-06 00:22:55",
+      "jie": "清明"
+    },
+    {
+      "input": {
+        "date": "1910-04-06",
+        "time": "01:22:55"
+      },
+      "expected": {
+        "month": "辰"
+      },
+      "term": "1910-04-06 00:22:55",
+      "jie": "清明"
+    },
+    {
+      "input": {
+        "date": "1910-05-06",
+        "time": "17:19:19"
+      },
+      "expected": {
+        "month": "辰"
+      },
+      "term": "1910-05-06 18:19:19",
+      "jie": "立夏"
+    },
+    {
+      "input": {
+        "date": "1910-05-06",
+        "time": "19:19:19"
+      },
+      "expected": {
+        "month": "巳"
+      },
+      "term": "1910-05-06 18:19:19",
+      "jie": "立夏"
+    },
+    {
+      "input": {
+        "date": "1910-06-06",
+        "time": "21:56:20"
+      },
+      "expected": {
+        "month": "巳"
+      },
+      "term": "1910-06-06 22:56:20",
+      "jie": "芒种"
+    },
+    {
+      "input": {
+        "date": "1910-06-06",
+        "time": "23:56:20"
+      },
+      "expected": {
+        "month": "午"
+      },
+      "term": "1910-06-06 22:56:20",
+      "jie": "芒种"
+    },
+    {
+      "input": {
+        "date": "1910-07-08",
+        "time": "08:21:01"
+      },
+      "expected": {
+        "month": "午"
+      },
+      "term": "1910-07-08 09:21:01",
+      "jie": "小暑"
+    },
+    {
+      "input": {
+        "date": "1910-07-08",
+        "time": "10:21:01"
+      },
+      "expected": {
+        "month": "未"
+      },
+      "term": "1910-07-08 09:21:01",
+      "jie": "小暑"
+    },
+    {
+      "input": {
+        "date": "1910-08-08",
+        "time": "17:57:08"
+      },
+      "expected": {
+        "month": "未"
+      },
+      "term": "1910-08-08 18:57:08",
+      "jie": "立秋"
+    },
+    {
+      "input": {
+        "date": "1910-08-08",
+        "time": "19:57:08"
+      },
+      "expected": {
+        "month": "申"
+      },
+      "term": "1910-08-08 18:57:08",
+      "jie": "立秋"
+    },
+    {
+      "input": {
+        "date": "1910-09-08",
+        "time": "20:22:09"
+      },
+      "expected": {
+        "month": "申"
+      },
+      "term": "1910-09-08 21:22:09",
+      "jie": "白露"
+    },
+    {
+      "input": {
+        "date": "1910-09-08",
+        "time": "22:22:09"
+      },
+      "expected": {
+        "month": "酉"
+      },
+      "term": "1910-09-08 21:22:09",
+      "jie": "白露"
+    },
+    {
+      "input": {
+        "date": "1910-10-09",
+        "time": "11:21:05"
+      },
+      "expected": {
+        "month": "酉"
+      },
+      "term": "1910-10-09 12:21:05",
+      "jie": "寒露"
+    },
+    {
+      "input": {
+        "date": "1910-10-09",
+        "time": "13:21:05"
+      },
+      "expected": {
+        "month": "戌"
+      },
+      "term": "1910-10-09 12:21:05",
+      "jie": "寒露"
+    },
+    {
+      "input": {
+        "date": "1910-11-08",
+        "time": "13:53:23"
+      },
+      "expected": {
+        "month": "戌"
+      },
+      "term": "1910-11-08 14:53:23",
+      "jie": "立冬"
+    },
+    {
+      "input": {
+        "date": "1910-11-08",
+        "time": "15:53:23"
+      },
+      "expected": {
+        "month": "亥"
+      },
+      "term": "1910-11-08 14:53:23",
+      "jie": "立冬"
+    },
+    {
+      "input": {
+        "date": "1910-12-08",
+        "time": "06:16:52"
+      },
+      "expected": {
+        "month": "亥"
+      },
+      "term": "1910-12-08 07:16:52",
+      "jie": "大雪"
+    },
+    {
+      "input": {
+        "date": "1910-12-08",
+        "time": "08:16:52"
+      },
+      "expected": {
+        "month": "子"
+      },
+      "term": "1910-12-08 07:16:52",
+      "jie": "大雪"
+    },
+    {
+      "input": {
+        "date": "1920-01-06",
+        "time": "21:40:46"
+      },
+      "expected": {
+        "month": "子"
+      },
+      "term": "1920-01-06 22:40:46",
+      "jie": "小寒"
+    },
+    {
+      "input": {
+        "date": "1920-01-06",
+        "time": "23:40:46"
+      },
+      "expected": {
+        "month": "丑"
+      },
+      "term": "1920-01-06 22:40:46",
+      "jie": "小寒"
+    },
+    {
+      "input": {
+        "date": "1920-02-05",
+        "time": "09:26:26"
+      },
+      "expected": {
+        "month": "丑"
+      },
+      "term": "1920-02-05 10:26:26",
+      "jie": "立春"
+    },
+    {
+      "input": {
+        "date": "1920-02-05",
+        "time": "11:26:26"
+      },
+      "expected": {
+        "month": "寅"
+      },
+      "term": "1920-02-05 10:26:26",
+      "jie": "立春"
+    },
+    {
+      "input": {
+        "date": "1920-03-06",
+        "time": "03:51:02"
+      },
+      "expected": {
+        "month": "寅"
+      },
+      "term": "1920-03-06 04:51:02",
+      "jie": "惊蛰"
+    },
+    {
+      "input": {
+        "date": "1920-03-06",
+        "time": "05:51:02"
+      },
+      "expected": {
+        "month": "卯"
+      },
+      "term": "1920-03-06 04:51:02",
+      "jie": "惊蛰"
+    },
+    {
+      "input": {
+        "date": "1920-04-05",
+        "time": "09:14:54"
+      },
+      "expected": {
+        "month": "卯"
+      },
+      "term": "1920-04-05 10:14:54",
+      "jie": "清明"
+    },
+    {
+      "input": {
+        "date": "1920-04-05",
+        "time": "11:14:54"
+      },
+      "expected": {
+        "month": "辰"
+      },
+      "term": "1920-04-05 10:14:54",
+      "jie": "清明"
+    },
+    {
+      "input": {
+        "date": "1920-05-06",
+        "time": "03:11:16"
+      },
+      "expected": {
+        "month": "辰"
+      },
+      "term": "1920-05-06 04:11:16",
+      "jie": "立夏"
+    },
+    {
+      "input": {
+        "date": "1920-05-06",
+        "time": "05:11:16"
+      },
+      "expected": {
+        "month": "巳"
+      },
+      "term": "1920-05-06 04:11:16",
+      "jie": "立夏"
+    },
+    {
+      "input": {
+        "date": "1920-06-06",
+        "time": "07:50:22"
+      },
+      "expected": {
+        "month": "巳"
+      },
+      "term": "1920-06-06 08:50:22",
+      "jie": "芒种"
+    },
+    {
+      "input": {
+        "date": "1920-06-06",
+        "time": "09:50:22"
+      },
+      "expected": {
+        "month": "午"
+      },
+      "term": "1920-06-06 08:50:22",
+      "jie": "芒种"
+    },
+    {
+      "input": {
+        "date": "1920-07-07",
+        "time": "18:18:36"
+      },
+      "expected": {
+        "month": "午"
+      },
+      "term": "1920-07-07 19:18:36",
+      "jie": "小暑"
+    },
+    {
+      "input": {
+        "date": "1920-07-07",
+        "time": "20:18:36"
+      },
+      "expected": {
+        "month": "未"
+      },
+      "term": "1920-07-07 19:18:36",
+      "jie": "小暑"
+    },
+    {
+      "input": {
+        "date": "1920-08-08",
+        "time": "03:58:14"
+      },
+      "expected": {
+        "month": "未"
+      },
+      "term": "1920-08-08 04:58:14",
+      "jie": "立秋"
+    },
+    {
+      "input": {
+        "date": "1920-08-08",
+        "time": "05:58:14"
+      },
+      "expected": {
+        "month": "申"
+      },
+      "term": "1920-08-08 04:58:14",
+      "jie": "立秋"
+    },
+    {
+      "input": {
+        "date": "1920-09-08",
+        "time": "06:26:31"
+      },
+      "expected": {
+        "month": "申"
+      },
+      "term": "1920-09-08 07:26:31",
+      "jie": "白露"
+    },
+    {
+      "input": {
+        "date": "1920-09-08",
+        "time": "08:26:31"
+      },
+      "expected": {
+        "month": "酉"
+      },
+      "term": "1920-09-08 07:26:31",
+      "jie": "白露"
+    },
+    {
+      "input": {
+        "date": "1920-10-08",
+        "time": "21:29:08"
+      },
+      "expected": {
+        "month": "酉"
+      },
+      "term": "1920-10-08 22:29:08",
+      "jie": "寒露"
+    },
+    {
+      "input": {
+        "date": "1920-10-08",
+        "time": "23:29:08"
+      },
+      "expected": {
+        "month": "戌"
+      },
+      "term": "1920-10-08 22:29:08",
+      "jie": "寒露"
+    },
+    {
+      "input": {
+        "date": "1920-11-08",
+        "time": "00:04:53"
+      },
+      "expected": {
+        "month": "戌"
+      },
+      "term": "1920-11-08 01:04:53",
+      "jie": "立冬"
+    },
+    {
+      "input": {
+        "date": "1920-11-08",
+        "time": "02:04:53"
+      },
+      "expected": {
+        "month": "亥"
+      },
+      "term": "1920-11-08 01:04:53",
+      "jie": "立冬"
+    },
+    {
+      "input": {
+        "date": "1920-12-07",
+        "time": "16:30:15"
+      },
+      "expected": {
+        "month": "亥"
+      },
+      "term": "1920-12-07 17:30:15",
+      "jie": "大雪"
+    },
+    {
+      "input": {
+        "date": "1920-12-07",
+        "time": "18:30:15"
+      },
+      "expected": {
+        "month": "子"
+      },
+      "term": "1920-12-07 17:30:15",
+      "jie": "大雪"
+    },
+    {
+      "input": {
+        "date": "1930-01-06",
+        "time": "08:02:31"
+      },
+      "expected": {
+        "month": "子"
+      },
+      "term": "1930-01-06 09:02:31",
+      "jie": "小寒"
+    },
+    {
+      "input": {
+        "date": "1930-01-06",
+        "time": "10:02:31"
+      },
+      "expected": {
+        "month": "丑"
+      },
+      "term": "1930-01-06 09:02:31",
+      "jie": "小寒"
+    },
+    {
+      "input": {
+        "date": "1930-02-04",
+        "time": "19:51:07"
+      },
+      "expected": {
+        "month": "丑"
+      },
+      "term": "1930-02-04 20:51:07",
+      "jie": "立春"
+    },
+    {
+      "input": {
+        "date": "1930-02-04",
+        "time": "21:51:07"
+      },
+      "expected": {
+        "month": "寅"
+      },
+      "term": "1930-02-04 20:51:07",
+      "jie": "立春"
+    },
+    {
+      "input": {
+        "date": "1930-03-06",
+        "time": "14:16:33"
+      },
+      "expected": {
+        "month": "寅"
+      },
+      "term": "1930-03-06 15:16:33",
+      "jie": "惊蛰"
+    },
+    {
+      "input": {
+        "date": "1930-03-06",
+        "time": "16:16:33"
+      },
+      "expected": {
+        "month": "卯"
+      },
+      "term": "1930-03-06 15:16:33",
+      "jie": "惊蛰"
+    },
+    {
+      "input": {
+        "date": "1930-04-05",
+        "time": "19:37:21"
+      },
+      "expected": {
+        "month": "卯"
+      },
+      "term": "1930-04-05 20:37:21",
+      "jie": "清明"
+    },
+    {
+      "input": {
+        "date": "1930-04-05",
+        "time": "21:37:21"
+      },
+      "expected": {
+        "month": "辰"
+      },
+      "term": "1930-04-05 20:37:21",
+      "jie": "清明"
+    },
+    {
+      "input": {
+        "date": "1930-05-06",
+        "time": "13:26:58"
+      },
+      "expected": {
+        "month": "辰"
+      },
+      "term": "1930-05-06 14:26:58",
+      "jie": "立夏"
+    },
+    {
+      "input": {
+        "date": "1930-05-06",
+        "time": "15:26:58"
+      },
+      "expected": {
+        "month": "巳"
+      },
+      "term": "1930-05-06 14:26:58",
+      "jie": "立夏"
+    },
+    {
+      "input": {
+        "date": "1930-06-06",
+        "time": "17:58:01"
+      },
+      "expected": {
+        "month": "巳"
+      },
+      "term": "1930-06-06 18:58:01",
+      "jie": "芒种"
+    },
+    {
+      "input": {
+        "date": "1930-06-06",
+        "time": "19:58:01"
+      },
+      "expected": {
+        "month": "午"
+      },
+      "term": "1930-06-06 18:58:01",
+      "jie": "芒种"
+    },
+    {
+      "input": {
+        "date": "1930-07-08",
+        "time": "04:19:39"
+      },
+      "expected": {
+        "month": "午"
+      },
+      "term": "1930-07-08 05:19:39",
+      "jie": "小暑"
+    },
+    {
+      "input": {
+        "date": "1930-07-08",
+        "time": "06:19:39"
+      },
+      "expected": {
+        "month": "未"
+      },
+      "term": "1930-07-08 05:19:39",
+      "jie": "小暑"
+    },
+    {
+      "input": {
+        "date": "1930-08-08",
+        "time": "13:56:57"
+      },
+      "expected": {
+        "month": "未"
+      },
+      "term": "1930-08-08 14:56:57",
+      "jie": "立秋"
+    },
+    {
+      "input": {
+        "date": "1930-08-08",
+        "time": "15:56:57"
+      },
+      "expected": {
+        "month": "申"
+      },
+      "term": "1930-08-08 14:56:57",
+      "jie": "立秋"
+    },
+    {
+      "input": {
+        "date": "1930-09-08",
+        "time": "16:28:22"
+      },
+      "expected": {
+        "month": "申"
+      },
+      "term": "1930-09-08 17:28:22",
+      "jie": "白露"
+    },
+    {
+      "input": {
+        "date": "1930-09-08",
+        "time": "18:28:22"
+      },
+      "expected": {
+        "month": "酉"
+      },
+      "term": "1930-09-08 17:28:22",
+      "jie": "白露"
+    },
+    {
+      "input": {
+        "date": "1930-10-09",
+        "time": "07:37:28"
+      },
+      "expected": {
+        "month": "酉"
+      },
+      "term": "1930-10-09 08:37:28",
+      "jie": "寒露"
+    },
+    {
+      "input": {
+        "date": "1930-10-09",
+        "time": "09:37:28"
+      },
+      "expected": {
+        "month": "戌"
+      },
+      "term": "1930-10-09 08:37:28",
+      "jie": "寒露"
+    },
+    {
+      "input": {
+        "date": "1930-11-08",
+        "time": "10:20:11"
+      },
+      "expected": {
+        "month": "戌"
+      },
+      "term": "1930-11-08 11:20:11",
+      "jie": "立冬"
+    },
+    {
+      "input": {
+        "date": "1930-11-08",
+        "time": "12:20:11"
+      },
+      "expected": {
+        "month": "亥"
+      },
+      "term": "1930-11-08 11:20:11",
+      "jie": "立冬"
+    },
+    {
+      "input": {
+        "date": "1930-12-08",
+        "time": "02:50:36"
+      },
+      "expected": {
+        "month": "亥"
+      },
+      "term": "1930-12-08 03:50:36",
+      "jie": "大雪"
+    },
+    {
+      "input": {
+        "date": "1930-12-08",
+        "time": "04:50:36"
+      },
+      "expected": {
+        "month": "子"
+      },
+      "term": "1930-12-08 03:50:36",
+      "jie": "大雪"
+    },
+    {
+      "input": {
+        "date": "1940-01-06",
+        "time": "18:23:40"
+      },
+      "expected": {
+        "month": "子"
+      },
+      "term": "1940-01-06 19:23:40",
+      "jie": "小寒"
+    },
+    {
+      "input": {
+        "date": "1940-01-06",
+        "time": "20:23:40"
+      },
+      "expected": {
+        "month": "丑"
+      },
+      "term": "1940-01-06 19:23:40",
+      "jie": "小寒"
+    },
+    {
+      "input": {
+        "date": "1940-02-05",
+        "time": "06:07:31"
+      },
+      "expected": {
+        "month": "丑"
+      },
+      "term": "1940-02-05 07:07:31",
+      "jie": "立春"
+    },
+    {
+      "input": {
+        "date": "1940-02-05",
+        "time": "08:07:31"
+      },
+      "expected": {
+        "month": "寅"
+      },
+      "term": "1940-02-05 07:07:31",
+      "jie": "立春"
+    },
+    {
+      "input": {
+        "date": "1940-03-06",
+        "time": "00:23:57"
+      },
+      "expected": {
+        "month": "寅"
+      },
+      "term": "1940-03-06 01:23:57",
+      "jie": "惊蛰"
+    },
+    {
+      "input": {
+        "date": "1940-03-06",
+        "time": "02:23:57"
+      },
+      "expected": {
+        "month": "卯"
+      },
+      "term": "1940-03-06 01:23:57",
+      "jie": "惊蛰"
+    },
+    {
+      "input": {
+        "date": "1940-04-05",
+        "time": "05:34:33"
+      },
+      "expected": {
+        "month": "卯"
+      },
+      "term": "1940-04-05 06:34:33",
+      "jie": "清明"
+    },
+    {
+      "input": {
+        "date": "1940-04-05",
+        "time": "07:34:33"
+      },
+      "expected": {
+        "month": "辰"
+      },
+      "term": "1940-04-05 06:34:33",
+      "jie": "清明"
+    },
+    {
+      "input": {
+        "date": "1940-05-05",
+        "time": "23:16:15"
+      },
+      "expected": {
+        "month": "辰"
+      },
+      "term": "1940-05-06 00:16:15",
+      "jie": "立夏"
+    },
+    {
+      "input": {
+        "date": "1940-05-06",
+        "time": "01:16:15"
+      },
+      "expected": {
+        "month": "巳"
+      },
+      "term": "1940-05-06 00:16:15",
+      "jie": "立夏"
+    },
+    {
+      "input": {
+        "date": "1940-06-06",
+        "time": "03:44:02"
+      },
+      "expected": {
+        "month": "巳"
+      },
+      "term": "1940-06-06 04:44:02",
+      "jie": "芒种"
+    },
+    {
+      "input": {
+        "date": "1940-06-06",
+        "time": "05:44:02"
+      },
+      "expected": {
+        "month": "午"
+      },
+      "term": "1940-06-06 04:44:02",
+      "jie": "芒种"
+    },
+    {
+      "input": {
+        "date": "1940-07-07",
+        "time": "14:08:00"
+      },
+      "expected": {
+        "month": "午"
+      },
+      "term": "1940-07-07 15:08:00",
+      "jie": "小暑"
+    },
+    {
+      "input": {
+        "date": "1940-07-07",
+        "time": "16:08:00"
+      },
+      "expected": {
+        "month": "未"
+      },
+      "term": "1940-07-07 15:08:00",
+      "jie": "小暑"
+    },
+    {
+      "input": {
+        "date": "1940-08-07",
+        "time": "23:51:28"
+      },
+      "expected": {
+        "month": "未"
+      },
+      "term": "1940-08-08 00:51:28",
+      "jie": "立秋"
+    },
+    {
+      "input": {
+        "date": "1940-08-08",
+        "time": "01:51:28"
+      },
+      "expected": {
+        "month": "申"
+      },
+      "term": "1940-08-08 00:51:28",
+      "jie": "立秋"
+    },
+    {
+      "input": {
+        "date": "1940-09-08",
+        "time": "02:29:13"
+      },
+      "expected": {
+        "month": "申"
+      },
+      "term": "1940-09-08 03:29:13",
+      "jie": "白露"
+    },
+    {
+      "input": {
+        "date": "1940-09-08",
+        "time": "04:29:13"
+      },
+      "expected": {
+        "month": "酉"
+      },
+      "term": "1940-09-08 03:29:13",
+      "jie": "白露"
+    },
+    {
+      "input": {
+        "date": "1940-10-08",
+        "time": "17:42:23"
+      },
+      "expected": {
+        "month": "酉"
+      },
+      "term": "1940-10-08 18:42:23",
+      "jie": "寒露"
+    },
+    {
+      "input": {
+        "date": "1940-10-08",
+        "time": "19:42:23"
+      },
+      "expected": {
+        "month": "戌"
+      },
+      "term": "1940-10-08 18:42:23",
+      "jie": "寒露"
+    },
+    {
+      "input": {
+        "date": "1940-11-07",
+        "time": "20:26:45"
+      },
+      "expected": {
+        "month": "戌"
+      },
+      "term": "1940-11-07 21:26:45",
+      "jie": "立冬"
+    },
+    {
+      "input": {
+        "date": "1940-11-07",
+        "time": "22:26:45"
+      },
+      "expected": {
+        "month": "亥"
+      },
+      "term": "1940-11-07 21:26:45",
+      "jie": "立冬"
+    },
+    {
+      "input": {
+        "date": "1940-12-07",
+        "time": "12:57:50"
+      },
+      "expected": {
+        "month": "亥"
+      },
+      "term": "1940-12-07 13:57:50",
+      "jie": "大雪"
+    },
+    {
+      "input": {
+        "date": "1940-12-07",
+        "time": "14:57:50"
+      },
+      "expected": {
+        "month": "子"
+      },
+      "term": "1940-12-07 13:57:50",
+      "jie": "大雪"
+    },
+    {
+      "input": {
+        "date": "1950-01-06",
+        "time": "04:38:42"
+      },
+      "expected": {
+        "month": "子"
+      },
+      "term": "1950-01-06 05:38:42",
+      "jie": "小寒"
+    },
+    {
+      "input": {
+        "date": "1950-01-06",
+        "time": "06:38:42"
+      },
+      "expected": {
+        "month": "丑"
+      },
+      "term": "1950-01-06 05:38:42",
+      "jie": "小寒"
+    },
+    {
+      "input": {
+        "date": "1950-02-04",
+        "time": "16:20:45"
+      },
+      "expected": {
+        "month": "丑"
+      },
+      "term": "1950-02-04 17:20:45",
+      "jie": "立春"
+    },
+    {
+      "input": {
+        "date": "1950-02-04",
+        "time": "18:20:45"
+      },
+      "expected": {
+        "month": "寅"
+      },
+      "term": "1950-02-04 17:20:45",
+      "jie": "立春"
+    },
+    {
+      "input": {
+        "date": "1950-03-06",
+        "time": "10:35:26"
+      },
+      "expected": {
+        "month": "寅"
+      },
+      "term": "1950-03-06 11:35:26",
+      "jie": "惊蛰"
+    },
+    {
+      "input": {
+        "date": "1950-03-06",
+        "time": "12:35:26"
+      },
+      "expected": {
+        "month": "卯"
+      },
+      "term": "1950-03-06 11:35:26",
+      "jie": "惊蛰"
+    },
+    {
+      "input": {
+        "date": "1950-04-05",
+        "time": "15:44:27"
+      },
+      "expected": {
+        "month": "卯"
+      },
+      "term": "1950-04-05 16:44:27",
+      "jie": "清明"
+    },
+    {
+      "input": {
+        "date": "1950-04-05",
+        "time": "17:44:27"
+      },
+      "expected": {
+        "month": "辰"
+      },
+      "term": "1950-04-05 16:44:27",
+      "jie": "清明"
+    },
+    {
+      "input": {
+        "date": "1950-05-06",
+        "time": "09:24:41"
+      },
+      "expected": {
+        "month": "辰"
+      },
+      "term": "1950-05-06 10:24:41",
+      "jie": "立夏"
+    },
+    {
+      "input": {
+        "date": "1950-05-06",
+        "time": "11:24:41"
+      },
+      "expected": {
+        "month": "巳"
+      },
+      "term": "1950-05-06 10:24:41",
+      "jie": "立夏"
+    },
+    {
+      "input": {
+        "date": "1950-06-06",
+        "time": "13:50:59"
+      },
+      "expected": {
+        "month": "巳"
+      },
+      "term": "1950-06-06 14:50:59",
+      "jie": "芒种"
+    },
+    {
+      "input": {
+        "date": "1950-06-06",
+        "time": "15:50:59"
+      },
+      "expected": {
+        "month": "午"
+      },
+      "term": "1950-06-06 14:50:59",
+      "jie": "芒种"
+    },
+    {
+      "input": {
+        "date": "1950-07-08",
+        "time": "00:13:17"
+      },
+      "expected": {
+        "month": "午"
+      },
+      "term": "1950-07-08 01:13:17",
+      "jie": "小暑"
+    },
+    {
+      "input": {
+        "date": "1950-07-08",
+        "time": "02:13:17"
+      },
+      "expected": {
+        "month": "未"
+      },
+      "term": "1950-07-08 01:13:17",
+      "jie": "小暑"
+    },
+    {
+      "input": {
+        "date": "1950-08-08",
+        "time": "09:55:11"
+      },
+      "expected": {
+        "month": "未"
+      },
+      "term": "1950-08-08 10:55:11",
+      "jie": "立秋"
+    },
+    {
+      "input": {
+        "date": "1950-08-08",
+        "time": "11:55:11"
+      },
+      "expected": {
+        "month": "申"
+      },
+      "term": "1950-08-08 10:55:11",
+      "jie": "立秋"
+    },
+    {
+      "input": {
+        "date": "1950-09-08",
+        "time": "12:33:38"
+      },
+      "expected": {
+        "month": "申"
+      },
+      "term": "1950-09-08 13:33:38",
+      "jie": "白露"
+    },
+    {
+      "input": {
+        "date": "1950-09-08",
+        "time": "14:33:38"
+      },
+      "expected": {
+        "month": "酉"
+      },
+      "term": "1950-09-08 13:33:38",
+      "jie": "白露"
+    },
+    {
+      "input": {
+        "date": "1950-10-09",
+        "time": "03:51:39"
+      },
+      "expected": {
+        "month": "酉"
+      },
+      "term": "1950-10-09 04:51:39",
+      "jie": "寒露"
+    },
+    {
+      "input": {
+        "date": "1950-10-09",
+        "time": "05:51:39"
+      },
+      "expected": {
+        "month": "戌"
+      },
+      "term": "1950-10-09 04:51:39",
+      "jie": "寒露"
+    },
+    {
+      "input": {
+        "date": "1950-11-08",
+        "time": "06:43:43"
+      },
+      "expected": {
+        "month": "戌"
+      },
+      "term": "1950-11-08 07:43:43",
+      "jie": "立冬"
+    },
+    {
+      "input": {
+        "date": "1950-11-08",
+        "time": "08:43:43"
+      },
+      "expected": {
+        "month": "亥"
+      },
+      "term": "1950-11-08 07:43:43",
+      "jie": "立冬"
+    },
+    {
+      "input": {
+        "date": "1950-12-07",
+        "time": "23:21:39"
+      },
+      "expected": {
+        "month": "亥"
+      },
+      "term": "1950-12-08 00:21:39",
+      "jie": "大雪"
+    },
+    {
+      "input": {
+        "date": "1950-12-08",
+        "time": "01:21:39"
+      },
+      "expected": {
+        "month": "子"
+      },
+      "term": "1950-12-08 00:21:39",
+      "jie": "大雪"
+    },
+    {
+      "input": {
+        "date": "1960-01-06",
+        "time": "14:42:27"
+      },
+      "expected": {
+        "month": "子"
+      },
+      "term": "1960-01-06 15:42:27",
+      "jie": "小寒"
+    },
+    {
+      "input": {
+        "date": "1960-01-06",
+        "time": "16:42:27"
+      },
+      "expected": {
+        "month": "丑"
+      },
+      "term": "1960-01-06 15:42:27",
+      "jie": "小寒"
+    },
+    {
+      "input": {
+        "date": "1960-02-05",
+        "time": "02:23:08"
+      },
+      "expected": {
+        "month": "丑"
+      },
+      "term": "1960-02-05 03:23:08",
+      "jie": "立春"
+    },
+    {
+      "input": {
+        "date": "1960-02-05",
+        "time": "04:23:08"
+      },
+      "expected": {
+        "month": "寅"
+      },
+      "term": "1960-02-05 03:23:08",
+      "jie": "立春"
+    },
+    {
+      "input": {
+        "date": "1960-03-05",
+        "time": "20:36:06"
+      },
+      "expected": {
+        "month": "寅"
+      },
+      "term": "1960-03-05 21:36:06",
+      "jie": "惊蛰"
+    },
+    {
+      "input": {
+        "date": "1960-03-05",
+        "time": "22:36:06"
+      },
+      "expected": {
+        "month": "卯"
+      },
+      "term": "1960-03-05 21:36:06",
+      "jie": "惊蛰"
+    },
+    {
+      "input": {
+        "date": "1960-04-05",
+        "time": "01:43:32"
+      },
+      "expected": {
+        "month": "卯"
+      },
+      "term": "1960-04-05 02:43:32",
+      "jie": "清明"
+    },
+    {
+      "input": {
+        "date": "1960-04-05",
+        "time": "03:43:32"
+      },
+      "expected": {
+        "month": "辰"
+      },
+      "term": "1960-04-05 02:43:32",
+      "jie": "清明"
+    },
+    {
+      "input": {
+        "date": "1960-05-05",
+        "time": "19:22:33"
+      },
+      "expected": {
+        "month": "辰"
+      },
+      "term": "1960-05-05 20:22:33",
+      "jie": "立夏"
+    },
+    {
+      "input": {
+        "date": "1960-05-05",
+        "time": "21:22:33"
+      },
+      "expected": {
+        "month": "巳"
+      },
+      "term": "1960-05-05 20:22:33",
+      "jie": "立夏"
+    },
+    {
+      "input": {
+        "date": "1960-06-05",
+        "time": "23:48:33"
+      },
+      "expected": {
+        "month": "巳"
+      },
+      "term": "1960-06-06 00:48:33",
+      "jie": "芒种"
+    },
+    {
+      "input": {
+        "date": "1960-06-06",
+        "time": "01:48:33"
+      },
+      "expected": {
+        "month": "午"
+      },
+      "term": "1960-06-06 00:48:33",
+      "jie": "芒种"
+    },
+    {
+      "input": {
+        "date": "1960-07-07",
+        "time": "10:12:38"
+      },
+      "expected": {
+        "month": "午"
+      },
+      "term": "1960-07-07 11:12:38",
+      "jie": "小暑"
+    },
+    {
+      "input": {
+        "date": "1960-07-07",
+        "time": "12:12:38"
+      },
+      "expected": {
+        "month": "未"
+      },
+      "term": "1960-07-07 11:12:38",
+      "jie": "小暑"
+    },
+    {
+      "input": {
+        "date": "1960-08-07",
+        "time": "19:59:44"
+      },
+      "expected": {
+        "month": "未"
+      },
+      "term": "1960-08-07 20:59:44",
+      "jie": "立秋"
+    },
+    {
+      "input": {
+        "date": "1960-08-07",
+        "time": "21:59:44"
+      },
+      "expected": {
+        "month": "申"
+      },
+      "term": "1960-08-07 20:59:44",
+      "jie": "立秋"
+    },
+    {
+      "input": {
+        "date": "1960-09-07",
+        "time": "22:45:21"
+      },
+      "expected": {
+        "month": "申"
+      },
+      "term": "1960-09-07 23:45:21",
+      "jie": "白露"
+    },
+    {
+      "input": {
+        "date": "1960-09-08",
+        "time": "00:45:21"
+      },
+      "expected": {
+        "month": "酉"
+      },
+      "term": "1960-09-07 23:45:21",
+      "jie": "白露"
+    },
+    {
+      "input": {
+        "date": "1960-10-08",
+        "time": "14:08:39"
+      },
+      "expected": {
+        "month": "酉"
+      },
+      "term": "1960-10-08 15:08:39",
+      "jie": "寒露"
+    },
+    {
+      "input": {
+        "date": "1960-10-08",
+        "time": "16:08:39"
+      },
+      "expected": {
+        "month": "戌"
+      },
+      "term": "1960-10-08 15:08:39",
+      "jie": "寒露"
+    },
+    {
+      "input": {
+        "date": "1960-11-07",
+        "time": "17:02:00"
+      },
+      "expected": {
+        "month": "戌"
+      },
+      "term": "1960-11-07 18:02:00",
+      "jie": "立冬"
+    },
+    {
+      "input": {
+        "date": "1960-11-07",
+        "time": "19:02:00"
+      },
+      "expected": {
+        "month": "亥"
+      },
+      "term": "1960-11-07 18:02:00",
+      "jie": "立冬"
+    },
+    {
+      "input": {
+        "date": "1960-12-07",
+        "time": "09:37:43"
+      },
+      "expected": {
+        "month": "亥"
+      },
+      "term": "1960-12-07 10:37:43",
+      "jie": "大雪"
+    },
+    {
+      "input": {
+        "date": "1960-12-07",
+        "time": "11:37:43"
+      },
+      "expected": {
+        "month": "子"
+      },
+      "term": "1960-12-07 10:37:43",
+      "jie": "大雪"
+    },
+    {
+      "input": {
+        "date": "1970-01-06",
+        "time": "01:01:39"
+      },
+      "expected": {
+        "month": "子"
+      },
+      "term": "1970-01-06 02:01:39",
+      "jie": "小寒"
+    },
+    {
+      "input": {
+        "date": "1970-01-06",
+        "time": "03:01:39"
+      },
+      "expected": {
+        "month": "丑"
+      },
+      "term": "1970-01-06 02:01:39",
+      "jie": "小寒"
+    },
+    {
+      "input": {
+        "date": "1970-02-04",
+        "time": "12:45:41"
+      },
+      "expected": {
+        "month": "丑"
+      },
+      "term": "1970-02-04 13:45:41",
+      "jie": "立春"
+    },
+    {
+      "input": {
+        "date": "1970-02-04",
+        "time": "14:45:41"
+      },
+      "expected": {
+        "month": "寅"
+      },
+      "term": "1970-02-04 13:45:41",
+      "jie": "立春"
+    },
+    {
+      "input": {
+        "date": "1970-03-06",
+        "time": "06:58:26"
+      },
+      "expected": {
+        "month": "寅"
+      },
+      "term": "1970-03-06 07:58:26",
+      "jie": "惊蛰"
+    },
+    {
+      "input": {
+        "date": "1970-03-06",
+        "time": "08:58:26"
+      },
+      "expected": {
+        "month": "卯"
+      },
+      "term": "1970-03-06 07:58:26",
+      "jie": "惊蛰"
+    },
+    {
+      "input": {
+        "date": "1970-04-05",
+        "time": "12:01:44"
+      },
+      "expected": {
+        "month": "卯"
+      },
+      "term": "1970-04-05 13:01:44",
+      "jie": "清明"
+    },
+    {
+      "input": {
+        "date": "1970-04-05",
+        "time": "14:01:44"
+      },
+      "expected": {
+        "month": "辰"
+      },
+      "term": "1970-04-05 13:01:44",
+      "jie": "清明"
+    },
+    {
+      "input": {
+        "date": "1970-05-06",
+        "time": "05:33:47"
+      },
+      "expected": {
+        "month": "辰"
+      },
+      "term": "1970-05-06 06:33:47",
+      "jie": "立夏"
+    },
+    {
+      "input": {
+        "date": "1970-05-06",
+        "time": "07:33:47"
+      },
+      "expected": {
+        "month": "巳"
+      },
+      "term": "1970-05-06 06:33:47",
+      "jie": "立夏"
+    },
+    {
+      "input": {
+        "date": "1970-06-06",
+        "time": "09:52:13"
+      },
+      "expected": {
+        "month": "巳"
+      },
+      "term": "1970-06-06 10:52:13",
+      "jie": "芒种"
+    },
+    {
+      "input": {
+        "date": "1970-06-06",
+        "time": "11:52:13"
+      },
+      "expected": {
+        "month": "午"
+      },
+      "term": "1970-06-06 10:52:13",
+      "jie": "芒种"
+    },
+    {
+      "input": {
+        "date": "1970-07-07",
+        "time": "20:10:31"
+      },
+      "expected": {
+        "month": "午"
+      },
+      "term": "1970-07-07 21:10:31",
+      "jie": "小暑"
+    },
+    {
+      "input": {
+        "date": "1970-07-07",
+        "time": "22:10:31"
+      },
+      "expected": {
+        "month": "未"
+      },
+      "term": "1970-07-07 21:10:31",
+      "jie": "小暑"
+    },
+    {
+      "input": {
+        "date": "1970-08-08",
+        "time": "05:54:05"
+      },
+      "expected": {
+        "month": "未"
+      },
+      "term": "1970-08-08 06:54:05",
+      "jie": "立秋"
+    },
+    {
+      "input": {
+        "date": "1970-08-08",
+        "time": "07:54:05"
+      },
+      "expected": {
+        "month": "申"
+      },
+      "term": "1970-08-08 06:54:05",
+      "jie": "立秋"
+    },
+    {
+      "input": {
+        "date": "1970-09-08",
+        "time": "08:37:53"
+      },
+      "expected": {
+        "month": "申"
+      },
+      "term": "1970-09-08 09:37:53",
+      "jie": "白露"
+    },
+    {
+      "input": {
+        "date": "1970-09-08",
+        "time": "10:37:53"
+      },
+      "expected": {
+        "month": "酉"
+      },
+      "term": "1970-09-08 09:37:53",
+      "jie": "白露"
+    },
+    {
+      "input": {
+        "date": "1970-10-09",
+        "time": "00:01:32"
+      },
+      "expected": {
+        "month": "酉"
+      },
+      "term": "1970-10-09 01:01:32",
+      "jie": "寒露"
+    },
+    {
+      "input": {
+        "date": "1970-10-09",
+        "time": "02:01:32"
+      },
+      "expected": {
+        "month": "戌"
+      },
+      "term": "1970-10-09 01:01:32",
+      "jie": "寒露"
+    },
+    {
+      "input": {
+        "date": "1970-11-08",
+        "time": "02:57:42"
+      },
+      "expected": {
+        "month": "戌"
+      },
+      "term": "1970-11-08 03:57:42",
+      "jie": "立冬"
+    },
+    {
+      "input": {
+        "date": "1970-11-08",
+        "time": "04:57:42"
+      },
+      "expected": {
+        "month": "亥"
+      },
+      "term": "1970-11-08 03:57:42",
+      "jie": "立冬"
+    },
+    {
+      "input": {
+        "date": "1970-12-07",
+        "time": "19:37:18"
+      },
+      "expected": {
+        "month": "亥"
+      },
+      "term": "1970-12-07 20:37:18",
+      "jie": "大雪"
+    },
+    {
+      "input": {
+        "date": "1970-12-07",
+        "time": "21:37:18"
+      },
+      "expected": {
+        "month": "子"
+      },
+      "term": "1970-12-07 20:37:18",
+      "jie": "大雪"
+    },
+    {
+      "input": {
+        "date": "1980-01-06",
+        "time": "11:28:53"
+      },
+      "expected": {
+        "month": "子"
+      },
+      "term": "1980-01-06 12:28:53",
+      "jie": "小寒"
+    },
+    {
+      "input": {
+        "date": "1980-01-06",
+        "time": "13:28:53"
+      },
+      "expected": {
+        "month": "丑"
+      },
+      "term": "1980-01-06 12:28:53",
+      "jie": "小寒"
+    },
+    {
+      "input": {
+        "date": "1980-02-04",
+        "time": "23:09:27"
+      },
+      "expected": {
+        "month": "丑"
+      },
+      "term": "1980-02-05 00:09:27",
+      "jie": "立春"
+    },
+    {
+      "input": {
+        "date": "1980-02-05",
+        "time": "01:09:27"
+      },
+      "expected": {
+        "month": "寅"
+      },
+      "term": "1980-02-05 00:09:27",
+      "jie": "立春"
+    },
+    {
+      "input": {
+        "date": "1980-03-05",
+        "time": "17:16:29"
+      },
+      "expected": {
+        "month": "寅"
+      },
+      "term": "1980-03-05 18:16:29",
+      "jie": "惊蛰"
+    },
+    {
+      "input": {
+        "date": "1980-03-05",
+        "time": "19:16:29"
+      },
+      "expected": {
+        "month": "卯"
+      },
+      "term": "1980-03-05 18:16:29",
+      "jie": "惊蛰"
+    },
+    {
+      "input": {
+        "date": "1980-04-04",
+        "time": "22:14:41"
+      },
+      "expected": {
+        "month": "卯"
+      },
+      "term": "1980-04-04 23:14:41",
+      "jie": "清明"
+    },
+    {
+      "input": {
+        "date": "1980-04-05",
+        "time": "00:14:41"
+      },
+      "expected": {
+        "month": "辰"
+      },
+      "term": "1980-04-04 23:14:41",
+      "jie": "清明"
+    },
+    {
+      "input": {
+        "date": "1980-05-05",
+        "time": "15:44:28"
+      },
+      "expected": {
+        "month": "辰"
+      },
+      "term": "1980-05-05 16:44:28",
+      "jie": "立夏"
+    },
+    {
+      "input": {
+        "date": "1980-05-05",
+        "time": "17:44:28"
+      },
+      "expected": {
+        "month": "巳"
+      },
+      "term": "1980-05-05 16:44:28",
+      "jie": "立夏"
+    },
+    {
+      "input": {
+        "date": "1980-06-05",
+        "time": "20:03:43"
+      },
+      "expected": {
+        "month": "巳"
+      },
+      "term": "1980-06-05 21:03:43",
+      "jie": "芒种"
+    },
+    {
+      "input": {
+        "date": "1980-06-05",
+        "time": "22:03:43"
+      },
+      "expected": {
+        "month": "午"
+      },
+      "term": "1980-06-05 21:03:43",
+      "jie": "芒种"
+    },
+    {
+      "input": {
+        "date": "1980-07-07",
+        "time": "06:23:56"
+      },
+      "expected": {
+        "month": "午"
+      },
+      "term": "1980-07-07 07:23:56",
+      "jie": "小暑"
+    },
+    {
+      "input": {
+        "date": "1980-07-07",
+        "time": "08:23:56"
+      },
+      "expected": {
+        "month": "未"
+      },
+      "term": "1980-07-07 07:23:56",
+      "jie": "小暑"
+    },
+    {
+      "input": {
+        "date": "1980-08-07",
+        "time": "16:08:30"
+      },
+      "expected": {
+        "month": "未"
+      },
+      "term": "1980-08-07 17:08:30",
+      "jie": "立秋"
+    },
+    {
+      "input": {
+        "date": "1980-08-07",
+        "time": "18:08:30"
+      },
+      "expected": {
+        "month": "申"
+      },
+      "term": "1980-08-07 17:08:30",
+      "jie": "立秋"
+    },
+    {
+      "input": {
+        "date": "1980-09-07",
+        "time": "18:53:26"
+      },
+      "expected": {
+        "month": "申"
+      },
+      "term": "1980-09-07 19:53:26",
+      "jie": "白露"
+    },
+    {
+      "input": {
+        "date": "1980-09-07",
+        "time": "20:53:26"
+      },
+      "expected": {
+        "month": "酉"
+      },
+      "term": "1980-09-07 19:53:26",
+      "jie": "白露"
+    },
+    {
+      "input": {
+        "date": "1980-10-08",
+        "time": "10:19:14"
+      },
+      "expected": {
+        "month": "酉"
+      },
+      "term": "1980-10-08 11:19:14",
+      "jie": "寒露"
+    },
+    {
+      "input": {
+        "date": "1980-10-08",
+        "time": "12:19:14"
+      },
+      "expected": {
+        "month": "戌"
+      },
+      "term": "1980-10-08 11:19:14",
+      "jie": "寒露"
+    },
+    {
+      "input": {
+        "date": "1980-11-07",
+        "time": "13:18:13"
+      },
+      "expected": {
+        "month": "戌"
+      },
+      "term": "1980-11-07 14:18:13",
+      "jie": "立冬"
+    },
+    {
+      "input": {
+        "date": "1980-11-07",
+        "time": "15:18:13"
+      },
+      "expected": {
+        "month": "亥"
+      },
+      "term": "1980-11-07 14:18:13",
+      "jie": "立冬"
+    },
+    {
+      "input": {
+        "date": "1980-12-07",
+        "time": "06:01:15"
+      },
+      "expected": {
+        "month": "亥"
+      },
+      "term": "1980-12-07 07:01:15",
+      "jie": "大雪"
+    },
+    {
+      "input": {
+        "date": "1980-12-07",
+        "time": "08:01:15"
+      },
+      "expected": {
+        "month": "子"
+      },
+      "term": "1980-12-07 07:01:15",
+      "jie": "大雪"
+    },
+    {
+      "input": {
+        "date": "1990-01-05",
+        "time": "21:33:14"
+      },
+      "expected": {
+        "month": "子"
+      },
+      "term": "1990-01-05 22:33:14",
+      "jie": "小寒"
+    },
+    {
+      "input": {
+        "date": "1990-01-05",
+        "time": "23:33:14"
+      },
+      "expected": {
+        "month": "丑"
+      },
+      "term": "1990-01-05 22:33:14",
+      "jie": "小寒"
+    },
+    {
+      "input": {
+        "date": "1990-02-04",
+        "time": "09:14:00"
+      },
+      "expected": {
+        "month": "丑"
+      },
+      "term": "1990-02-04 10:14:00",
+      "jie": "立春"
+    },
+    {
+      "input": {
+        "date": "1990-02-04",
+        "time": "11:14:00"
+      },
+      "expected": {
+        "month": "寅"
+      },
+      "term": "1990-02-04 10:14:00",
+      "jie": "立春"
+    },
+    {
+      "input": {
+        "date": "1990-03-06",
+        "time": "03:19:17"
+      },
+      "expected": {
+        "month": "寅"
+      },
+      "term": "1990-03-06 04:19:17",
+      "jie": "惊蛰"
+    },
+    {
+      "input": {
+        "date": "1990-03-06",
+        "time": "05:19:17"
+      },
+      "expected": {
+        "month": "卯"
+      },
+      "term": "1990-03-06 04:19:17",
+      "jie": "惊蛰"
+    },
+    {
+      "input": {
+        "date": "1990-04-05",
+        "time": "08:12:55"
+      },
+      "expected": {
+        "month": "卯"
+      },
+      "term": "1990-04-05 09:12:55",
+      "jie": "清明"
+    },
+    {
+      "input": {
+        "date": "1990-04-05",
+        "time": "10:12:55"
+      },
+      "expected": {
+        "month": "辰"
+      },
+      "term": "1990-04-05 09:12:55",
+      "jie": "清明"
+    },
+    {
+      "input": {
+        "date": "1990-05-06",
+        "time": "01:35:26"
+      },
+      "expected": {
+        "month": "辰"
+      },
+      "term": "1990-05-06 02:35:26",
+      "jie": "立夏"
+    },
+    {
+      "input": {
+        "date": "1990-05-06",
+        "time": "03:35:26"
+      },
+      "expected": {
+        "month": "巳"
+      },
+      "term": "1990-05-06 02:35:26",
+      "jie": "立夏"
+    },
+    {
+      "input": {
+        "date": "1990-06-06",
+        "time": "05:46:17"
+      },
+      "expected": {
+        "month": "巳"
+      },
+      "term": "1990-06-06 06:46:17",
+      "jie": "芒种"
+    },
+    {
+      "input": {
+        "date": "1990-06-06",
+        "time": "07:46:17"
+      },
+      "expected": {
+        "month": "午"
+      },
+      "term": "1990-06-06 06:46:17",
+      "jie": "芒种"
+    },
+    {
+      "input": {
+        "date": "1990-07-07",
+        "time": "16:00:28"
+      },
+      "expected": {
+        "month": "午"
+      },
+      "term": "1990-07-07 17:00:28",
+      "jie": "小暑"
+    },
+    {
+      "input": {
+        "date": "1990-07-07",
+        "time": "18:00:28"
+      },
+      "expected": {
+        "month": "未"
+      },
+      "term": "1990-07-07 17:00:28",
+      "jie": "小暑"
+    },
+    {
+      "input": {
+        "date": "1990-08-08",
+        "time": "01:45:31"
+      },
+      "expected": {
+        "month": "未"
+      },
+      "term": "1990-08-08 02:45:31",
+      "jie": "立秋"
+    },
+    {
+      "input": {
+        "date": "1990-08-08",
+        "time": "03:45:31"
+      },
+      "expected": {
+        "month": "申"
+      },
+      "term": "1990-08-08 02:45:31",
+      "jie": "立秋"
+    },
+    {
+      "input": {
+        "date": "1990-09-08",
+        "time": "04:37:28"
+      },
+      "expected": {
+        "month": "申"
+      },
+      "term": "1990-09-08 05:37:28",
+      "jie": "白露"
+    },
+    {
+      "input": {
+        "date": "1990-09-08",
+        "time": "06:37:28"
+      },
+      "expected": {
+        "month": "酉"
+      },
+      "term": "1990-09-08 05:37:28",
+      "jie": "白露"
+    },
+    {
+      "input": {
+        "date": "1990-10-08",
+        "time": "20:13:49"
+      },
+      "expected": {
+        "month": "酉"
+      },
+      "term": "1990-10-08 21:13:49",
+      "jie": "寒露"
+    },
+    {
+      "input": {
+        "date": "1990-10-08",
+        "time": "22:13:49"
+      },
+      "expected": {
+        "month": "戌"
+      },
+      "term": "1990-10-08 21:13:49",
+      "jie": "寒露"
+    },
+    {
+      "input": {
+        "date": "1990-11-07",
+        "time": "23:23:29"
+      },
+      "expected": {
+        "month": "戌"
+      },
+      "term": "1990-11-08 00:23:29",
+      "jie": "立冬"
+    },
+    {
+      "input": {
+        "date": "1990-11-08",
+        "time": "01:23:29"
+      },
+      "expected": {
+        "month": "亥"
+      },
+      "term": "1990-11-08 00:23:29",
+      "jie": "立冬"
+    },
+    {
+      "input": {
+        "date": "1990-12-07",
+        "time": "16:14:09"
+      },
+      "expected": {
+        "month": "亥"
+      },
+      "term": "1990-12-07 17:14:09",
+      "jie": "大雪"
+    },
+    {
+      "input": {
+        "date": "1990-12-07",
+        "time": "18:14:09"
+      },
+      "expected": {
+        "month": "子"
+      },
+      "term": "1990-12-07 17:14:09",
+      "jie": "大雪"
+    },
+    {
+      "input": {
+        "date": "2000-01-06",
+        "time": "08:00:42"
+      },
+      "expected": {
+        "month": "子"
+      },
+      "term": "2000-01-06 09:00:42",
+      "jie": "小寒"
+    },
+    {
+      "input": {
+        "date": "2000-01-06",
+        "time": "10:00:42"
+      },
+      "expected": {
+        "month": "丑"
+      },
+      "term": "2000-01-06 09:00:42",
+      "jie": "小寒"
+    },
+    {
+      "input": {
+        "date": "2000-02-04",
+        "time": "19:40:24"
+      },
+      "expected": {
+        "month": "丑"
+      },
+      "term": "2000-02-04 20:40:24",
+      "jie": "立春"
+    },
+    {
+      "input": {
+        "date": "2000-02-04",
+        "time": "21:40:24"
+      },
+      "expected": {
+        "month": "寅"
+      },
+      "term": "2000-02-04 20:40:24",
+      "jie": "立春"
+    },
+    {
+      "input": {
+        "date": "2000-03-05",
+        "time": "13:42:39"
+      },
+      "expected": {
+        "month": "寅"
+      },
+      "term": "2000-03-05 14:42:39",
+      "jie": "惊蛰"
+    },
+    {
+      "input": {
+        "date": "2000-03-05",
+        "time": "15:42:39"
+      },
+      "expected": {
+        "month": "卯"
+      },
+      "term": "2000-03-05 14:42:39",
+      "jie": "惊蛰"
+    },
+    {
+      "input": {
+        "date": "2000-04-04",
+        "time": "18:31:58"
+      },
+      "expected": {
+        "month": "卯"
+      },
+      "term": "2000-04-04 19:31:58",
+      "jie": "清明"
+    },
+    {
+      "input": {
+        "date": "2000-04-04",
+        "time": "20:31:58"
+      },
+      "expected": {
+        "month": "辰"
+      },
+      "term": "2000-04-04 19:31:58",
+      "jie": "清明"
+    },
+    {
+      "input": {
+        "date": "2000-05-05",
+        "time": "11:50:09"
+      },
+      "expected": {
+        "month": "辰"
+      },
+      "term": "2000-05-05 12:50:09",
+      "jie": "立夏"
+    },
+    {
+      "input": {
+        "date": "2000-05-05",
+        "time": "13:50:09"
+      },
+      "expected": {
+        "month": "巳"
+      },
+      "term": "2000-05-05 12:50:09",
+      "jie": "立夏"
+    },
+    {
+      "input": {
+        "date": "2000-06-05",
+        "time": "15:58:34"
+      },
+      "expected": {
+        "month": "巳"
+      },
+      "term": "2000-06-05 16:58:34",
+      "jie": "芒种"
+    },
+    {
+      "input": {
+        "date": "2000-06-05",
+        "time": "17:58:34"
+      },
+      "expected": {
+        "month": "午"
+      },
+      "term": "2000-06-05 16:58:34",
+      "jie": "芒种"
+    },
+    {
+      "input": {
+        "date": "2000-07-07",
+        "time": "02:13:56"
+      },
+      "expected": {
+        "month": "午"
+      },
+      "term": "2000-07-07 03:13:56",
+      "jie": "小暑"
+    },
+    {
+      "input": {
+        "date": "2000-07-07",
+        "time": "04:13:56"
+      },
+      "expected": {
+        "month": "未"
+      },
+      "term": "2000-07-07 03:13:56",
+      "jie": "小暑"
+    },
+    {
+      "input": {
+        "date": "2000-08-07",
+        "time": "12:02:59"
+      },
+      "expected": {
+        "month": "未"
+      },
+      "term": "2000-08-07 13:02:59",
+      "jie": "立秋"
+    },
+    {
+      "input": {
+        "date": "2000-08-07",
+        "time": "14:02:59"
+      },
+      "expected": {
+        "month": "申"
+      },
+      "term": "2000-08-07 13:02:59",
+      "jie": "立秋"
+    },
+    {
+      "input": {
+        "date": "2000-09-07",
+        "time": "14:59:09"
+      },
+      "expected": {
+        "month": "申"
+      },
+      "term": "2000-09-07 15:59:09",
+      "jie": "白露"
+    },
+    {
+      "input": {
+        "date": "2000-09-07",
+        "time": "16:59:09"
+      },
+      "expected": {
+        "month": "酉"
+      },
+      "term": "2000-09-07 15:59:09",
+      "jie": "白露"
+    },
+    {
+      "input": {
+        "date": "2000-10-08",
+        "time": "06:38:12"
+      },
+      "expected": {
+        "month": "酉"
+      },
+      "term": "2000-10-08 07:38:12",
+      "jie": "寒露"
+    },
+    {
+      "input": {
+        "date": "2000-10-08",
+        "time": "08:38:12"
+      },
+      "expected": {
+        "month": "戌"
+      },
+      "term": "2000-10-08 07:38:12",
+      "jie": "寒露"
+    },
+    {
+      "input": {
+        "date": "2000-11-07",
+        "time": "09:48:03"
+      },
+      "expected": {
+        "month": "戌"
+      },
+      "term": "2000-11-07 10:48:03",
+      "jie": "立冬"
+    },
+    {
+      "input": {
+        "date": "2000-11-07",
+        "time": "11:48:03"
+      },
+      "expected": {
+        "month": "亥"
+      },
+      "term": "2000-11-07 10:48:03",
+      "jie": "立冬"
+    },
+    {
+      "input": {
+        "date": "2000-12-07",
+        "time": "02:37:02"
+      },
+      "expected": {
+        "month": "亥"
+      },
+      "term": "2000-12-07 03:37:02",
+      "jie": "大雪"
+    },
+    {
+      "input": {
+        "date": "2000-12-07",
+        "time": "04:37:02"
+      },
+      "expected": {
+        "month": "子"
+      },
+      "term": "2000-12-07 03:37:02",
+      "jie": "大雪"
+    },
+    {
+      "input": {
+        "date": "2010-01-05",
+        "time": "18:08:46"
+      },
+      "expected": {
+        "month": "子"
+      },
+      "term": "2010-01-05 19:08:46",
+      "jie": "小寒"
+    },
+    {
+      "input": {
+        "date": "2010-01-05",
+        "time": "20:08:46"
+      },
+      "expected": {
+        "month": "丑"
+      },
+      "term": "2010-01-05 19:08:46",
+      "jie": "小寒"
+    },
+    {
+      "input": {
+        "date": "2010-02-04",
+        "time": "05:47:50"
+      },
+      "expected": {
+        "month": "丑"
+      },
+      "term": "2010-02-04 06:47:50",
+      "jie": "立春"
+    },
+    {
+      "input": {
+        "date": "2010-02-04",
+        "time": "07:47:50"
+      },
+      "expected": {
+        "month": "寅"
+      },
+      "term": "2010-02-04 06:47:50",
+      "jie": "立春"
+    },
+    {
+      "input": {
+        "date": "2010-03-05",
+        "time": "23:46:21"
+      },
+      "expected": {
+        "month": "寅"
+      },
+      "term": "2010-03-06 00:46:21",
+      "jie": "惊蛰"
+    },
+    {
+      "input": {
+        "date": "2010-03-06",
+        "time": "01:46:21"
+      },
+      "expected": {
+        "month": "卯"
+      },
+      "term": "2010-03-06 00:46:21",
+      "jie": "惊蛰"
+    },
+    {
+      "input": {
+        "date": "2010-04-05",
+        "time": "04:30:29"
+      },
+      "expected": {
+        "month": "卯"
+      },
+      "term": "2010-04-05 05:30:29",
+      "jie": "清明"
+    },
+    {
+      "input": {
+        "date": "2010-04-05",
+        "time": "06:30:29"
+      },
+      "expected": {
+        "month": "辰"
+      },
+      "term": "2010-04-05 05:30:29",
+      "jie": "清明"
+    },
+    {
+      "input": {
+        "date": "2010-05-05",
+        "time": "21:44:01"
+      },
+      "expected": {
+        "month": "辰"
+      },
+      "term": "2010-05-05 22:44:01",
+      "jie": "立夏"
+    },
+    {
+      "input": {
+        "date": "2010-05-05",
+        "time": "23:44:01"
+      },
+      "expected": {
+        "month": "巳"
+      },
+      "term": "2010-05-05 22:44:01",
+      "jie": "立夏"
+    },
+    {
+      "input": {
+        "date": "2010-06-06",
+        "time": "01:49:23"
+      },
+      "expected": {
+        "month": "巳"
+      },
+      "term": "2010-06-06 02:49:23",
+      "jie": "芒种"
+    },
+    {
+      "input": {
+        "date": "2010-06-06",
+        "time": "03:49:23"
+      },
+      "expected": {
+        "month": "午"
+      },
+      "term": "2010-06-06 02:49:23",
+      "jie": "芒种"
+    },
+    {
+      "input": {
+        "date": "2010-07-07",
+        "time": "12:02:22"
+      },
+      "expected": {
+        "month": "午"
+      },
+      "term": "2010-07-07 13:02:22",
+      "jie": "小暑"
+    },
+    {
+      "input": {
+        "date": "2010-07-07",
+        "time": "14:02:22"
+      },
+      "expected": {
+        "month": "未"
+      },
+      "term": "2010-07-07 13:02:22",
+      "jie": "小暑"
+    },
+    {
+      "input": {
+        "date": "2010-08-07",
+        "time": "21:49:06"
+      },
+      "expected": {
+        "month": "未"
+      },
+      "term": "2010-08-07 22:49:06",
+      "jie": "立秋"
+    },
+    {
+      "input": {
+        "date": "2010-08-07",
+        "time": "23:49:06"
+      },
+      "expected": {
+        "month": "申"
+      },
+      "term": "2010-08-07 22:49:06",
+      "jie": "立秋"
+    },
+    {
+      "input": {
+        "date": "2010-09-08",
+        "time": "00:44:40"
+      },
+      "expected": {
+        "month": "申"
+      },
+      "term": "2010-09-08 01:44:40",
+      "jie": "白露"
+    },
+    {
+      "input": {
+        "date": "2010-09-08",
+        "time": "02:44:40"
+      },
+      "expected": {
+        "month": "酉"
+      },
+      "term": "2010-09-08 01:44:40",
+      "jie": "白露"
+    },
+    {
+      "input": {
+        "date": "2010-10-08",
+        "time": "16:26:28"
+      },
+      "expected": {
+        "month": "酉"
+      },
+      "term": "2010-10-08 17:26:28",
+      "jie": "寒露"
+    },
+    {
+      "input": {
+        "date": "2010-10-08",
+        "time": "18:26:28"
+      },
+      "expected": {
+        "month": "戌"
+      },
+      "term": "2010-10-08 17:26:28",
+      "jie": "寒露"
+    },
+    {
+      "input": {
+        "date": "2010-11-07",
+        "time": "19:42:29"
+      },
+      "expected": {
+        "month": "戌"
+      },
+      "term": "2010-11-07 20:42:29",
+      "jie": "立冬"
+    },
+    {
+      "input": {
+        "date": "2010-11-07",
+        "time": "21:42:29"
+      },
+      "expected": {
+        "month": "亥"
+      },
+      "term": "2010-11-07 20:42:29",
+      "jie": "立冬"
+    },
+    {
+      "input": {
+        "date": "2010-12-07",
+        "time": "12:38:22"
+      },
+      "expected": {
+        "month": "亥"
+      },
+      "term": "2010-12-07 13:38:22",
+      "jie": "大雪"
+    },
+    {
+      "input": {
+        "date": "2010-12-07",
+        "time": "14:38:22"
+      },
+      "expected": {
+        "month": "子"
+      },
+      "term": "2010-12-07 13:38:22",
+      "jie": "大雪"
+    },
+    {
+      "input": {
+        "date": "2020-01-06",
+        "time": "04:29:59"
+      },
+      "expected": {
+        "month": "子"
+      },
+      "term": "2020-01-06 05:29:59",
+      "jie": "小寒"
+    },
+    {
+      "input": {
+        "date": "2020-01-06",
+        "time": "06:29:59"
+      },
+      "expected": {
+        "month": "丑"
+      },
+      "term": "2020-01-06 05:29:59",
+      "jie": "小寒"
+    },
+    {
+      "input": {
+        "date": "2020-02-04",
+        "time": "16:03:12"
+      },
+      "expected": {
+        "month": "丑"
+      },
+      "term": "2020-02-04 17:03:12",
+      "jie": "立春"
+    },
+    {
+      "input": {
+        "date": "2020-02-04",
+        "time": "18:03:12"
+      },
+      "expected": {
+        "month": "寅"
+      },
+      "term": "2020-02-04 17:03:12",
+      "jie": "立春"
+    },
+    {
+      "input": {
+        "date": "2020-03-05",
+        "time": "09:56:44"
+      },
+      "expected": {
+        "month": "寅"
+      },
+      "term": "2020-03-05 10:56:44",
+      "jie": "惊蛰"
+    },
+    {
+      "input": {
+        "date": "2020-03-05",
+        "time": "11:56:44"
+      },
+      "expected": {
+        "month": "卯"
+      },
+      "term": "2020-03-05 10:56:44",
+      "jie": "惊蛰"
+    },
+    {
+      "input": {
+        "date": "2020-04-04",
+        "time": "14:38:01"
+      },
+      "expected": {
+        "month": "卯"
+      },
+      "term": "2020-04-04 15:38:01",
+      "jie": "清明"
+    },
+    {
+      "input": {
+        "date": "2020-04-04",
+        "time": "16:38:01"
+      },
+      "expected": {
+        "month": "辰"
+      },
+      "term": "2020-04-04 15:38:01",
+      "jie": "清明"
+    },
+    {
+      "input": {
+        "date": "2020-05-05",
+        "time": "07:51:15"
+      },
+      "expected": {
+        "month": "辰"
+      },
+      "term": "2020-05-05 08:51:15",
+      "jie": "立夏"
+    },
+    {
+      "input": {
+        "date": "2020-05-05",
+        "time": "09:51:15"
+      },
+      "expected": {
+        "month": "巳"
+      },
+      "term": "2020-05-05 08:51:15",
+      "jie": "立夏"
+    },
+    {
+      "input": {
+        "date": "2020-06-05",
+        "time": "11:58:18"
+      },
+      "expected": {
+        "month": "巳"
+      },
+      "term": "2020-06-05 12:58:18",
+      "jie": "芒种"
+    },
+    {
+      "input": {
+        "date": "2020-06-05",
+        "time": "13:58:18"
+      },
+      "expected": {
+        "month": "午"
+      },
+      "term": "2020-06-05 12:58:18",
+      "jie": "芒种"
+    },
+    {
+      "input": {
+        "date": "2020-07-06",
+        "time": "22:14:19"
+      },
+      "expected": {
+        "month": "午"
+      },
+      "term": "2020-07-06 23:14:19",
+      "jie": "小暑"
+    },
+    {
+      "input": {
+        "date": "2020-07-07",
+        "time": "00:14:19"
+      },
+      "expected": {
+        "month": "未"
+      },
+      "term": "2020-07-06 23:14:19",
+      "jie": "小暑"
+    },
+    {
+      "input": {
+        "date": "2020-08-07",
+        "time": "08:06:03"
+      },
+      "expected": {
+        "month": "未"
+      },
+      "term": "2020-08-07 09:06:03",
+      "jie": "立秋"
+    },
+    {
+      "input": {
+        "date": "2020-08-07",
+        "time": "10:06:03"
+      },
+      "expected": {
+        "month": "申"
+      },
+      "term": "2020-08-07 09:06:03",
+      "jie": "立秋"
+    },
+    {
+      "input": {
+        "date": "2020-09-07",
+        "time": "11:07:54"
+      },
+      "expected": {
+        "month": "申"
+      },
+      "term": "2020-09-07 12:07:54",
+      "jie": "白露"
+    },
+    {
+      "input": {
+        "date": "2020-09-07",
+        "time": "13:07:54"
+      },
+      "expected": {
+        "month": "酉"
+      },
+      "term": "2020-09-07 12:07:54",
+      "jie": "白露"
+    },
+    {
+      "input": {
+        "date": "2020-10-08",
+        "time": "02:55:07"
+      },
+      "expected": {
+        "month": "酉"
+      },
+      "term": "2020-10-08 03:55:07",
+      "jie": "寒露"
+    },
+    {
+      "input": {
+        "date": "2020-10-08",
+        "time": "04:55:07"
+      },
+      "expected": {
+        "month": "戌"
+      },
+      "term": "2020-10-08 03:55:07",
+      "jie": "寒露"
+    },
+    {
+      "input": {
+        "date": "2020-11-07",
+        "time": "06:13:46"
+      },
+      "expected": {
+        "month": "戌"
+      },
+      "term": "2020-11-07 07:13:46",
+      "jie": "立冬"
+    },
+    {
+      "input": {
+        "date": "2020-11-07",
+        "time": "08:13:46"
+      },
+      "expected": {
+        "month": "亥"
+      },
+      "term": "2020-11-07 07:13:46",
+      "jie": "立冬"
+    },
+    {
+      "input": {
+        "date": "2020-12-06",
+        "time": "23:09:21"
+      },
+      "expected": {
+        "month": "亥"
+      },
+      "term": "2020-12-07 00:09:21",
+      "jie": "大雪"
+    },
+    {
+      "input": {
+        "date": "2020-12-07",
+        "time": "01:09:21"
+      },
+      "expected": {
+        "month": "子"
+      },
+      "term": "2020-12-07 00:09:21",
+      "jie": "大雪"
+    },
+    {
+      "input": {
+        "date": "2030-01-05",
+        "time": "14:30:11"
+      },
+      "expected": {
+        "month": "子"
+      },
+      "term": "2030-01-05 15:30:11",
+      "jie": "小寒"
+    },
+    {
+      "input": {
+        "date": "2030-01-05",
+        "time": "16:30:11"
+      },
+      "expected": {
+        "month": "丑"
+      },
+      "term": "2030-01-05 15:30:11",
+      "jie": "小寒"
+    },
+    {
+      "input": {
+        "date": "2030-02-04",
+        "time": "02:08:04"
+      },
+      "expected": {
+        "month": "丑"
+      },
+      "term": "2030-02-04 03:08:04",
+      "jie": "立春"
+    },
+    {
+      "input": {
+        "date": "2030-02-04",
+        "time": "04:08:04"
+      },
+      "expected": {
+        "month": "寅"
+      },
+      "term": "2030-02-04 03:08:04",
+      "jie": "立春"
+    },
+    {
+      "input": {
+        "date": "2030-03-05",
+        "time": "20:02:54"
+      },
+      "expected": {
+        "month": "寅"
+      },
+      "term": "2030-03-05 21:02:54",
+      "jie": "惊蛰"
+    },
+    {
+      "input": {
+        "date": "2030-03-05",
+        "time": "22:02:54"
+      },
+      "expected": {
+        "month": "卯"
+      },
+      "term": "2030-03-05 21:02:54",
+      "jie": "惊蛰"
+    },
+    {
+      "input": {
+        "date": "2030-04-05",
+        "time": "00:40:36"
+      },
+      "expected": {
+        "month": "卯"
+      },
+      "term": "2030-04-05 01:40:36",
+      "jie": "清明"
+    },
+    {
+      "input": {
+        "date": "2030-04-05",
+        "time": "02:40:36"
+      },
+      "expected": {
+        "month": "辰"
+      },
+      "term": "2030-04-05 01:40:36",
+      "jie": "清明"
+    },
+    {
+      "input": {
+        "date": "2030-05-05",
+        "time": "17:45:54"
+      },
+      "expected": {
+        "month": "辰"
+      },
+      "term": "2030-05-05 18:45:54",
+      "jie": "立夏"
+    },
+    {
+      "input": {
+        "date": "2030-05-05",
+        "time": "19:45:54"
+      },
+      "expected": {
+        "month": "巳"
+      },
+      "term": "2030-05-05 18:45:54",
+      "jie": "立夏"
+    },
+    {
+      "input": {
+        "date": "2030-06-05",
+        "time": "21:44:06"
+      },
+      "expected": {
+        "month": "巳"
+      },
+      "term": "2030-06-05 22:44:06",
+      "jie": "芒种"
+    },
+    {
+      "input": {
+        "date": "2030-06-05",
+        "time": "23:44:06"
+      },
+      "expected": {
+        "month": "午"
+      },
+      "term": "2030-06-05 22:44:06",
+      "jie": "芒种"
+    },
+    {
+      "input": {
+        "date": "2030-07-07",
+        "time": "07:55:05"
+      },
+      "expected": {
+        "month": "午"
+      },
+      "term": "2030-07-07 08:55:05",
+      "jie": "小暑"
+    },
+    {
+      "input": {
+        "date": "2030-07-07",
+        "time": "09:55:05"
+      },
+      "expected": {
+        "month": "未"
+      },
+      "term": "2030-07-07 08:55:05",
+      "jie": "小暑"
+    },
+    {
+      "input": {
+        "date": "2030-08-07",
+        "time": "17:46:55"
+      },
+      "expected": {
+        "month": "未"
+      },
+      "term": "2030-08-07 18:46:55",
+      "jie": "立秋"
+    },
+    {
+      "input": {
+        "date": "2030-08-07",
+        "time": "19:46:55"
+      },
+      "expected": {
+        "month": "申"
+      },
+      "term": "2030-08-07 18:46:55",
+      "jie": "立秋"
+    },
+    {
+      "input": {
+        "date": "2030-09-07",
+        "time": "20:52:26"
+      },
+      "expected": {
+        "month": "申"
+      },
+      "term": "2030-09-07 21:52:26",
+      "jie": "白露"
+    },
+    {
+      "input": {
+        "date": "2030-09-07",
+        "time": "22:52:26"
+      },
+      "expected": {
+        "month": "酉"
+      },
+      "term": "2030-09-07 21:52:26",
+      "jie": "白露"
+    },
+    {
+      "input": {
+        "date": "2030-10-08",
+        "time": "12:44:52"
+      },
+      "expected": {
+        "month": "酉"
+      },
+      "term": "2030-10-08 13:44:52",
+      "jie": "寒露"
+    },
+    {
+      "input": {
+        "date": "2030-10-08",
+        "time": "14:44:52"
+      },
+      "expected": {
+        "month": "戌"
+      },
+      "term": "2030-10-08 13:44:52",
+      "jie": "寒露"
+    },
+    {
+      "input": {
+        "date": "2030-11-07",
+        "time": "16:08:19"
+      },
+      "expected": {
+        "month": "戌"
+      },
+      "term": "2030-11-07 17:08:19",
+      "jie": "立冬"
+    },
+    {
+      "input": {
+        "date": "2030-11-07",
+        "time": "18:08:19"
+      },
+      "expected": {
+        "month": "亥"
+      },
+      "term": "2030-11-07 17:08:19",
+      "jie": "立冬"
+    },
+    {
+      "input": {
+        "date": "2030-12-07",
+        "time": "09:07:12"
+      },
+      "expected": {
+        "month": "亥"
+      },
+      "term": "2030-12-07 10:07:12",
+      "jie": "大雪"
+    },
+    {
+      "input": {
+        "date": "2030-12-07",
+        "time": "11:07:12"
+      },
+      "expected": {
+        "month": "子"
+      },
+      "term": "2030-12-07 10:07:12",
+      "jie": "大雪"
+    },
+    {
+      "input": {
+        "date": "2040-01-06",
+        "time": "01:02:59"
+      },
+      "expected": {
+        "month": "子"
+      },
+      "term": "2040-01-06 02:02:59",
+      "jie": "小寒"
+    },
+    {
+      "input": {
+        "date": "2040-01-06",
+        "time": "03:02:59"
+      },
+      "expected": {
+        "month": "丑"
+      },
+      "term": "2040-01-06 02:02:59",
+      "jie": "小寒"
+    },
+    {
+      "input": {
+        "date": "2040-02-04",
+        "time": "12:39:16"
+      },
+      "expected": {
+        "month": "丑"
+      },
+      "term": "2040-02-04 13:39:16",
+      "jie": "立春"
+    },
+    {
+      "input": {
+        "date": "2040-02-04",
+        "time": "14:39:16"
+      },
+      "expected": {
+        "month": "寅"
+      },
+      "term": "2040-02-04 13:39:16",
+      "jie": "立春"
+    },
+    {
+      "input": {
+        "date": "2040-03-05",
+        "time": "06:30:36"
+      },
+      "expected": {
+        "month": "寅"
+      },
+      "term": "2040-03-05 07:30:36",
+      "jie": "惊蛰"
+    },
+    {
+      "input": {
+        "date": "2040-03-05",
+        "time": "08:30:36"
+      },
+      "expected": {
+        "month": "卯"
+      },
+      "term": "2040-03-05 07:30:36",
+      "jie": "惊蛰"
+    },
+    {
+      "input": {
+        "date": "2040-04-04",
+        "time": "11:04:53"
+      },
+      "expected": {
+        "month": "卯"
+      },
+      "term": "2040-04-04 12:04:53",
+      "jie": "清明"
+    },
+    {
+      "input": {
+        "date": "2040-04-04",
+        "time": "13:04:53"
+      },
+      "expected": {
+        "month": "辰"
+      },
+      "term": "2040-04-04 12:04:53",
+      "jie": "清明"
+    },
+    {
+      "input": {
+        "date": "2040-05-05",
+        "time": "04:08:43"
+      },
+      "expected": {
+        "month": "辰"
+      },
+      "term": "2040-05-05 05:08:43",
+      "jie": "立夏"
+    },
+    {
+      "input": {
+        "date": "2040-05-05",
+        "time": "06:08:43"
+      },
+      "expected": {
+        "month": "巳"
+      },
+      "term": "2040-05-05 05:08:43",
+      "jie": "立夏"
+    },
+    {
+      "input": {
+        "date": "2040-06-05",
+        "time": "08:07:24"
+      },
+      "expected": {
+        "month": "巳"
+      },
+      "term": "2040-06-05 09:07:24",
+      "jie": "芒种"
+    },
+    {
+      "input": {
+        "date": "2040-06-05",
+        "time": "10:07:24"
+      },
+      "expected": {
+        "month": "午"
+      },
+      "term": "2040-06-05 09:07:24",
+      "jie": "芒种"
+    },
+    {
+      "input": {
+        "date": "2040-07-06",
+        "time": "18:18:36"
+      },
+      "expected": {
+        "month": "午"
+      },
+      "term": "2040-07-06 19:18:36",
+      "jie": "小暑"
+    },
+    {
+      "input": {
+        "date": "2040-07-06",
+        "time": "20:18:36"
+      },
+      "expected": {
+        "month": "未"
+      },
+      "term": "2040-07-06 19:18:36",
+      "jie": "小暑"
+    },
+    {
+      "input": {
+        "date": "2040-08-07",
+        "time": "04:09:25"
+      },
+      "expected": {
+        "month": "未"
+      },
+      "term": "2040-08-07 05:09:25",
+      "jie": "立秋"
+    },
+    {
+      "input": {
+        "date": "2040-08-07",
+        "time": "06:09:25"
+      },
+      "expected": {
+        "month": "申"
+      },
+      "term": "2040-08-07 05:09:25",
+      "jie": "立秋"
+    },
+    {
+      "input": {
+        "date": "2040-09-07",
+        "time": "07:13:28"
+      },
+      "expected": {
+        "month": "申"
+      },
+      "term": "2040-09-07 08:13:28",
+      "jie": "白露"
+    },
+    {
+      "input": {
+        "date": "2040-09-07",
+        "time": "09:13:28"
+      },
+      "expected": {
+        "month": "酉"
+      },
+      "term": "2040-09-07 08:13:28",
+      "jie": "白露"
+    },
+    {
+      "input": {
+        "date": "2040-10-07",
+        "time": "23:04:53"
+      },
+      "expected": {
+        "month": "酉"
+      },
+      "term": "2040-10-08 00:04:53",
+      "jie": "寒露"
+    },
+    {
+      "input": {
+        "date": "2040-10-08",
+        "time": "01:04:53"
+      },
+      "expected": {
+        "month": "戌"
+      },
+      "term": "2040-10-08 00:04:53",
+      "jie": "寒露"
+    },
+    {
+      "input": {
+        "date": "2040-11-07",
+        "time": "02:28:39"
+      },
+      "expected": {
+        "month": "戌"
+      },
+      "term": "2040-11-07 03:28:39",
+      "jie": "立冬"
+    },
+    {
+      "input": {
+        "date": "2040-11-07",
+        "time": "04:28:39"
+      },
+      "expected": {
+        "month": "亥"
+      },
+      "term": "2040-11-07 03:28:39",
+      "jie": "立冬"
+    },
+    {
+      "input": {
+        "date": "2040-12-06",
+        "time": "19:29:24"
+      },
+      "expected": {
+        "month": "亥"
+      },
+      "term": "2040-12-06 20:29:24",
+      "jie": "大雪"
+    },
+    {
+      "input": {
+        "date": "2040-12-06",
+        "time": "21:29:24"
+      },
+      "expected": {
+        "month": "子"
+      },
+      "term": "2040-12-06 20:29:24",
+      "jie": "大雪"
+    },
+    {
+      "input": {
+        "date": "2050-01-05",
+        "time": "11:07:05"
+      },
+      "expected": {
+        "month": "子"
+      },
+      "term": "2050-01-05 12:07:05",
+      "jie": "小寒"
+    },
+    {
+      "input": {
+        "date": "2050-01-05",
+        "time": "13:07:05"
+      },
+      "expected": {
+        "month": "丑"
+      },
+      "term": "2050-01-05 12:07:05",
+      "jie": "小寒"
+    },
+    {
+      "input": {
+        "date": "2050-02-03",
+        "time": "22:43:00"
+      },
+      "expected": {
+        "month": "丑"
+      },
+      "term": "2050-02-03 23:43:00",
+      "jie": "立春"
+    },
+    {
+      "input": {
+        "date": "2050-02-04",
+        "time": "00:43:00"
+      },
+      "expected": {
+        "month": "寅"
+      },
+      "term": "2050-02-03 23:43:00",
+      "jie": "立春"
+    },
+    {
+      "input": {
+        "date": "2050-03-05",
+        "time": "16:31:55"
+      },
+      "expected": {
+        "month": "寅"
+      },
+      "term": "2050-03-05 17:31:55",
+      "jie": "惊蛰"
+    },
+    {
+      "input": {
+        "date": "2050-03-05",
+        "time": "18:31:55"
+      },
+      "expected": {
+        "month": "卯"
+      },
+      "term": "2050-03-05 17:31:55",
+      "jie": "惊蛰"
+    },
+    {
+      "input": {
+        "date": "2050-04-04",
+        "time": "21:02:27"
+      },
+      "expected": {
+        "month": "卯"
+      },
+      "term": "2050-04-04 22:02:27",
+      "jie": "清明"
+    },
+    {
+      "input": {
+        "date": "2050-04-04",
+        "time": "23:02:27"
+      },
+      "expected": {
+        "month": "辰"
+      },
+      "term": "2050-04-04 22:02:27",
+      "jie": "清明"
+    },
+    {
+      "input": {
+        "date": "2050-05-05",
+        "time": "14:01:11"
+      },
+      "expected": {
+        "month": "辰"
+      },
+      "term": "2050-05-05 15:01:11",
+      "jie": "立夏"
+    },
+    {
+      "input": {
+        "date": "2050-05-05",
+        "time": "16:01:11"
+      },
+      "expected": {
+        "month": "巳"
+      },
+      "term": "2050-05-05 15:01:11",
+      "jie": "立夏"
+    },
+    {
+      "input": {
+        "date": "2050-06-05",
+        "time": "17:54:03"
+      },
+      "expected": {
+        "month": "巳"
+      },
+      "term": "2050-06-05 18:54:03",
+      "jie": "芒种"
+    },
+    {
+      "input": {
+        "date": "2050-06-05",
+        "time": "19:54:03"
+      },
+      "expected": {
+        "month": "午"
+      },
+      "term": "2050-06-05 18:54:03",
+      "jie": "芒种"
+    },
+    {
+      "input": {
+        "date": "2050-07-07",
+        "time": "04:01:06"
+      },
+      "expected": {
+        "month": "午"
+      },
+      "term": "2050-07-07 05:01:06",
+      "jie": "小暑"
+    },
+    {
+      "input": {
+        "date": "2050-07-07",
+        "time": "06:01:06"
+      },
+      "expected": {
+        "month": "未"
+      },
+      "term": "2050-07-07 05:01:06",
+      "jie": "小暑"
+    },
+    {
+      "input": {
+        "date": "2050-08-07",
+        "time": "13:51:42"
+      },
+      "expected": {
+        "month": "未"
+      },
+      "term": "2050-08-07 14:51:42",
+      "jie": "立秋"
+    },
+    {
+      "input": {
+        "date": "2050-08-07",
+        "time": "15:51:42"
+      },
+      "expected": {
+        "month": "申"
+      },
+      "term": "2050-08-07 14:51:42",
+      "jie": "立秋"
+    },
+    {
+      "input": {
+        "date": "2050-09-07",
+        "time": "16:59:53"
+      },
+      "expected": {
+        "month": "申"
+      },
+      "term": "2050-09-07 17:59:53",
+      "jie": "白露"
+    },
+    {
+      "input": {
+        "date": "2050-09-07",
+        "time": "18:59:53"
+      },
+      "expected": {
+        "month": "酉"
+      },
+      "term": "2050-09-07 17:59:53",
+      "jie": "白露"
+    },
+    {
+      "input": {
+        "date": "2050-10-08",
+        "time": "08:59:23"
+      },
+      "expected": {
+        "month": "酉"
+      },
+      "term": "2050-10-08 09:59:23",
+      "jie": "寒露"
+    },
+    {
+      "input": {
+        "date": "2050-10-08",
+        "time": "10:59:23"
+      },
+      "expected": {
+        "month": "戌"
+      },
+      "term": "2050-10-08 09:59:23",
+      "jie": "寒露"
+    },
+    {
+      "input": {
+        "date": "2050-11-07",
+        "time": "12:32:53"
+      },
+      "expected": {
+        "month": "戌"
+      },
+      "term": "2050-11-07 13:32:53",
+      "jie": "立冬"
+    },
+    {
+      "input": {
+        "date": "2050-11-07",
+        "time": "14:32:53"
+      },
+      "expected": {
+        "month": "亥"
+      },
+      "term": "2050-11-07 13:32:53",
+      "jie": "立冬"
+    },
+    {
+      "input": {
+        "date": "2050-12-07",
+        "time": "05:40:59"
+      },
+      "expected": {
+        "month": "亥"
+      },
+      "term": "2050-12-07 06:40:59",
+      "jie": "大雪"
+    },
+    {
+      "input": {
+        "date": "2050-12-07",
+        "time": "07:40:59"
+      },
+      "expected": {
+        "month": "子"
+      },
+      "term": "2050-12-07 06:40:59",
+      "jie": "大雪"
+    },
+    {
+      "input": {
+        "date": "2060-01-05",
+        "time": "21:33:04"
+      },
+      "expected": {
+        "month": "子"
+      },
+      "term": "2060-01-05 22:33:04",
+      "jie": "小寒"
+    },
+    {
+      "input": {
+        "date": "2060-01-05",
+        "time": "23:33:04"
+      },
+      "expected": {
+        "month": "丑"
+      },
+      "term": "2060-01-05 22:33:04",
+      "jie": "小寒"
+    },
+    {
+      "input": {
+        "date": "2060-02-04",
+        "time": "09:07:24"
+      },
+      "expected": {
+        "month": "丑"
+      },
+      "term": "2060-02-04 10:07:24",
+      "jie": "立春"
+    },
+    {
+      "input": {
+        "date": "2060-02-04",
+        "time": "11:07:24"
+      },
+      "expected": {
+        "month": "寅"
+      },
+      "term": "2060-02-04 10:07:24",
+      "jie": "立春"
+    },
+    {
+      "input": {
+        "date": "2060-03-05",
+        "time": "02:53:19"
+      },
+      "expected": {
+        "month": "寅"
+      },
+      "term": "2060-03-05 03:53:19",
+      "jie": "惊蛰"
+    },
+    {
+      "input": {
+        "date": "2060-03-05",
+        "time": "04:53:19"
+      },
+      "expected": {
+        "month": "卯"
+      },
+      "term": "2060-03-05 03:53:19",
+      "jie": "惊蛰"
+    },
+    {
+      "input": {
+        "date": "2060-04-04",
+        "time": "07:18:58"
+      },
+      "expected": {
+        "month": "卯"
+      },
+      "term": "2060-04-04 08:18:58",
+      "jie": "清明"
+    },
+    {
+      "input": {
+        "date": "2060-04-04",
+        "time": "09:18:58"
+      },
+      "expected": {
+        "month": "辰"
+      },
+      "term": "2060-04-04 08:18:58",
+      "jie": "清明"
+    },
+    {
+      "input": {
+        "date": "2060-05-05",
+        "time": "00:12:02"
+      },
+      "expected": {
+        "month": "辰"
+      },
+      "term": "2060-05-05 01:12:02",
+      "jie": "立夏"
+    },
+    {
+      "input": {
+        "date": "2060-05-05",
+        "time": "02:12:02"
+      },
+      "expected": {
+        "month": "巳"
+      },
+      "term": "2060-05-05 01:12:02",
+      "jie": "立夏"
+    },
+    {
+      "input": {
+        "date": "2060-06-05",
+        "time": "04:00:47"
+      },
+      "expected": {
+        "month": "巳"
+      },
+      "term": "2060-06-05 05:00:47",
+      "jie": "芒种"
+    },
+    {
+      "input": {
+        "date": "2060-06-05",
+        "time": "06:00:47"
+      },
+      "expected": {
+        "month": "午"
+      },
+      "term": "2060-06-05 05:00:47",
+      "jie": "芒种"
+    },
+    {
+      "input": {
+        "date": "2060-07-06",
+        "time": "14:06:29"
+      },
+      "expected": {
+        "month": "午"
+      },
+      "term": "2060-07-06 15:06:29",
+      "jie": "小暑"
+    },
+    {
+      "input": {
+        "date": "2060-07-06",
+        "time": "16:06:29"
+      },
+      "expected": {
+        "month": "未"
+      },
+      "term": "2060-07-06 15:06:29",
+      "jie": "小暑"
+    },
+    {
+      "input": {
+        "date": "2060-08-06",
+        "time": "23:58:22"
+      },
+      "expected": {
+        "month": "未"
+      },
+      "term": "2060-08-07 00:58:22",
+      "jie": "立秋"
+    },
+    {
+      "input": {
+        "date": "2060-08-07",
+        "time": "01:58:22"
+      },
+      "expected": {
+        "month": "申"
+      },
+      "term": "2060-08-07 00:58:22",
+      "jie": "立秋"
+    },
+    {
+      "input": {
+        "date": "2060-09-07",
+        "time": "03:09:50"
+      },
+      "expected": {
+        "month": "申"
+      },
+      "term": "2060-09-07 04:09:50",
+      "jie": "白露"
+    },
+    {
+      "input": {
+        "date": "2060-09-07",
+        "time": "05:09:50"
+      },
+      "expected": {
+        "month": "酉"
+      },
+      "term": "2060-09-07 04:09:50",
+      "jie": "白露"
+    },
+    {
+      "input": {
+        "date": "2060-10-07",
+        "time": "19:12:44"
+      },
+      "expected": {
+        "month": "酉"
+      },
+      "term": "2060-10-07 20:12:44",
+      "jie": "寒露"
+    },
+    {
+      "input": {
+        "date": "2060-10-07",
+        "time": "21:12:44"
+      },
+      "expected": {
+        "month": "戌"
+      },
+      "term": "2060-10-07 20:12:44",
+      "jie": "寒露"
+    },
+    {
+      "input": {
+        "date": "2060-11-06",
+        "time": "22:48:06"
+      },
+      "expected": {
+        "month": "戌"
+      },
+      "term": "2060-11-06 23:48:06",
+      "jie": "立冬"
+    },
+    {
+      "input": {
+        "date": "2060-11-07",
+        "time": "00:48:06"
+      },
+      "expected": {
+        "month": "亥"
+      },
+      "term": "2060-11-06 23:48:06",
+      "jie": "立冬"
+    },
+    {
+      "input": {
+        "date": "2060-12-06",
+        "time": "15:56:48"
+      },
+      "expected": {
+        "month": "亥"
+      },
+      "term": "2060-12-06 16:56:48",
+      "jie": "大雪"
+    },
+    {
+      "input": {
+        "date": "2060-12-06",
+        "time": "17:56:48"
+      },
+      "expected": {
+        "month": "子"
+      },
+      "term": "2060-12-06 16:56:48",
+      "jie": "大雪"
+    },
+    {
+      "input": {
+        "date": "2070-01-05",
+        "time": "07:46:46"
+      },
+      "expected": {
+        "month": "子"
+      },
+      "term": "2070-01-05 08:46:46",
+      "jie": "小寒"
+    },
+    {
+      "input": {
+        "date": "2070-01-05",
+        "time": "09:46:46"
+      },
+      "expected": {
+        "month": "丑"
+      },
+      "term": "2070-01-05 08:46:46",
+      "jie": "小寒"
+    },
+    {
+      "input": {
+        "date": "2070-02-03",
+        "time": "19:21:02"
+      },
+      "expected": {
+        "month": "丑"
+      },
+      "term": "2070-02-03 20:21:02",
+      "jie": "立春"
+    },
+    {
+      "input": {
+        "date": "2070-02-03",
+        "time": "21:21:02"
+      },
+      "expected": {
+        "month": "寅"
+      },
+      "term": "2070-02-03 20:21:02",
+      "jie": "立春"
+    },
+    {
+      "input": {
+        "date": "2070-03-05",
+        "time": "13:01:39"
+      },
+      "expected": {
+        "month": "寅"
+      },
+      "term": "2070-03-05 14:01:39",
+      "jie": "惊蛰"
+    },
+    {
+      "input": {
+        "date": "2070-03-05",
+        "time": "15:01:39"
+      },
+      "expected": {
+        "month": "卯"
+      },
+      "term": "2070-03-05 14:01:39",
+      "jie": "惊蛰"
+    },
+    {
+      "input": {
+        "date": "2070-04-04",
+        "time": "17:19:01"
+      },
+      "expected": {
+        "month": "卯"
+      },
+      "term": "2070-04-04 18:19:01",
+      "jie": "清明"
+    },
+    {
+      "input": {
+        "date": "2070-04-04",
+        "time": "19:19:01"
+      },
+      "expected": {
+        "month": "辰"
+      },
+      "term": "2070-04-04 18:19:01",
+      "jie": "清明"
+    },
+    {
+      "input": {
+        "date": "2070-05-05",
+        "time": "10:04:01"
+      },
+      "expected": {
+        "month": "辰"
+      },
+      "term": "2070-05-05 11:04:01",
+      "jie": "立夏"
+    },
+    {
+      "input": {
+        "date": "2070-05-05",
+        "time": "12:04:01"
+      },
+      "expected": {
+        "month": "巳"
+      },
+      "term": "2070-05-05 11:04:01",
+      "jie": "立夏"
+    },
+    {
+      "input": {
+        "date": "2070-06-05",
+        "time": "13:47:15"
+      },
+      "expected": {
+        "month": "巳"
+      },
+      "term": "2070-06-05 14:47:15",
+      "jie": "芒种"
+    },
+    {
+      "input": {
+        "date": "2070-06-05",
+        "time": "15:47:15"
+      },
+      "expected": {
+        "month": "午"
+      },
+      "term": "2070-06-05 14:47:15",
+      "jie": "芒种"
+    },
+    {
+      "input": {
+        "date": "2070-07-06",
+        "time": "23:51:19"
+      },
+      "expected": {
+        "month": "午"
+      },
+      "term": "2070-07-07 00:51:19",
+      "jie": "小暑"
+    },
+    {
+      "input": {
+        "date": "2070-07-07",
+        "time": "01:51:19"
+      },
+      "expected": {
+        "month": "未"
+      },
+      "term": "2070-07-07 00:51:19",
+      "jie": "小暑"
+    },
+    {
+      "input": {
+        "date": "2070-08-07",
+        "time": "09:45:50"
+      },
+      "expected": {
+        "month": "未"
+      },
+      "term": "2070-08-07 10:45:50",
+      "jie": "立秋"
+    },
+    {
+      "input": {
+        "date": "2070-08-07",
+        "time": "11:45:50"
+      },
+      "expected": {
+        "month": "申"
+      },
+      "term": "2070-08-07 10:45:50",
+      "jie": "立秋"
+    },
+    {
+      "input": {
+        "date": "2070-09-07",
+        "time": "13:03:02"
+      },
+      "expected": {
+        "month": "申"
+      },
+      "term": "2070-09-07 14:03:02",
+      "jie": "白露"
+    },
+    {
+      "input": {
+        "date": "2070-09-07",
+        "time": "15:03:02"
+      },
+      "expected": {
+        "month": "酉"
+      },
+      "term": "2070-09-07 14:03:02",
+      "jie": "白露"
+    },
+    {
+      "input": {
+        "date": "2070-10-08",
+        "time": "05:12:35"
+      },
+      "expected": {
+        "month": "酉"
+      },
+      "term": "2070-10-08 06:12:35",
+      "jie": "寒露"
+    },
+    {
+      "input": {
+        "date": "2070-10-08",
+        "time": "07:12:35"
+      },
+      "expected": {
+        "month": "戌"
+      },
+      "term": "2070-10-08 06:12:35",
+      "jie": "寒露"
+    },
+    {
+      "input": {
+        "date": "2070-11-07",
+        "time": "08:54:47"
+      },
+      "expected": {
+        "month": "戌"
+      },
+      "term": "2070-11-07 09:54:47",
+      "jie": "立冬"
+    },
+    {
+      "input": {
+        "date": "2070-11-07",
+        "time": "10:54:47"
+      },
+      "expected": {
+        "month": "亥"
+      },
+      "term": "2070-11-07 09:54:47",
+      "jie": "立冬"
+    },
+    {
+      "input": {
+        "date": "2070-12-07",
+        "time": "02:09:59"
+      },
+      "expected": {
+        "month": "亥"
+      },
+      "term": "2070-12-07 03:09:59",
+      "jie": "大雪"
+    },
+    {
+      "input": {
+        "date": "2070-12-07",
+        "time": "04:09:59"
+      },
+      "expected": {
+        "month": "子"
+      },
+      "term": "2070-12-07 03:09:59",
+      "jie": "大雪"
+    },
+    {
+      "input": {
+        "date": "2080-01-05",
+        "time": "17:58:54"
+      },
+      "expected": {
+        "month": "子"
+      },
+      "term": "2080-01-05 18:58:54",
+      "jie": "小寒"
+    },
+    {
+      "input": {
+        "date": "2080-01-05",
+        "time": "19:58:54"
+      },
+      "expected": {
+        "month": "丑"
+      },
+      "term": "2080-01-05 18:58:54",
+      "jie": "小寒"
+    },
+    {
+      "input": {
+        "date": "2080-02-04",
+        "time": "05:27:16"
+      },
+      "expected": {
+        "month": "丑"
+      },
+      "term": "2080-02-04 06:27:16",
+      "jie": "立春"
+    },
+    {
+      "input": {
+        "date": "2080-02-04",
+        "time": "07:27:16"
+      },
+      "expected": {
+        "month": "寅"
+      },
+      "term": "2080-02-04 06:27:16",
+      "jie": "立春"
+    },
+    {
+      "input": {
+        "date": "2080-03-04",
+        "time": "23:04:28"
+      },
+      "expected": {
+        "month": "寅"
+      },
+      "term": "2080-03-05 00:04:28",
+      "jie": "惊蛰"
+    },
+    {
+      "input": {
+        "date": "2080-03-05",
+        "time": "01:04:28"
+      },
+      "expected": {
+        "month": "卯"
+      },
+      "term": "2080-03-05 00:04:28",
+      "jie": "惊蛰"
+    },
+    {
+      "input": {
+        "date": "2080-04-04",
+        "time": "03:22:01"
+      },
+      "expected": {
+        "month": "卯"
+      },
+      "term": "2080-04-04 04:22:01",
+      "jie": "清明"
+    },
+    {
+      "input": {
+        "date": "2080-04-04",
+        "time": "05:22:01"
+      },
+      "expected": {
+        "month": "辰"
+      },
+      "term": "2080-04-04 04:22:01",
+      "jie": "清明"
+    },
+    {
+      "input": {
+        "date": "2080-05-04",
+        "time": "20:09:58"
+      },
+      "expected": {
+        "month": "辰"
+      },
+      "term": "2080-05-04 21:09:58",
+      "jie": "立夏"
+    },
+    {
+      "input": {
+        "date": "2080-05-04",
+        "time": "22:09:58"
+      },
+      "expected": {
+        "month": "巳"
+      },
+      "term": "2080-05-04 21:09:58",
+      "jie": "立夏"
+    },
+    {
+      "input": {
+        "date": "2080-06-04",
+        "time": "23:57:05"
+      },
+      "expected": {
+        "month": "巳"
+      },
+      "term": "2080-06-05 00:57:05",
+      "jie": "芒种"
+    },
+    {
+      "input": {
+        "date": "2080-06-05",
+        "time": "01:57:05"
+      },
+      "expected": {
+        "month": "午"
+      },
+      "term": "2080-06-05 00:57:05",
+      "jie": "芒种"
+    },
+    {
+      "input": {
+        "date": "2080-07-06",
+        "time": "10:04:57"
+      },
+      "expected": {
+        "month": "午"
+      },
+      "term": "2080-07-06 11:04:57",
+      "jie": "小暑"
+    },
+    {
+      "input": {
+        "date": "2080-07-06",
+        "time": "12:04:57"
+      },
+      "expected": {
+        "month": "未"
+      },
+      "term": "2080-07-06 11:04:57",
+      "jie": "小暑"
+    },
+    {
+      "input": {
+        "date": "2080-08-06",
+        "time": "20:02:25"
+      },
+      "expected": {
+        "month": "未"
+      },
+      "term": "2080-08-06 21:02:25",
+      "jie": "立秋"
+    },
+    {
+      "input": {
+        "date": "2080-08-06",
+        "time": "22:02:25"
+      },
+      "expected": {
+        "month": "申"
+      },
+      "term": "2080-08-06 21:02:25",
+      "jie": "立秋"
+    },
+    {
+      "input": {
+        "date": "2080-09-06",
+        "time": "23:21:45"
+      },
+      "expected": {
+        "month": "申"
+      },
+      "term": "2080-09-07 00:21:45",
+      "jie": "白露"
+    },
+    {
+      "input": {
+        "date": "2080-09-07",
+        "time": "01:21:45"
+      },
+      "expected": {
+        "month": "酉"
+      },
+      "term": "2080-09-07 00:21:45",
+      "jie": "白露"
+    },
+    {
+      "input": {
+        "date": "2080-10-07",
+        "time": "15:33:39"
+      },
+      "expected": {
+        "month": "酉"
+      },
+      "term": "2080-10-07 16:33:39",
+      "jie": "寒露"
+    },
+    {
+      "input": {
+        "date": "2080-10-07",
+        "time": "17:33:39"
+      },
+      "expected": {
+        "month": "戌"
+      },
+      "term": "2080-10-07 16:33:39",
+      "jie": "寒露"
+    },
+    {
+      "input": {
+        "date": "2080-11-06",
+        "time": "19:17:58"
+      },
+      "expected": {
+        "month": "戌"
+      },
+      "term": "2080-11-06 20:17:58",
+      "jie": "立冬"
+    },
+    {
+      "input": {
+        "date": "2080-11-06",
+        "time": "21:17:58"
+      },
+      "expected": {
+        "month": "亥"
+      },
+      "term": "2080-11-06 20:17:58",
+      "jie": "立冬"
+    },
+    {
+      "input": {
+        "date": "2080-12-06",
+        "time": "12:33:10"
+      },
+      "expected": {
+        "month": "亥"
+      },
+      "term": "2080-12-06 13:33:10",
+      "jie": "大雪"
+    },
+    {
+      "input": {
+        "date": "2080-12-06",
+        "time": "14:33:10"
+      },
+      "expected": {
+        "month": "子"
+      },
+      "term": "2080-12-06 13:33:10",
+      "jie": "大雪"
+    },
+    {
+      "input": {
+        "date": "2090-01-05",
+        "time": "04:08:05"
+      },
+      "expected": {
+        "month": "子"
+      },
+      "term": "2090-01-05 05:08:05",
+      "jie": "小寒"
+    },
+    {
+      "input": {
+        "date": "2090-01-05",
+        "time": "06:08:05"
+      },
+      "expected": {
+        "month": "丑"
+      },
+      "term": "2090-01-05 05:08:05",
+      "jie": "小寒"
+    },
+    {
+      "input": {
+        "date": "2090-02-03",
+        "time": "15:41:40"
+      },
+      "expected": {
+        "month": "丑"
+      },
+      "term": "2090-02-03 16:41:40",
+      "jie": "立春"
+    },
+    {
+      "input": {
+        "date": "2090-02-03",
+        "time": "17:41:40"
+      },
+      "expected": {
+        "month": "寅"
+      },
+      "term": "2090-02-03 16:41:40",
+      "jie": "立春"
+    },
+    {
+      "input": {
+        "date": "2090-03-05",
+        "time": "09:20:54"
+      },
+      "expected": {
+        "month": "寅"
+      },
+      "term": "2090-03-05 10:20:54",
+      "jie": "惊蛰"
+    },
+    {
+      "input": {
+        "date": "2090-03-05",
+        "time": "11:20:54"
+      },
+      "expected": {
+        "month": "卯"
+      },
+      "term": "2090-03-05 10:20:54",
+      "jie": "惊蛰"
+    },
+    {
+      "input": {
+        "date": "2090-04-04",
+        "time": "13:35:36"
+      },
+      "expected": {
+        "month": "卯"
+      },
+      "term": "2090-04-04 14:35:36",
+      "jie": "清明"
+    },
+    {
+      "input": {
+        "date": "2090-04-04",
+        "time": "15:35:36"
+      },
+      "expected": {
+        "month": "辰"
+      },
+      "term": "2090-04-04 14:35:36",
+      "jie": "清明"
+    },
+    {
+      "input": {
+        "date": "2090-05-05",
+        "time": "06:16:06"
+      },
+      "expected": {
+        "month": "辰"
+      },
+      "term": "2090-05-05 07:16:06",
+      "jie": "立夏"
+    },
+    {
+      "input": {
+        "date": "2090-05-05",
+        "time": "08:16:06"
+      },
+      "expected": {
+        "month": "巳"
+      },
+      "term": "2090-05-05 07:16:06",
+      "jie": "立夏"
+    },
+    {
+      "input": {
+        "date": "2090-06-05",
+        "time": "09:54:21"
+      },
+      "expected": {
+        "month": "巳"
+      },
+      "term": "2090-06-05 10:54:21",
+      "jie": "芒种"
+    },
+    {
+      "input": {
+        "date": "2090-06-05",
+        "time": "11:54:21"
+      },
+      "expected": {
+        "month": "午"
+      },
+      "term": "2090-06-05 10:54:21",
+      "jie": "芒种"
+    },
+    {
+      "input": {
+        "date": "2090-07-06",
+        "time": "19:55:58"
+      },
+      "expected": {
+        "month": "午"
+      },
+      "term": "2090-07-06 20:55:58",
+      "jie": "小暑"
+    },
+    {
+      "input": {
+        "date": "2090-07-06",
+        "time": "21:55:58"
+      },
+      "expected": {
+        "month": "未"
+      },
+      "term": "2090-07-06 20:55:58",
+      "jie": "小暑"
+    },
+    {
+      "input": {
+        "date": "2090-08-07",
+        "time": "05:52:10"
+      },
+      "expected": {
+        "month": "未"
+      },
+      "term": "2090-08-07 06:52:10",
+      "jie": "立秋"
+    },
+    {
+      "input": {
+        "date": "2090-08-07",
+        "time": "07:52:10"
+      },
+      "expected": {
+        "month": "申"
+      },
+      "term": "2090-08-07 06:52:10",
+      "jie": "立秋"
+    },
+    {
+      "input": {
+        "date": "2090-09-07",
+        "time": "09:15:14"
+      },
+      "expected": {
+        "month": "申"
+      },
+      "term": "2090-09-07 10:15:14",
+      "jie": "白露"
+    },
+    {
+      "input": {
+        "date": "2090-09-07",
+        "time": "11:15:14"
+      },
+      "expected": {
+        "month": "酉"
+      },
+      "term": "2090-09-07 10:15:14",
+      "jie": "白露"
+    },
+    {
+      "input": {
+        "date": "2090-10-08",
+        "time": "01:33:08"
+      },
+      "expected": {
+        "month": "酉"
+      },
+      "term": "2090-10-08 02:33:08",
+      "jie": "寒露"
+    },
+    {
+      "input": {
+        "date": "2090-10-08",
+        "time": "03:33:08"
+      },
+      "expected": {
+        "month": "戌"
+      },
+      "term": "2090-10-08 02:33:08",
+      "jie": "寒露"
+    },
+    {
+      "input": {
+        "date": "2090-11-07",
+        "time": "05:22:05"
+      },
+      "expected": {
+        "month": "戌"
+      },
+      "term": "2090-11-07 06:22:05",
+      "jie": "立冬"
+    },
+    {
+      "input": {
+        "date": "2090-11-07",
+        "time": "07:22:05"
+      },
+      "expected": {
+        "month": "亥"
+      },
+      "term": "2090-11-07 06:22:05",
+      "jie": "立冬"
+    },
+    {
+      "input": {
+        "date": "2090-12-06",
+        "time": "22:39:13"
+      },
+      "expected": {
+        "month": "亥"
+      },
+      "term": "2090-12-06 23:39:13",
+      "jie": "大雪"
+    },
+    {
+      "input": {
+        "date": "2090-12-07",
+        "time": "00:39:13"
+      },
+      "expected": {
+        "month": "子"
+      },
+      "term": "2090-12-06 23:39:13",
+      "jie": "大雪"
+    },
+    {
+      "input": {
+        "date": "2100-01-05",
+        "time": "14:28:44"
+      },
+      "expected": {
+        "month": "子"
+      },
+      "term": "2100-01-05 15:28:44",
+      "jie": "小寒"
+    },
+    {
+      "input": {
+        "date": "2100-01-05",
+        "time": "16:28:44"
+      },
+      "expected": {
+        "month": "丑"
+      },
+      "term": "2100-01-05 15:28:44",
+      "jie": "小寒"
+    },
+    {
+      "input": {
+        "date": "2100-02-04",
+        "time": "01:59:44"
+      },
+      "expected": {
+        "month": "丑"
+      },
+      "term": "2100-02-04 02:59:44",
+      "jie": "立春"
+    },
+    {
+      "input": {
+        "date": "2100-02-04",
+        "time": "03:59:44"
+      },
+      "expected": {
+        "month": "寅"
+      },
+      "term": "2100-02-04 02:59:44",
+      "jie": "立春"
+    },
+    {
+      "input": {
+        "date": "2100-03-05",
+        "time": "19:34:00"
+      },
+      "expected": {
+        "month": "寅"
+      },
+      "term": "2100-03-05 20:34:00",
+      "jie": "惊蛰"
+    },
+    {
+      "input": {
+        "date": "2100-03-05",
+        "time": "21:34:00"
+      },
+      "expected": {
+        "month": "卯"
+      },
+      "term": "2100-03-05 20:34:00",
+      "jie": "惊蛰"
+    },
+    {
+      "input": {
+        "date": "2100-04-04",
+        "time": "23:43:16"
+      },
+      "expected": {
+        "month": "卯"
+      },
+      "term": "2100-04-05 00:43:16",
+      "jie": "清明"
+    },
+    {
+      "input": {
+        "date": "2100-04-05",
+        "time": "01:43:16"
+      },
+      "expected": {
+        "month": "辰"
+      },
+      "term": "2100-04-05 00:43:16",
+      "jie": "清明"
+    },
+    {
+      "input": {
+        "date": "2100-05-05",
+        "time": "16:20:24"
+      },
+      "expected": {
+        "month": "辰"
+      },
+      "term": "2100-05-05 17:20:24",
+      "jie": "立夏"
+    },
+    {
+      "input": {
+        "date": "2100-05-05",
+        "time": "18:20:24"
+      },
+      "expected": {
+        "month": "巳"
+      },
+      "term": "2100-05-05 17:20:24",
+      "jie": "立夏"
+    },
+    {
+      "input": {
+        "date": "2100-06-05",
+        "time": "19:57:35"
+      },
+      "expected": {
+        "month": "巳"
+      },
+      "term": "2100-06-05 20:57:35",
+      "jie": "芒种"
+    },
+    {
+      "input": {
+        "date": "2100-06-05",
+        "time": "21:57:35"
+      },
+      "expected": {
+        "month": "午"
+      },
+      "term": "2100-06-05 20:57:35",
+      "jie": "芒种"
+    },
+    {
+      "input": {
+        "date": "2100-07-07",
+        "time": "05:58:30"
+      },
+      "expected": {
+        "month": "午"
+      },
+      "term": "2100-07-07 06:58:30",
+      "jie": "小暑"
+    },
+    {
+      "input": {
+        "date": "2100-07-07",
+        "time": "07:58:30"
+      },
+      "expected": {
+        "month": "未"
+      },
+      "term": "2100-07-07 06:58:30",
+      "jie": "小暑"
+    },
+    {
+      "input": {
+        "date": "2100-08-07",
+        "time": "15:53:32"
+      },
+      "expected": {
+        "month": "未"
+      },
+      "term": "2100-08-07 16:53:32",
+      "jie": "立秋"
+    },
+    {
+      "input": {
+        "date": "2100-08-07",
+        "time": "17:53:32"
+      },
+      "expected": {
+        "month": "申"
+      },
+      "term": "2100-08-07 16:53:32",
+      "jie": "立秋"
+    },
+    {
+      "input": {
+        "date": "2100-09-07",
+        "time": "19:14:46"
+      },
+      "expected": {
+        "month": "申"
+      },
+      "term": "2100-09-07 20:14:46",
+      "jie": "白露"
+    },
+    {
+      "input": {
+        "date": "2100-09-07",
+        "time": "21:14:46"
+      },
+      "expected": {
+        "month": "酉"
+      },
+      "term": "2100-09-07 20:14:46",
+      "jie": "白露"
+    },
+    {
+      "input": {
+        "date": "2100-10-08",
+        "time": "11:30:41"
+      },
+      "expected": {
+        "month": "酉"
+      },
+      "term": "2100-10-08 12:30:41",
+      "jie": "寒露"
+    },
+    {
+      "input": {
+        "date": "2100-10-08",
+        "time": "13:30:41"
+      },
+      "expected": {
+        "month": "戌"
+      },
+      "term": "2100-10-08 12:30:41",
+      "jie": "寒露"
+    },
+    {
+      "input": {
+        "date": "2100-11-07",
+        "time": "15:19:33"
+      },
+      "expected": {
+        "month": "戌"
+      },
+      "term": "2100-11-07 16:19:33",
+      "jie": "立冬"
+    },
+    {
+      "input": {
+        "date": "2100-11-07",
+        "time": "17:19:33"
+      },
+      "expected": {
+        "month": "亥"
+      },
+      "term": "2100-11-07 16:19:33",
+      "jie": "立冬"
+    },
+    {
+      "input": {
+        "date": "2100-12-07",
+        "time": "08:39:34"
+      },
+      "expected": {
+        "month": "亥"
+      },
+      "term": "2100-12-07 09:39:34",
+      "jie": "大雪"
+    },
+    {
+      "input": {
+        "date": "2100-12-07",
+        "time": "10:39:34"
+      },
+      "expected": {
+        "month": "子"
+      },
+      "term": "2100-12-07 09:39:34",
+      "jie": "大雪"
+    }
+  ],
+  "lichun": [
+    {
+      "input": {
+        "date": "1900-02-04",
+        "time": "12:51:30"
+      },
+      "expected": {
+        "year": "己亥",
+        "month": "丑"
+      },
+      "term": "1900-02-04 13:51:30"
+    },
+    {
+      "input": {
+        "date": "1900-02-04",
+        "time": "14:51:30"
+      },
+      "expected": {
+        "year": "庚子",
+        "month": "寅"
+      },
+      "term": "1900-02-04 13:51:30"
+    },
+    {
+      "input": {
+        "date": "1910-02-04",
+        "time": "23:27:22"
+      },
+      "expected": {
+        "year": "己酉",
+        "month": "丑"
+      },
+      "term": "1910-02-05 00:27:22"
+    },
+    {
+      "input": {
+        "date": "1910-02-05",
+        "time": "01:27:22"
+      },
+      "expected": {
+        "year": "庚戌",
+        "month": "寅"
+      },
+      "term": "1910-02-05 00:27:22"
+    },
+    {
+      "input": {
+        "date": "1920-02-05",
+        "time": "09:26:26"
+      },
+      "expected": {
+        "year": "己未",
+        "month": "丑"
+      },
+      "term": "1920-02-05 10:26:26"
+    },
+    {
+      "input": {
+        "date": "1920-02-05",
+        "time": "11:26:26"
+      },
+      "expected": {
+        "year": "庚申",
+        "month": "寅"
+      },
+      "term": "1920-02-05 10:26:26"
+    },
+    {
+      "input": {
+        "date": "1930-02-04",
+        "time": "19:51:07"
+      },
+      "expected": {
+        "year": "己巳",
+        "month": "丑"
+      },
+      "term": "1930-02-04 20:51:07"
+    },
+    {
+      "input": {
+        "date": "1930-02-04",
+        "time": "21:51:07"
+      },
+      "expected": {
+        "year": "庚午",
+        "month": "寅"
+      },
+      "term": "1930-02-04 20:51:07"
+    },
+    {
+      "input": {
+        "date": "1940-02-05",
+        "time": "06:07:31"
+      },
+      "expected": {
+        "year": "己卯",
+        "month": "丑"
+      },
+      "term": "1940-02-05 07:07:31"
+    },
+    {
+      "input": {
+        "date": "1940-02-05",
+        "time": "08:07:31"
+      },
+      "expected": {
+        "year": "庚辰",
+        "month": "寅"
+      },
+      "term": "1940-02-05 07:07:31"
+    },
+    {
+      "input": {
+        "date": "1950-02-04",
+        "time": "16:20:45"
+      },
+      "expected": {
+        "year": "己丑",
+        "month": "丑"
+      },
+      "term": "1950-02-04 17:20:45"
+    },
+    {
+      "input": {
+        "date": "1950-02-04",
+        "time": "18:20:45"
+      },
+      "expected": {
+        "year": "庚寅",
+        "month": "寅"
+      },
+      "term": "1950-02-04 17:20:45"
+    },
+    {
+      "input": {
+        "date": "1960-02-05",
+        "time": "02:23:08"
+      },
+      "expected": {
+        "year": "己亥",
+        "month": "丑"
+      },
+      "term": "1960-02-05 03:23:08"
+    },
+    {
+      "input": {
+        "date": "1960-02-05",
+        "time": "04:23:08"
+      },
+      "expected": {
+        "year": "庚子",
+        "month": "寅"
+      },
+      "term": "1960-02-05 03:23:08"
+    },
+    {
+      "input": {
+        "date": "1970-02-04",
+        "time": "12:45:41"
+      },
+      "expected": {
+        "year": "己酉",
+        "month": "丑"
+      },
+      "term": "1970-02-04 13:45:41"
+    },
+    {
+      "input": {
+        "date": "1970-02-04",
+        "time": "14:45:41"
+      },
+      "expected": {
+        "year": "庚戌",
+        "month": "寅"
+      },
+      "term": "1970-02-04 13:45:41"
+    },
+    {
+      "input": {
+        "date": "1980-02-04",
+        "time": "23:09:27"
+      },
+      "expected": {
+        "year": "己未",
+        "month": "丑"
+      },
+      "term": "1980-02-05 00:09:27"
+    },
+    {
+      "input": {
+        "date": "1980-02-05",
+        "time": "01:09:27"
+      },
+      "expected": {
+        "year": "庚申",
+        "month": "寅"
+      },
+      "term": "1980-02-05 00:09:27"
+    },
+    {
+      "input": {
+        "date": "1990-02-04",
+        "time": "09:14:00"
+      },
+      "expected": {
+        "year": "己巳",
+        "month": "丑"
+      },
+      "term": "1990-02-04 10:14:00"
+    },
+    {
+      "input": {
+        "date": "1990-02-04",
+        "time": "11:14:00"
+      },
+      "expected": {
+        "year": "庚午",
+        "month": "寅"
+      },
+      "term": "1990-02-04 10:14:00"
+    },
+    {
+      "input": {
+        "date": "2000-02-04",
+        "time": "19:40:24"
+      },
+      "expected": {
+        "year": "己卯",
+        "month": "丑"
+      },
+      "term": "2000-02-04 20:40:24"
+    },
+    {
+      "input": {
+        "date": "2000-02-04",
+        "time": "21:40:24"
+      },
+      "expected": {
+        "year": "庚辰",
+        "month": "寅"
+      },
+      "term": "2000-02-04 20:40:24"
+    },
+    {
+      "input": {
+        "date": "2010-02-04",
+        "time": "05:47:50"
+      },
+      "expected": {
+        "year": "己丑",
+        "month": "丑"
+      },
+      "term": "2010-02-04 06:47:50"
+    },
+    {
+      "input": {
+        "date": "2010-02-04",
+        "time": "07:47:50"
+      },
+      "expected": {
+        "year": "庚寅",
+        "month": "寅"
+      },
+      "term": "2010-02-04 06:47:50"
+    },
+    {
+      "input": {
+        "date": "2020-02-04",
+        "time": "16:03:12"
+      },
+      "expected": {
+        "year": "己亥",
+        "month": "丑"
+      },
+      "term": "2020-02-04 17:03:12"
+    },
+    {
+      "input": {
+        "date": "2020-02-04",
+        "time": "18:03:12"
+      },
+      "expected": {
+        "year": "庚子",
+        "month": "寅"
+      },
+      "term": "2020-02-04 17:03:12"
+    },
+    {
+      "input": {
+        "date": "2030-02-04",
+        "time": "02:08:04"
+      },
+      "expected": {
+        "year": "己酉",
+        "month": "丑"
+      },
+      "term": "2030-02-04 03:08:04"
+    },
+    {
+      "input": {
+        "date": "2030-02-04",
+        "time": "04:08:04"
+      },
+      "expected": {
+        "year": "庚戌",
+        "month": "寅"
+      },
+      "term": "2030-02-04 03:08:04"
+    },
+    {
+      "input": {
+        "date": "2040-02-04",
+        "time": "12:39:16"
+      },
+      "expected": {
+        "year": "己未",
+        "month": "丑"
+      },
+      "term": "2040-02-04 13:39:16"
+    },
+    {
+      "input": {
+        "date": "2040-02-04",
+        "time": "14:39:16"
+      },
+      "expected": {
+        "year": "庚申",
+        "month": "寅"
+      },
+      "term": "2040-02-04 13:39:16"
+    },
+    {
+      "input": {
+        "date": "2050-02-03",
+        "time": "22:43:00"
+      },
+      "expected": {
+        "year": "己巳",
+        "month": "丑"
+      },
+      "term": "2050-02-03 23:43:00"
+    },
+    {
+      "input": {
+        "date": "2050-02-04",
+        "time": "00:43:00"
+      },
+      "expected": {
+        "year": "庚午",
+        "month": "寅"
+      },
+      "term": "2050-02-03 23:43:00"
+    },
+    {
+      "input": {
+        "date": "2060-02-04",
+        "time": "09:07:24"
+      },
+      "expected": {
+        "year": "己卯",
+        "month": "丑"
+      },
+      "term": "2060-02-04 10:07:24"
+    },
+    {
+      "input": {
+        "date": "2060-02-04",
+        "time": "11:07:24"
+      },
+      "expected": {
+        "year": "庚辰",
+        "month": "寅"
+      },
+      "term": "2060-02-04 10:07:24"
+    },
+    {
+      "input": {
+        "date": "2070-02-03",
+        "time": "19:21:02"
+      },
+      "expected": {
+        "year": "己丑",
+        "month": "丑"
+      },
+      "term": "2070-02-03 20:21:02"
+    },
+    {
+      "input": {
+        "date": "2070-02-03",
+        "time": "21:21:02"
+      },
+      "expected": {
+        "year": "庚寅",
+        "month": "寅"
+      },
+      "term": "2070-02-03 20:21:02"
+    },
+    {
+      "input": {
+        "date": "2080-02-04",
+        "time": "05:27:16"
+      },
+      "expected": {
+        "year": "己亥",
+        "month": "丑"
+      },
+      "term": "2080-02-04 06:27:16"
+    },
+    {
+      "input": {
+        "date": "2080-02-04",
+        "time": "07:27:16"
+      },
+      "expected": {
+        "year": "庚子",
+        "month": "寅"
+      },
+      "term": "2080-02-04 06:27:16"
+    },
+    {
+      "input": {
+        "date": "2090-02-03",
+        "time": "15:41:40"
+      },
+      "expected": {
+        "year": "己酉",
+        "month": "丑"
+      },
+      "term": "2090-02-03 16:41:40"
+    },
+    {
+      "input": {
+        "date": "2090-02-03",
+        "time": "17:41:40"
+      },
+      "expected": {
+        "year": "庚戌",
+        "month": "寅"
+      },
+      "term": "2090-02-03 16:41:40"
+    },
+    {
+      "input": {
+        "date": "2100-02-04",
+        "time": "01:59:44"
+      },
+      "expected": {
+        "year": "己未",
+        "month": "丑"
+      },
+      "term": "2100-02-04 02:59:44"
+    },
+    {
+      "input": {
+        "date": "2100-02-04",
+        "time": "03:59:44"
+      },
+      "expected": {
+        "year": "庚申",
+        "month": "寅"
+      },
+      "term": "2100-02-04 02:59:44"
+    }
+  ],
+  "dayBoundary": [
+    {
+      "input": {
+        "date": "1900-03-15",
+        "time": "22:59",
+        "timeKnown": true
+      },
+      "expected": {
+        "day": "丁亥"
+      }
+    },
+    {
+      "input": {
+        "date": "1900-03-15",
+        "time": "23:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "day": "戊子"
+      }
+    },
+    {
+      "input": {
+        "date": "1910-03-15",
+        "time": "22:59",
+        "timeKnown": true
+      },
+      "expected": {
+        "day": "己卯"
+      }
+    },
+    {
+      "input": {
+        "date": "1910-03-15",
+        "time": "23:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "day": "庚辰"
+      }
+    },
+    {
+      "input": {
+        "date": "1920-03-15",
+        "time": "22:59",
+        "timeKnown": true
+      },
+      "expected": {
+        "day": "壬申"
+      }
+    },
+    {
+      "input": {
+        "date": "1920-03-15",
+        "time": "23:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "day": "癸酉"
+      }
+    },
+    {
+      "input": {
+        "date": "1930-03-15",
+        "time": "22:59",
+        "timeKnown": true
+      },
+      "expected": {
+        "day": "甲子"
+      }
+    },
+    {
+      "input": {
+        "date": "1930-03-15",
+        "time": "23:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "day": "乙丑"
+      }
+    },
+    {
+      "input": {
+        "date": "1940-03-15",
+        "time": "22:59",
+        "timeKnown": true
+      },
+      "expected": {
+        "day": "丁巳"
+      }
+    },
+    {
+      "input": {
+        "date": "1940-03-15",
+        "time": "23:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "day": "戊午"
+      }
+    },
+    {
+      "input": {
+        "date": "1950-03-15",
+        "time": "22:59",
+        "timeKnown": true
+      },
+      "expected": {
+        "day": "己酉"
+      }
+    },
+    {
+      "input": {
+        "date": "1950-03-15",
+        "time": "23:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "day": "庚戌"
+      }
+    },
+    {
+      "input": {
+        "date": "1960-03-15",
+        "time": "22:59",
+        "timeKnown": true
+      },
+      "expected": {
+        "day": "壬寅"
+      }
+    },
+    {
+      "input": {
+        "date": "1960-03-15",
+        "time": "23:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "day": "癸卯"
+      }
+    },
+    {
+      "input": {
+        "date": "1970-03-15",
+        "time": "22:59",
+        "timeKnown": true
+      },
+      "expected": {
+        "day": "甲午"
+      }
+    },
+    {
+      "input": {
+        "date": "1970-03-15",
+        "time": "23:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "day": "乙未"
+      }
+    },
+    {
+      "input": {
+        "date": "1980-03-15",
+        "time": "22:59",
+        "timeKnown": true
+      },
+      "expected": {
+        "day": "丁亥"
+      }
+    },
+    {
+      "input": {
+        "date": "1980-03-15",
+        "time": "23:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "day": "戊子"
+      }
+    },
+    {
+      "input": {
+        "date": "1990-03-15",
+        "time": "22:59",
+        "timeKnown": true
+      },
+      "expected": {
+        "day": "己卯"
+      }
+    },
+    {
+      "input": {
+        "date": "1990-03-15",
+        "time": "23:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "day": "庚辰"
+      }
+    },
+    {
+      "input": {
+        "date": "2000-03-15",
+        "time": "22:59",
+        "timeKnown": true
+      },
+      "expected": {
+        "day": "壬申"
+      }
+    },
+    {
+      "input": {
+        "date": "2000-03-15",
+        "time": "23:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "day": "癸酉"
+      }
+    },
+    {
+      "input": {
+        "date": "2010-03-15",
+        "time": "22:59",
+        "timeKnown": true
+      },
+      "expected": {
+        "day": "甲子"
+      }
+    },
+    {
+      "input": {
+        "date": "2010-03-15",
+        "time": "23:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "day": "乙丑"
+      }
+    },
+    {
+      "input": {
+        "date": "2020-03-15",
+        "time": "22:59",
+        "timeKnown": true
+      },
+      "expected": {
+        "day": "丁巳"
+      }
+    },
+    {
+      "input": {
+        "date": "2020-03-15",
+        "time": "23:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "day": "戊午"
+      }
+    },
+    {
+      "input": {
+        "date": "2030-03-15",
+        "time": "22:59",
+        "timeKnown": true
+      },
+      "expected": {
+        "day": "己酉"
+      }
+    },
+    {
+      "input": {
+        "date": "2030-03-15",
+        "time": "23:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "day": "庚戌"
+      }
+    },
+    {
+      "input": {
+        "date": "2040-03-15",
+        "time": "22:59",
+        "timeKnown": true
+      },
+      "expected": {
+        "day": "壬寅"
+      }
+    },
+    {
+      "input": {
+        "date": "2040-03-15",
+        "time": "23:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "day": "癸卯"
+      }
+    },
+    {
+      "input": {
+        "date": "2050-03-15",
+        "time": "22:59",
+        "timeKnown": true
+      },
+      "expected": {
+        "day": "甲午"
+      }
+    },
+    {
+      "input": {
+        "date": "2050-03-15",
+        "time": "23:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "day": "乙未"
+      }
+    },
+    {
+      "input": {
+        "date": "2060-03-15",
+        "time": "22:59",
+        "timeKnown": true
+      },
+      "expected": {
+        "day": "丁亥"
+      }
+    },
+    {
+      "input": {
+        "date": "2060-03-15",
+        "time": "23:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "day": "戊子"
+      }
+    },
+    {
+      "input": {
+        "date": "2070-03-15",
+        "time": "22:59",
+        "timeKnown": true
+      },
+      "expected": {
+        "day": "己卯"
+      }
+    },
+    {
+      "input": {
+        "date": "2070-03-15",
+        "time": "23:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "day": "庚辰"
+      }
+    },
+    {
+      "input": {
+        "date": "2080-03-15",
+        "time": "22:59",
+        "timeKnown": true
+      },
+      "expected": {
+        "day": "壬申"
+      }
+    },
+    {
+      "input": {
+        "date": "2080-03-15",
+        "time": "23:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "day": "癸酉"
+      }
+    },
+    {
+      "input": {
+        "date": "2090-03-15",
+        "time": "22:59",
+        "timeKnown": true
+      },
+      "expected": {
+        "day": "甲子"
+      }
+    },
+    {
+      "input": {
+        "date": "2090-03-15",
+        "time": "23:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "day": "乙丑"
+      }
+    },
+    {
+      "input": {
+        "date": "2100-03-15",
+        "time": "22:59",
+        "timeKnown": true
+      },
+      "expected": {
+        "day": "丙辰"
+      }
+    },
+    {
+      "input": {
+        "date": "2100-03-15",
+        "time": "23:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "day": "丁巳"
+      }
+    }
+  ],
+  "special": [
+    {
+      "input": {
+        "date": "1900-02-28",
+        "time": "12:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚子",
+        "month": "戊寅",
+        "day": "壬申",
+        "hour": "丙午"
+      }
+    },
+    {
+      "input": {
+        "date": "1900-03-01",
+        "time": "12:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚子",
+        "month": "戊寅",
+        "day": "癸酉",
+        "hour": "戊午"
+      }
+    },
+    {
+      "input": {
+        "date": "2000-02-29",
+        "time": "12:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚辰",
+        "month": "戊寅",
+        "day": "丁巳",
+        "hour": "丙午"
+      }
+    },
+    {
+      "input": {
+        "date": "2100-02-28",
+        "time": "12:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚申",
+        "month": "戊寅",
+        "day": "辛丑",
+        "hour": "甲午"
+      }
+    },
+    {
+      "input": {
+        "date": "2100-03-01",
+        "time": "12:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚申",
+        "month": "戊寅",
+        "day": "壬寅",
+        "hour": "丙午"
+      }
+    },
+    {
+      "input": {
+        "date": "1900-12-31",
+        "time": "12:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚子",
+        "month": "戊子",
+        "day": "戊寅",
+        "hour": "戊午"
+      }
+    },
+    {
+      "input": {
+        "date": "2000-01-01",
+        "time": "12:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "己卯",
+        "month": "丙子",
+        "day": "戊午",
+        "hour": "戊午"
+      }
+    },
+    {
+      "input": {
+        "date": "2100-12-31",
+        "time": "12:00",
+        "timeKnown": true
+      },
+      "expected": {
+        "year": "庚申",
+        "month": "戊子",
+        "day": "丁未",
+        "hour": "丙午"
+      }
+    }
+  ],
+  "seed": "stage33-fixed-v1",
+  "sampling": "1900-2100 every 10 years; 4 seasonal dates per sampled year; 12 Jie before/after; day 23:00 boundary; leap/century special cases"
+}

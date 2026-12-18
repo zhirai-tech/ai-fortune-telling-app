@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <title>易经 · 三枚铜钱起卦</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/styles/iching.css" />
+    <link rel="stylesheet" href="/styles/subpage.css" />
+    <link rel="stylesheet" href="/styles/tabbar.css" />
+  </head>
+  <body data-tab="divination">
+    <div class="page-shell" id="iching-page">
+      <header id="subpage-bar"></header>
+      <div class="service-state" id="service-state" aria-live="polite" hidden></div>
+
+      <div class="error-banner" id="error-banner" role="alert" hidden></div>
+
+      <main class="ask-view" id="ask-view">
+        <section class="profile-card" aria-labelledby="profile-heading">
+          <div class="profile-head">
+            <div>
+              <p class="eyebrow">求测人信息 · 可选</p>
+              <h2 id="profile-heading">先留个称呼</h2>
+            </div>
+            <span class="profile-optional">用于结合你的情况</span>
+          </div>
+          <div class="profile-grid">
+            <label>
+              <span>名字 / 称呼</span>
+              <input id="profile-name" type="text" maxlength="40" placeholder="怎么称呼你" />
+            </label>
+            <label>
+              <span>性别</span>
+              <select id="profile-gender">
+                <option value="">不填</option>
+                <option value="男">男</option>
+                <option value="女">女</option>
+                <option value="其他">其他</option>
+              </select>
+            </label>
+            <label>
+              <span>年龄</span>
+              <input id="profile-age" type="number" min="1" max="120" placeholder="例如 28" />
+            </label>
+            <label>
+              <span>生日</span>
+              <input id="profile-birth" type="date" />
+            </label>
+            <label class="profile-place">
+              <span>出生地</span>
+              <input id="profile-place" type="text" maxlength="80" placeholder="例如：山东济南" />
+            </label>
+          </div>
+        </section>
+
+        <section class="ask-card" aria-labelledby="ask-heading">
+          <p class="eyebrow">三枚铜钱 · 六爻</p>
+          <h2 id="ask-heading">静心，问一件事</h2>
+          <p class="ask-copy">写下此刻真正想问的事。起卦后会自动完成六次投掷，不用反复点击。</p>
+
+          <div class="ask-presets" aria-label="问题预设">
+            <button type="button" class="ask-preset" data-preset="我最近的事业发展该怎么走？">
+              事业
+            </button>
+            <button type="button" class="ask-preset" data-preset="我和对方的关系接下来会怎么发展？">
+              感情
+            </button>
+            <button type="button" class="ask-preset" data-preset="我近期的财运需要注意什么？">
+              财运
+            </button>
+            <button type="button" class="ask-preset" data-preset="我最近的身体和状态需要注意什么？">
+              健康
+            </button>
+            <button type="button" class="ask-preset" data-preset="这件事我该做还是不做？">
+              决策
+            </button>
+          </div>
+
+          <label class="ask-question" for="question">
+            <span>所问之事</span>
+            <textarea
+              id="question"
+              rows="7"
+              maxlength="2000"
+              placeholder="例如：我该如何面对这次工作选择？"
+            ></textarea>
+          </label>
+          <p class="question-hint" id="question-hint" role="alert" hidden>
+            请输入你想要询问的问题。
+          </p>
+          <div class="ask-actions">
+            <button type="button" class="button primary ask-start" id="toss-button">
+              起卦测算
+            </button>
+            <button type="button" class="button quiet ask-new" id="new-cast-button" hidden>
+              重新起卦
+            </button>
+          </div>
+          <p class="ask-hint">三枚铜钱 · 六爻成象 · 约 2.2 秒一爻</p>
+        </section>
+      </main>
+
+      <div class="cast-modal" id="cast-modal" hidden>
+        <section
+          class="cast-sheet"
+          id="cast-sheet"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="cast-title"
+        >
+          <header class="cast-sheet-head">
+            <div>
+              <p class="eyebrow">自动起卦 · 六爻</p>
+              <h2 id="cast-title">起卦中</h2>
+              <p class="cast-question" id="cast-question-echo"></p>
+            </div>
+            <div class="sheet-head-actions">
+              <span class="stage-step" id="stage-step">尚未起卦</span>
+              <button type="button" class="button quiet small" id="close-cast">收起</button>
+            </div>
+          </header>
+
+          <p class="cast-progress" id="cast-progress" aria-live="polite">正在准备铜钱…</p>
+
+          <div class="coin-stage-wrap">
+            <div class="stage-topline">
+              <span id="toss-label">正在准备起卦…</span>
+              <span id="toss-sub">第 1 / 6 爻</span>
+            </div>
+            <div class="progress-track" id="progress-track" aria-label="起卦进度">
+              <span class="progress-seg" data-step="1"></span>
+              <span class="progress-seg" data-step="2"></span>
+              <span class="progress-seg" data-step="3"></span>
+              <span class="progress-seg" data-step="4"></span>
+              <span class="progress-seg" data-step="5"></span>
+              <span class="progress-seg" data-step="6"></span>
+            </div>
+
+            <div class="coin-stage" id="coin-stage" aria-live="polite">
+              <canvas id="coin-canvas" hidden aria-label="三枚 3D 铜钱动画"></canvas>
+              <svg class="coin-arcs" viewBox="0 0 660 330" aria-hidden="true">
+                <path class="arc arc-a" d="M85 250 C 150 45, 275 35, 330 200" />
+                <path class="arc arc-b" d="M245 255 C 300 70, 405 35, 455 205" />
+                <path class="arc arc-c" d="M410 250 C 470 55, 585 60, 625 205" />
+                <path class="arc arc-shadow" d="M70 275 C 220 300, 470 300, 635 270" />
+              </svg>
+              <div class="coins" id="coins"></div>
+              <div class="stage-shadow" aria-hidden="true"></div>
+            </div>
+
+            <div class="toss-result-row" id="toss-result">
+              <span class="toss-placeholder">等待第一爻</span>
+            </div>
+            <p class="stage-note">自动完成六爻；铜钱落定后才会显示币面与爻值。</p>
+            <p class="coin3d-note" id="coin3d-note" hidden>
+              3D 初始化失败，已降级为 2D 铜钱；起卦与解读功能不受影响。
+            </p>
+          </div>
+
+          <div class="cast-live-row">
+            <aside class="live-panel" aria-labelledby="live-heading">
+              <div class="live-head">
+                <div>
+                  <p class="eyebrow">LIVE HEXAGRAM</p>
+                  <h2 id="live-heading">实时卦象</h2>
+                </div>
+                <span class="live-count" id="live-count">0 / 6</span>
+              </div>
+              <h2 class="cast-hex-name" id="cast-hex-name"></h2>
+              <div class="live-hexagram" id="live-hexagram"></div>
+              <div class="live-status" id="live-status" aria-live="polite">
+                写下问题，点击起卦测算。
+              </div>
+              <div class="live-lines" id="live-lines"></div>
+              <div class="live-footnote">初爻在下方，上爻在上方。变爻以金线标记。</div>
+            </aside>
+
+            <div class="cast-meta" id="cast-meta">
+              <div class="cast-meta-title">起卦信息</div>
+              <div class="cast-meta-row">
+                <span>起卦方式</span>
+                <strong>三枚铜钱 · 自动六爻</strong>
+              </div>
+              <div class="cast-meta-row">
+                <span>成卦顺序</span>
+                <strong>初爻 → 上爻</strong>
+              </div>
+              <div class="cast-meta-row">
+                <span>完成后</span>
+                <strong>六爻爻辞 · 卦意 · 解读 · AI 建议</strong>
+              </div>
+              <div class="cast-meta-row">
+                <span>起卦时间</span>
+                <strong id="cast-time">—</strong>
+              </div>
+            </div>
+          </div>
+
+          <section class="result-view" id="result-view" aria-label="卦象解读" hidden>
+            <div class="result-hero">
+              <div class="result-hex" id="result-hexagram"></div>
+              <h2 id="result-hex-name"></h2>
+            </div>
+            <div class="result-lines" id="result-lines" aria-label="六爻爻辞"></div>
+            <section class="reading-card official-card">
+              <div class="reading-row">
+                <h3>卦意</h3>
+                <div id="result-judgment" class="reading-text"></div>
+              </div>
+              <div class="reading-row">
+                <h3>解读</h3>
+                <div id="result-explanation" class="reading-text"></div>
+              </div>
+            </section>
+            <section class="reading-card ai-card">
+              <div class="reading-row">
+                <h3>AI 解释</h3>
+                <div id="result-ai-summary" class="reading-text">正在用大白话解释…</div>
+              </div>
+              <div class="reading-row">
+                <h3>建议</h3>
+                <div id="result-advice" class="reading-text">正在整理建议…</div>
+              </div>
+              <div class="reading-row">
+                <h3>注意</h3>
+                <div id="result-notes" class="reading-text">正在整理注意事项…</div>
+              </div>
+            </section>
+            <div class="result-actions">
+              <button type="button" class="button quiet" id="favorite-button" disabled>收藏</button>
+              <button type="button" class="button ghost" id="replay-button" disabled>
+                重播动画
+              </button>
+              <button type="button" class="button quiet" id="reset-button" disabled>
+                重新起卦
+              </button>
+            </div>
+          </section>
+
+          <details class="more-tools" id="more-tools" hidden>
+            <summary>更多查询 / 原文核对</summary>
+            <section class="results-section" id="results-section" aria-label="解读工作台" hidden>
+              <nav class="tabs" role="tablist" aria-label="结果视图">
+                <button
+                  type="button"
+                  class="tab active"
+                  id="tab-overview-button"
+                  data-tab="overview"
+                  role="tab"
+                  aria-selected="true"
+                >
+                  卦象总览
+                </button>
+                <button
+                  type="button"
+                  class="tab"
+                  id="tab-classic-button"
+                  data-tab="classic"
+                  role="tab"
+                  aria-selected="false"
+                >
+                  经典原文
+                </button>
+                <button
+                  type="button"
+                  class="tab"
+                  id="tab-ai-button"
+                  data-tab="ai"
+                  role="tab"
+                  aria-selected="false"
+                >
+                  AI 解读
+                </button>
+                <button
+                  type="button"
+                  class="tab"
+                  id="tab-knowledge-button"
+                  data-tab="knowledge"
+                  role="tab"
+                  aria-selected="false"
+                >
+                  知识查询
+                </button>
+              </nav>
+
+              <div class="tab-panels">
+                <section class="tab-panel active" id="tab-overview" role="tabpanel">
+                  <div id="overview-content" class="tab-content">
+                    <div class="empty-tab">完成六次投掷后，这里会出现本卦、变卦与每一爻。</div>
+                  </div>
+                </section>
+                <section class="tab-panel" id="tab-classic" role="tabpanel">
+                  <div id="classic-content" class="tab-content">
+                    <div class="empty-tab">完成起卦后，可在这里查看卦辞与爻辞。</div>
+                  </div>
+                </section>
+                <section class="tab-panel" id="tab-ai" role="tabpanel">
+                  <div class="ai-toolbar">
+                    <div>
+                      <p class="eyebrow">解读说明</p>
+                      <h2>AI 解读</h2>
+                      <p class="section-copy">解读仅供参考；经典原文与 AI 内容分开显示。</p>
+                    </div>
+                    <div class="ai-actions">
+                      <span id="ai-status" class="ai-status">先完成起卦</span>
+                      <button type="button" class="button primary" id="ai-button" disabled>
+                        生成解读
+                      </button>
+                    </div>
+                  </div>
+                  <div id="ai-content" class="tab-content">
+                    <div class="empty-tab">完成起卦后，生成基于本次卦象与经典文本的解读。</div>
+                  </div>
+                  <section class="followup-panel" id="follow-up-panel" hidden>
+                    <div class="followup-head">
+                      <h3>继续追问</h3>
+                      <span class="followup-note">围绕本次卦象继续提问</span>
+                    </div>
+                    <div class="followup-messages" id="follow-up-messages"></div>
+                    <form class="followup-form" id="follow-up-form">
+                      <label for="follow-up-input" class="sr-only">继续追问</label>
+                      <textarea
+                        id="follow-up-input"
+                        rows="2"
+                        maxlength="1000"
+                        placeholder="基于这次卦象，继续问一个具体问题…"
+                      ></textarea>
+                      <button type="submit" class="button primary" id="follow-up-send" disabled>
+                        追问
+                      </button>
+                    </form>
+                    <p class="followup-error" id="follow-up-error" hidden></p>
+                  </section>
+                </section>
+                <section class="tab-panel" id="tab-knowledge" role="tabpanel">
+                  <div class="knowledge-layout">
+                    <div class="knowledge-forms">
+                      <form class="query-form" id="knowledge-id-form" novalidate>
+                        <label for="knowledge-id">按卦号查询</label>
+                        <div class="inline-controls">
+                          <input
+                            id="knowledge-id"
+                            type="number"
+                            min="1"
+                            max="64"
+                            placeholder="1–64"
+                          />
+                          <button type="submit" class="button small">查询卦</button>
+                        </div>
+                      </form>
+                      <form class="query-form" id="knowledge-name-form" novalidate>
+                        <label for="knowledge-name">按卦名查询</label>
+                        <div class="inline-controls">
+                          <input id="knowledge-name" type="text" placeholder="乾为天 / 乾 / qian" />
+                          <button type="submit" class="button small">查询卦名</button>
+                        </div>
+                      </form>
+                      <form class="query-form" id="line-form" novalidate>
+                        <label for="line-id">查询指定爻位</label>
+                        <div class="inline-controls line-controls">
+                          <input id="line-id" type="number" min="1" max="64" placeholder="卦号" />
+                          <input
+                            id="line-position"
+                            type="number"
+                            min="1"
+                            max="6"
+                            value="1"
+                            aria-label="爻位（1–6）"
+                            placeholder="爻位"
+                          />
+                          <input
+                            id="line-language"
+                            list="language-options"
+                            value="zh"
+                            aria-label="语言"
+                            placeholder="zh / en"
+                          />
+                          <datalist id="language-options">
+                            <option value="zh">中文</option>
+                            <option value="en">English</option>
+                          </datalist>
+                          <button type="submit" class="button small">查询爻辞</button>
+                        </div>
+                      </form>
+                    </div>
+                    <div id="knowledge-result" class="tab-content">
+                      <div class="empty-tab">按卦号、卦名或爻位查询经典文本。</div>
+                    </div>
+                  </div>
+                </section>
+              </div>
+            </section>
+          </details>
+        </section>
+      </div>
+
+      <div id="tabbar"></div>
+    </div>
+    <script type="module" src="/src/pages/iching.js"></script>
+  </body>
+</html>

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <title>今日运势</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/styles/base.css" />
+    <link rel="stylesheet" href="/styles/tabbar.css" />
+    <link rel="stylesheet" href="/styles/today.css" />
+  </head>
+  <body data-tab="today">
+    <div class="app-page">
+      <main class="app-main">
+        <section class="today-head">
+          <h2 class="page-title">今日运势</h2>
+          <p class="today-date" id="today-date">今日</p>
+          <p class="today-sub">
+            <span>健康 · 爱情 · 财富 · 事业</span>
+            <span>探索今日运势，寻找生活中的启示与方向</span>
+          </p>
+        </section>
+
+        <section class="card overall-card section-gap" aria-label="今日总览">
+          <div class="overall-top">
+            <span class="overall-label">今日综合运</span>
+            <span class="overall-note" id="today-source">每日基础</span>
+          </div>
+          <p id="today-overall" class="overall-text">正在生成今日运势…</p>
+          <div class="overall-accent" id="today-accent" hidden>
+            <span class="overall-keyword" id="today-keyword"></span>
+            <p class="overall-tip" id="today-tip"></p>
+          </div>
+        </section>
+
+        <section
+          class="dimension-grid section-gap"
+          id="dimension-grid"
+          aria-label="四个运势维度"
+        ></section>
+
+        <p class="today-disclaimer">
+          本内容仅供娱乐与自我探索，请勿迷信或照进现实。命运没有标准答案，人生始终由自己书写。
+        </p>
+      </main>
+    </div>
+
+    <div id="tabbar"></div>
+    <script type="module" src="/src/pages/today.js"></script>
+  </body>
+</html>

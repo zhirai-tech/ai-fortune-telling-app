@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <title>决策记录</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/styles/base.css" />
+    <link rel="stylesheet" href="/styles/subpage.css" />
+    <link rel="stylesheet" href="/styles/decision-history.css" />
+    <link rel="stylesheet" href="/styles/tabbar.css" />
+  </head>
+  <body>
+    <div class="app-page library-page">
+      <header id="subpage-bar"></header>
+      <main class="app-main">
+        <div id="decision-records" class="library-list">
+          <p class="empty-state">还没有决策记录。<br />在决策页分析后可以保存。</p>
+        </div>
+      </main>
+    </div>
+    <div id="tabbar"></div>
+    <script type="module" src="/src/pages/decision-history.js"></script>
+  </body>
+</html>

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <title>设置</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/styles/base.css" />
+    <link rel="stylesheet" href="/styles/subpage.css" />
+    <link rel="stylesheet" href="/styles/settings.css" />
+    <link rel="stylesheet" href="/styles/tabbar.css" />
+  </head>
+  <body>
+    <div class="app-page library-page">
+      <header id="subpage-bar"></header>
+      <main class="app-main">
+        <section class="settings-group card">
+          <div class="setting-row">
+            <span>语言</span>
+            <strong>中文</strong>
+          </div>
+          <div class="setting-row">
+            <span>主题</span>
+            <strong>深色</strong>
+          </div>
+        </section>
+
+        <section class="settings-group card section-gap">
+          <button class="setting-action" id="clear-history" type="button">清空测算历史</button>
+          <button class="setting-action" id="clear-favorites" type="button">清空收藏</button>
+          <button class="setting-action" id="clear-chats" type="button">清空对话记录</button>
+          <button class="setting-action danger" id="clear-all" type="button">
+            清空全部本地数据
+          </button>
+        </section>
+
+        <p class="settings-note">所有记录只保存在这台设备。</p>
+      </main>
+    </div>
+
+    <div id="tabbar"></div>
+    <script type="module" src="/src/pages/settings.js"></script>
+  </body>
+</html>

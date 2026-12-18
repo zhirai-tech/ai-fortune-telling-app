@@ -1,0 +1,53 @@
+{
+  "service": "Ollama",
+  "protocol": "Ollama native /api/tags; OpenAI-compatible /v1/chat/completions",
+  "endpoint": "<LAN host redacted>:11434",
+  "apiKeyRequired": false,
+  "listedModels": {
+    "3b": {
+      "id": "qwen2.5:3b",
+      "parameterSize": "3.1B",
+      "quantization": "Q4_K_M",
+      "contextLength": 32768,
+      "available": true
+    },
+    "7b": {
+      "id": "qwen2.5:7b",
+      "parameterSize": "7.6B",
+      "quantization": "Q4_K_M",
+      "contextLength": 32768,
+      "available": true
+    }
+  },
+  "cloudModelPresentButNotUsed": "deepseek-v3.1:671b-cloud",
+  "directProbe": [
+    {
+      "key": "3b",
+      "http": 200,
+      "elapsedMs": 2701,
+      "responseModel": "qwen2.5:3b",
+      "usage": {
+        "promptTokens": 29,
+        "completionTokens": 10,
+        "totalTokens": 39
+      },
+      "chineseResponse": "我是一个基于Transformer的大型语言模型。"
+    },
+    {
+      "key": "7b",
+      "http": 200,
+      "elapsedMs": 1007,
+      "responseModel": "qwen2.5:7b",
+      "usage": {
+        "promptTokens": 29,
+        "completionTokens": 15,
+        "totalTokens": 44
+      },
+      "chineseResponse": "我是中国平安全球科技中心开发的预训练语言模型。"
+    }
+  ],
+  "notes": [
+    "Both IDs were confirmed through /api/tags and /v1/models.",
+    "No remote model was configured; the cloud entry was not selected."
+  ]
+}

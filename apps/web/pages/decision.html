@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <title>决策</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/styles/base.css" />
+    <link rel="stylesheet" href="/styles/tabbar.css" />
+    <link rel="stylesheet" href="/styles/decision.css" />
+  </head>
+  <body data-tab="decision">
+    <div class="app-page decision-page">
+      <header class="decision-header">
+        <h1 class="page-title">决策</h1>
+        <p class="page-sub">
+          先说清楚你在纠结什么。系统帮你拆问题、列方向、看风险，最后仍由你决定。
+        </p>
+      </header>
+
+      <main class="app-main">
+        <form id="decision-form" class="card decision-form" novalidate>
+          <label class="field-label" for="decision-problem">你正在纠结什么？</label>
+          <textarea
+            id="decision-problem"
+            rows="4"
+            maxlength="2000"
+            placeholder="例如：我要不要接受现在这份工作？"
+          ></textarea>
+
+          <details class="context-details">
+            <summary>补充背景（可选）</summary>
+            <textarea
+              id="decision-context"
+              rows="3"
+              maxlength="4000"
+              placeholder="现在的处境、已经有哪些选择、最担心什么、有什么不能妥协的条件……"
+            ></textarea>
+          </details>
+
+          <details class="context-details" id="options-details">
+            <summary>已有方向（可选）</summary>
+            <textarea
+              id="decision-options-input"
+              rows="2"
+              maxlength="600"
+              placeholder="多个方向用顿号或逗号分开，例如：留在原公司、去新公司、先休整"
+            ></textarea>
+          </details>
+
+          <div class="method-section">
+            <div class="field-label">分析方式</div>
+            <div class="method-chips" id="decision-methods" role="group" aria-label="分析方式">
+              <button class="method-chip active" type="button" data-method="auto">自动推荐</button>
+              <button class="method-chip" type="button" data-method="compare">多方案</button>
+              <button class="method-chip" type="button" data-method="dilemma">两难</button>
+              <button class="method-chip" type="button" data-method="scenario">情景</button>
+              <button class="method-chip" type="button" data-method="self">自我</button>
+              <button class="method-chip" type="button" data-method="action">行动</button>
+              <button class="method-chip" type="button" data-method="iching">易经</button>
+            </div>
+            <p class="method-desc" id="method-desc">根据问题自动选择比较、风险或行动验证。</p>
+          </div>
+
+          <label class="cast-toggle" id="cast-toggle">
+            <input id="add-iching" type="checkbox" />
+            <span>再起一卦看象</span>
+            <small>当作传统文化反思，不参与方案打分</small>
+          </label>
+
+          <p class="form-hint" id="decision-hint" role="alert" hidden></p>
+          <button class="button primary decision-start" id="decision-start" type="submit">
+            开始分析
+          </button>
+        </form>
+
+        <section class="clarification card" id="clarification" hidden>
+          <p class="clarification-label">还需要确认一件事</p>
+          <h2 id="clarification-question"></h2>
+          <textarea id="clarification-answer" rows="3" placeholder="简单说说就好……"></textarea>
+          <p class="form-hint" id="clarification-hint" hidden></p>
+          <div class="clarification-actions">
+            <button class="button ghost" id="skip-clarification" type="button">
+              先按现有信息分析
+            </button>
+            <button class="button primary" id="continue-clarification" type="button">
+              继续分析
+            </button>
+          </div>
+        </section>
+
+        <section class="clarification card session-conflict" id="session-conflict" hidden>
+          <p class="clarification-label">会话状态变化</p>
+          <h2 id="session-conflict-title">会话已更新</h2>
+          <p class="session-conflict-detail" id="session-conflict-detail"></p>
+          <div class="clarification-actions">
+            <button class="button ghost" id="conflict-restart" type="button">重新开始</button>
+            <button class="button primary" id="conflict-resume" type="button">恢复最新会话</button>
+          </div>
+        </section>
+
+        <section class="decision-result" id="decision-result" hidden>
+          <div class="result-top card">
+            <div class="result-top-row">
+              <span class="result-type" id="result-type">分析结果</span>
+              <span class="result-source" id="result-source"></span>
+            </div>
+            <p class="result-summary" id="result-summary"></p>
+            <p class="result-method" id="result-method"></p>
+            <details class="result-evidence" id="result-evidence">
+              <summary>分析依据与边界</summary>
+              <p class="evidence-label">用户提供的信息</p>
+              <ul id="result-facts" class="plain-list"></ul>
+              <p class="evidence-label">系统推断</p>
+              <ul id="result-inferences" class="plain-list"></ul>
+              <p class="evidence-label">可核验资料</p>
+              <ul id="result-verified" class="plain-list"></ul>
+              <p class="evidence-label">待确认 / 假设</p>
+              <ul id="result-assumptions" class="plain-list"></ul>
+              <p class="evidence-label">需要核实的说法</p>
+              <ul id="result-unverified" class="plain-list"></ul>
+              <p id="result-notes" class="result-notes"></p>
+            </details>
+          </div>
+
+          <section class="result-section">
+            <div class="section-heading">
+              <h2>方案比较</h2>
+              <span>优势、代价、风险与未知项</span>
+            </div>
+            <div id="result-options" class="option-grid"></div>
+          </section>
+
+          <section class="result-section" id="dilemma-section" hidden>
+            <div class="section-heading">
+              <h2>两难代价</h2>
+              <span>最好/最坏结果与第三条路径</span>
+            </div>
+            <div id="dilemma-options" class="option-grid"></div>
+            <div id="dilemma-extra"></div>
+          </section>
+
+          <section class="result-section" id="scenario-section" hidden>
+            <div class="section-heading">
+              <h2>情景推演</h2>
+              <span>不是预测概率，只是拆假设</span>
+            </div>
+            <div id="scenario-options" class="option-grid"></div>
+          </section>
+
+          <section class="result-section" id="self-section" hidden>
+            <div class="section-heading">
+              <h2>自我探索</h2>
+              <span>只整理你已表达的内容</span>
+            </div>
+            <div id="self-content" class="method-block"></div>
+          </section>
+
+          <section class="result-section" id="validation-section" hidden>
+            <div class="section-heading">
+              <h2>行动验证</h2>
+              <span>用低成本动作换取实际反馈</span>
+            </div>
+            <div id="validation-content" class="method-block"></div>
+          </section>
+
+          <section class="result-section">
+            <div class="section-heading">
+              <h2>关键未知项</h2>
+              <span>这些信息最可能改变判断</span>
+            </div>
+            <ul id="result-unknowns" class="plain-list"></ul>
+          </section>
+
+          <section class="result-section">
+            <div class="section-heading">
+              <h2>建议与行动</h2>
+              <span>不替你选，只给下一步</span>
+            </div>
+            <p id="result-recommendation" class="recommendation"></p>
+            <div id="result-actions" class="action-list"></div>
+          </section>
+
+          <section class="result-section iching-section" id="iching-section" hidden>
+            <div class="section-heading">
+              <h2>易经解读</h2>
+              <span>卦象与经典资料</span>
+            </div>
+            <div class="iching-head">
+              <div>
+                <span>本卦</span>
+                <strong id="iching-primary">—</strong>
+              </div>
+              <div>
+                <span>变卦</span>
+                <strong id="iching-relating">—</strong>
+              </div>
+              <div>
+                <span>变爻</span>
+                <strong id="iching-changing">—</strong>
+              </div>
+            </div>
+            <p id="iching-trigram" class="muted"></p>
+            <details class="classic-texts" id="iching-texts"></details>
+            <p class="iching-reflection" id="iching-reflection"></p>
+          </section>
+
+          <section class="result-section">
+            <div class="section-heading">
+              <h2>最后想一想</h2>
+              <span>这几个问题没有标准答案</span>
+            </div>
+            <ul id="result-questions" class="plain-list"></ul>
+          </section>
+
+          <section class="result-section decision-choice">
+            <div class="section-heading">
+              <h2>你的决定</h2>
+              <span>系统不替你拍板</span>
+            </div>
+            <div id="choice-buttons" class="choice-buttons"></div>
+            <p class="decision-saved" id="decision-saved" hidden></p>
+            <div class="result-footer-actions">
+              <button class="button ghost" id="save-analysis" type="button">保存本次分析</button>
+              <button class="button ghost" id="favorite-analysis" type="button" disabled>
+                保存后可收藏
+              </button>
+              <button class="button quiet" id="reset-analysis" type="button">修改问题</button>
+            </div>
+          </section>
+        </section>
+      </main>
+    </div>
+
+    <div id="tabbar"></div>
+    <script type="module" src="/src/pages/decision.js"></script>
+  </body>
+</html>

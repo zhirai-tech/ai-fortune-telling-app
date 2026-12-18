@@ -1,0 +1,34 @@
+{
+  "modelNotConfigured": {
+    "http": 503,
+    "code": "MODEL_NOT_CONFIGURED",
+    "source": "test suite, no AI env"
+  },
+  "modelUnavailable": {
+    "http": 503,
+    "code": "MODEL_UNAVAILABLE",
+    "elapsedMs": 65,
+    "source": "live API with refused local base URL"
+  },
+  "modelTimeout": {
+    "http": 504,
+    "code": "MODEL_TIMEOUT",
+    "elapsedMs": 1022,
+    "source": "live API with non-responding local base URL; timeout 1000 ms"
+  },
+  "invalidRequest": {
+    "http": 400,
+    "codes": ["INVALID_REQUEST_BODY", "INVALID_CAST_LENGTH"],
+    "source": "test suite and live API smoke"
+  },
+  "unsupportedQuote": {
+    "http": 502,
+    "code": "MODEL_UNSUPPORTED_QUOTE",
+    "examples": ["元亨利贞", "素履，往无咎"]
+  },
+  "hexagramMismatch": {
+    "http": 502,
+    "code": "MODEL_HEXAGRAM_MISMATCH",
+    "examples": ["坤为地", "乾为天"]
+  }
+}

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <title>3D Coin Lab · Three.js 评估演示</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="lab-shell">
+      <header class="lab-head">
+        <div>
+          <p class="eyebrow">EVALUATION ONLY · NOT PRODUCTION</p>
+          <h1>3D 铜钱实验室</h1>
+          <p class="copy">Three.js 真实 3D 硬币 · 独立旋转/空间轨迹/落地面 · 真实后端币面驱动</p>
+        </div>
+        <a class="back-link" href="http://127.0.0.1:3101/">← 返回生产工作台</a>
+      </header>
+
+      <main class="lab-main">
+        <section class="stage-wrap">
+          <canvas id="scene" aria-label="三枚 3D 铜钱投掷演示"></canvas>
+          <div class="stage-overlay">
+            <div class="face-readout" id="face-readout">
+              <span class="readout-title">等待真实币面</span>
+              <span class="readout-copy"
+                >点击下方按钮后请求后端随机起卦；动画结束前不显示结果。</span
+              >
+            </div>
+            <div class="lab-status" id="lab-status" aria-live="polite">准备中…</div>
+          </div>
+        </section>
+
+        <aside class="lab-side">
+          <p class="eyebrow">WHAT THIS PROVES</p>
+          <h2>真实 3D 验证点</h2>
+          <ul>
+            <li>厚度、圆形边缘、方孔、独立正反面纹理</li>
+            <li>PBR 古铜材质、环境光、定向光、接触阴影</li>
+            <li>三枚币独立旋转/弧线/落地面，结果对齐真实 API 币面</li>
+            <li>一键重播只复用保存结果，不重新随机</li>
+          </ul>
+          <div class="lab-actions">
+            <button class="primary" id="toss-button">抛掷三枚 · 调用真实 API</button>
+            <button class="ghost" id="replay-button" disabled>重播动画</button>
+          </div>
+          <div class="lab-result" id="lab-result" hidden></div>
+          <div class="lab-error" id="lab-error" role="alert" hidden></div>
+
+          <div class="lab-note">
+            <strong>当前演示使用程序化几何</strong>
+            <p>
+              没有把外部模型直接塞进生产页面。候选 CC BY 扫描模型需登录下载并附署名；本演示先验证
+              Three.js 渲染、动画和真实 API 绑定。
+            </p>
+          </div>
+          <div class="lab-credit">
+            <p>Three.js r160.1 · MIT</p>
+            <p>
+              候选模型：AyoubBani <em>Chinese Coin</em> · CC BY 4.0；BenP5
+              <em>Chinese coin (Tang dynasty)</em> · CC BY 4.0；Artec 3D <em>Chinese Coin</em> · CC
+              BY 4.0。
+            </p>
+          </div>
+        </aside>
+      </main>
+      <footer class="lab-foot">
+        本页面仅用于技术评估，不替代 http://127.0.0.1:3101/ 的生产起卦工作台。
+      </footer>
+    </div>
+    <script type="module" src="./demo.js"></script>
+  </body>
+</html>

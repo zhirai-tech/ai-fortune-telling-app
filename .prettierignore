@@ -1,0 +1,10 @@
+node_modules/
+dist/
+coverage/
+pnpm-lock.yaml
+tests/.tmp/
+data/
+
+experiments/coin3d/vendor/**
+
+apps/web/vendor/**

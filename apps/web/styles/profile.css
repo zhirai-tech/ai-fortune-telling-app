@@ -1,0 +1,115 @@
+.profile-page .app-main {
+  padding-top: 12px;
+}
+.profile-hero {
+  padding: 4px 2px 10px;
+}
+.profile-hero h1 {
+  font-family: var(--serif);
+  font-size: 32px;
+  margin-top: 2px;
+}
+.profile-hero > p:last-child {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.6;
+  margin-top: 4px;
+}
+.profile-form {
+  display: grid;
+  gap: 9px;
+  padding: 12px;
+}
+.profile-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px 10px;
+  align-items: start;
+}
+.profile-field {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+}
+.profile-field-full {
+  grid-column: 1 / -1;
+}
+.profile-field label {
+  color: var(--text);
+  font-size: 12px;
+}
+.profile-field input,
+.profile-field select {
+  width: 100%;
+  min-width: 0;
+  color: var(--text);
+  background: rgba(12, 19, 29, 0.72);
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  padding: 8px 9px;
+  font-size: 13px;
+  font-family: inherit;
+}
+.profile-field input[type='date'],
+.profile-field input[type='time'] {
+  min-height: 39px;
+}
+.profile-unknown {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+.profile-unknown input {
+  accent-color: var(--gold);
+  width: 14px;
+  height: 14px;
+}
+.profile-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 2px;
+}
+.profile-status {
+  color: var(--gold-light);
+  font-size: 13px;
+  line-height: 1.6;
+}
+.profile-error {
+  color: var(--red);
+  font-size: 13px;
+  line-height: 1.6;
+}
+.profile-privacy {
+  margin-top: 10px;
+  padding: 14px;
+}
+.profile-privacy h2 {
+  font-family: var(--serif);
+  font-size: 20px;
+}
+.profile-privacy p {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.7;
+  margin: 7px 0;
+}
+.profile-privacy .button {
+  margin-top: 4px;
+}
+.button.danger {
+  color: var(--red);
+  border-color: rgba(201, 96, 96, 0.45);
+}
+@media (max-width: 350px) {
+  .profile-grid {
+    grid-template-columns: 1fr;
+  }
+  .profile-field-full {
+    grid-column: auto;
+  }
+}

@@ -1,112 +1,62 @@
-[English](README.md) | [简体中文](README.zh-CN.md) | [个人网站](https://zhirai.cloud)
+[English](README.md) | **简体中文**
 
----
+# AI 算命应用 · yijing-agent
 
-# AI 算命应用
+本地优先的易经、八字与塔罗 Web 应用，可选接入本地 OpenAI 兼容模型进行解读。
 
-## 1) 配置环境变量
+这个仓库从独立的工程基线开始，不复用旧版应用代码或数据库。
 
-把 `.env.docker.example` 复制为 `.env.docker`，填写：
+## 已实现能力
 
-- `SUPABASE_UPSTREAM_URL`：你现有 Supabase 的 Kong/API 根地址  
-  - 如果 Supabase 运行在宿主机，容器里一般用 `http://host.docker.internal:54321`
-- `SUPABASE_ANON_KEY`
-- `SUPABASE_SERVICE_ROLE_KEY`
+- 三枚铜钱六次投掷（18 个币面）的起卦引擎，支持本卦、变卦、动爻、用九/用六
+- 带来源与校验的易经知识数据，HTTP API 提供起卦、知识查询、解读与对话
+- 八字四柱、藏干、五行统计、旺衰与喜用分析、大运/流年/流月
+- 塔罗三张牌抽取、历史记录与本地模型解读（可选）
+- 五标签 H5 应用：今日、测算、对话、决策、我的
+- 决策分析：多轮澄清、方法匹配、本地规则兜底
+- 本地模型通过 OpenAI 兼容协议接入；未配置模型时应用仍可启动，解读会明确提示未配置
 
-## 2) 启动
+## 环境要求
 
-在仓库根目录执行：
+- Node.js **>= 24**
+- pnpm **10.32.1**（见 `packageManager`）
+- 可选：本地 OpenAI 兼容模型服务（例如 Ollama）
+- 可选：Chrome/Chromium（用于浏览器 E2E）
 
-```bash
-docker compose --env-file .env.docker up -d
-```
-
-## 3) 访问
-
-- 前端：`http://localhost:5173`
-- 本地网关（浏览器端 Supabase URL）：`http://localhost:64321`
-
-## 4) 校验
+## 安装与运行
 
 ```bash
-# 期望返回 401 not_authenticated（说明路由打通，本地 functions 被接管）
-curl -i http://localhost:64321/functions/v1/divination
+pnpm install
+pnpm build
+
+# API（默认 3100）
+pnpm start
+
+# UI（默认 3101，代理 /api 到 API）
+pnpm web
 ```
 
-## 清理通用后端数据库（可选）
+模型配置使用服务端环境变量（见 `.env.example`）。API **不会自动加载 `.env`**，请在 shell 或进程管理器中导出。未配置模型时 API 仍可运行，解释性内容会回退到明确的未配置提示；每日运势仍提供确定性基线。
 
-如果你要把“通用后端”里的旧业务数据清掉，再让当前前端从零开始用：
+## 验证
 
-- 仅清业务数据（保留已有用户账号）：[reset_app_data_keep_users.sql](file:///c:/Users/Administrator/Desktop/ZHIRAI-DockerFiles/shared-dev/workspace/yijing_dataset/infra/dev/reset_app_data_keep_users.sql)
-- 全量清理（含用户账号）：[reset_app_data_full.sql](file:///c:/Users/Administrator/Desktop/ZHIRAI-DockerFiles/shared-dev/workspace/yijing_dataset/infra/dev/reset_app_data_full.sql)
-
-# React + TypeScript + Vite
-
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default tseslint.config({
-  extends: [
-    // Remove ...tseslint.configs.recommended and replace with this
-    ...tseslint.configs.recommendedTypeChecked,
-    // Alternatively, use this for stricter rules
-    ...tseslint.configs.strictTypeChecked,
-    // Optionally, add this for stylistic rules
-    ...tseslint.configs.stylisticTypeChecked,
-  ],
-  languageOptions: {
-    // other options...
-    parserOptions: {
-      project: ['./tsconfig.node.json', './tsconfig.app.json'],
-      tsconfigRootDir: import.meta.dirname,
-    },
-  },
-})
+```bash
+pnpm typecheck
+pnpm test
+pnpm build
+pnpm lint
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+本次公开更新前实测：`pnpm test` 56 个测试文件通过（354 项通过，2 项跳过），`pnpm typecheck` 与 `pnpm build` 通过。
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## 许可
 
-export default tseslint.config({
-  extends: [
-    // other configs...
-    // Enable lint rules for React
-    reactX.configs['recommended-typescript'],
-    // Enable lint rules for React DOM
-    reactDom.configs.recommended,
-  ],
-  languageOptions: {
-    // other options...
-    parserOptions: {
-      project: ['./tsconfig.node.json', './tsconfig.app.json'],
-      tsconfigRootDir: import.meta.dirname,
-    },
-  },
-})
-```
+MIT License，详见 [LICENSE](LICENSE) 与 [NOTICE](NOTICE)。第三方依赖仍适用其各自许可证。
 
----
-
-## 作者与联系方式
+## 作者与联系
 
 **ZHIRAI · 智睿科技 · 独立开发者**
 
-- 个人网站：[zhirai.cloud](https://zhirai.cloud)
+- 网站：[zhirai.cloud](https://zhirai.cloud)
 - GitHub：[github.com/zhirai-tech](https://github.com/zhirai-tech)
-- 技术支持：[xtang3125@gmail.com](mailto:xtang3125@gmail.com)
-- 商务合作：[zhirai@zhirai.cloud](mailto:zhirai@zhirai.cloud)
-- 品牌口号：*Build Ideas Into Reality / 把想法变成现实*
-- 版权：© 2026 智睿科技 保留所有权利。
+- 邮箱：[xtang3125@gmail.com](mailto:xtang3125@gmail.com)

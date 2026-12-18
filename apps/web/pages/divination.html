@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <title>测算</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/styles/base.css" />
+    <link rel="stylesheet" href="/styles/tabbar.css" />
+    <link rel="stylesheet" href="/styles/divination.css" />
+  </head>
+  <body data-tab="divination">
+    <div class="app-page divination-page">
+      <header class="method-header">
+        <h1 id="method-title">易经运势</h1>
+        <p class="method-sub">选择一种方式，开始今天的测算。</p>
+      </header>
+
+      <main class="app-main">
+        <section id="method-list" class="method-list" aria-label="测算方式"></section>
+      </main>
+    </div>
+
+    <div id="tabbar"></div>
+    <script type="module" src="/src/pages/divination.js"></script>
+  </body>
+</html>

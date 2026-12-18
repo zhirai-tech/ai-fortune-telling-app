@@ -1,0 +1,115 @@
+.library-page {
+  padding-bottom: calc(96px + env(safe-area-inset-bottom));
+}
+.library-list {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+.library-card {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: rgba(19, 27, 41, 0.74);
+  padding: 13px 14px;
+}
+.library-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  align-items: center;
+}
+.library-question {
+  font-size: 14px;
+  font-weight: 600;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.library-time {
+  color: var(--faint);
+  font-size: 10px;
+  white-space: nowrap;
+}
+.library-name {
+  color: var(--gold-light);
+  font-size: 12px;
+  margin-top: 5px;
+}
+.library-values {
+  color: var(--faint);
+  font-size: 10px;
+  margin-top: 2px;
+}
+.library-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 7px;
+}
+.library-actions button,
+.library-actions a {
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font-size: 11px;
+  padding: 2px 0;
+}
+.library-actions button {
+  color: var(--red);
+}
+
+.favorites-section {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+.library-section-title {
+  color: var(--gold-light);
+  font-family: var(--serif);
+  font-size: 16px;
+  margin: 8px 0 1px;
+}
+
+.legacy-note {
+  color: var(--faint);
+  font-size: 11px;
+  line-height: 1.6;
+  margin: 2px 0 2px;
+}
+
+.favorites-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+.favorites-filter {
+  border: 1px solid var(--line-soft);
+  color: var(--muted);
+  background: rgba(19, 27, 41, 0.58);
+  border-radius: 999px;
+  padding: 6px 11px;
+  font-family: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+.favorites-filter.is-active {
+  color: #16120c;
+  background: linear-gradient(135deg, var(--gold-light), #c9a46d);
+  border-color: transparent;
+  font-weight: 600;
+}
+.library-type {
+  color: var(--gold-light);
+  border: 1px solid rgba(185, 149, 89, 0.3);
+  border-radius: 999px;
+  padding: 2px 7px;
+  font-size: 10px;
+  white-space: nowrap;
+}
+.library-missing {
+  color: var(--red);
+  font-size: 11px;
+  line-height: 1.6;
+  margin-top: 4px;
+}

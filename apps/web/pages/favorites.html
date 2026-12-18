@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <title>收藏</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/styles/base.css" />
+    <link rel="stylesheet" href="/styles/subpage.css" />
+    <link rel="stylesheet" href="/styles/favorites.css" />
+    <link rel="stylesheet" href="/styles/tabbar.css" />
+  </head>
+  <body>
+    <div class="app-page library-page">
+      <header id="subpage-bar"></header>
+      <main class="app-main">
+        <nav class="favorites-filters" id="favorites-filters" aria-label="收藏筛选"></nav>
+        <div id="favorites-list" class="library-list">
+          <p class="empty-state">还没有收藏。</p>
+        </div>
+      </main>
+    </div>
+
+    <div id="tabbar"></div>
+    <script type="module" src="/src/pages/favorites.js"></script>
+  </body>
+</html>

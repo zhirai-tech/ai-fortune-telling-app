@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <title>个人资料</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/styles/base.css" />
+    <link rel="stylesheet" href="/styles/subpage.css" />
+    <link rel="stylesheet" href="/styles/profile.css" />
+    <link rel="stylesheet" href="/styles/tabbar.css" />
+  </head>
+  <body data-tab="me">
+    <div class="app-page profile-page">
+      <header id="subpage-bar"></header>
+      <main class="app-main">
+        <section class="profile-hero">
+          <p class="eyebrow">本机资料</p>
+          <h1>个人资料</h1>
+          <p>仅保存在这台设备，不上传、不登录、不同步。</p>
+        </section>
+
+        <section class="profile-form card">
+          <div class="profile-grid">
+            <div class="profile-field">
+              <label for="profile-name">称呼</label>
+              <input id="profile-name" type="text" maxlength="40" placeholder="例如：小林" />
+            </div>
+            <div class="profile-field">
+              <label for="profile-gender">性别</label>
+              <select id="profile-gender">
+                <option value="unspecified">未填写</option>
+                <option value="female">女</option>
+                <option value="male">男</option>
+              </select>
+            </div>
+            <div class="profile-field">
+              <label for="profile-country">国家/地区</label>
+              <input id="profile-country" type="text" maxlength="80" placeholder="例如：中国" />
+            </div>
+            <div class="profile-field">
+              <label for="profile-birthplace">出生城市</label>
+              <input id="profile-birthplace" type="text" maxlength="80" placeholder="例如：上海" />
+            </div>
+            <div class="profile-field">
+              <label for="profile-birth-date">出生日期</label>
+              <input id="profile-birth-date" type="date" min="1900-01-01" max="2100-12-31" />
+            </div>
+            <div class="profile-field">
+              <label for="profile-birth-time">出生时间</label>
+              <input id="profile-birth-time" type="time" step="60" />
+              <label class="profile-unknown">
+                <input id="profile-time-unknown" type="checkbox" />
+                <span>不清楚时间</span>
+              </label>
+            </div>
+            <div class="profile-field profile-field-full">
+              <label for="profile-timezone">采用时区</label>
+              <select id="profile-timezone">
+                <option value="Asia/Shanghai">中国标准时间 UTC+8</option>
+              </select>
+            </div>
+          </div>
+          <div class="profile-actions">
+            <a class="button ghost" href="/pages/me.html">返回我的</a>
+            <button class="button primary" id="profile-save" type="button">保存到本机</button>
+          </div>
+          <p class="profile-status" id="profile-status" hidden role="status"></p>
+          <p class="profile-error" id="profile-error" hidden role="alert"></p>
+        </section>
+
+        <section class="profile-privacy card">
+          <h2>资料说明</h2>
+          <p>资料只保存在本机浏览器，用于八字等页面的预填；不会上传到服务器。</p>
+          <p>清除个人资料只删除这份档案，不会删除八字、易经、塔罗历史或收藏。</p>
+          <button class="button ghost danger" id="profile-clear" type="button">清除个人资料</button>
+        </section>
+      </main>
+    </div>
+    <div id="tabbar"></div>
+    <script type="module" src="/src/pages/profile.js"></script>
+  </body>
+</html>

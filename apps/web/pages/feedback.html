@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <title>意见反馈</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/styles/base.css" />
+    <link rel="stylesheet" href="/styles/subpage.css" />
+    <link rel="stylesheet" href="/styles/feedback.css" />
+    <link rel="stylesheet" href="/styles/tabbar.css" />
+  </head>
+  <body>
+    <div class="app-page library-page">
+      <header id="subpage-bar"></header>
+      <main class="app-main">
+        <form class="feedback-form" id="feedback-form">
+          <label for="feedback-text">哪里不对，或者你想加什么？</label>
+          <textarea
+            id="feedback-text"
+            rows="6"
+            maxlength="2000"
+            placeholder="直接说就行…"
+          ></textarea>
+          <label for="feedback-contact">联系方式（可选）</label>
+          <input
+            id="feedback-contact"
+            type="text"
+            maxlength="80"
+            placeholder="邮箱 / 微信，方便回复"
+          />
+          <p class="feedback-status" id="feedback-status" hidden></p>
+          <button class="button primary" type="submit">发送反馈</button>
+        </form>
+        <p class="settings-note">提交后会打开你的邮件应用发送给开发者。</p>
+      </main>
+    </div>
+
+    <div id="tabbar"></div>
+    <script type="module" src="/src/pages/feedback.js"></script>
+  </body>
+</html>
