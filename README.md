@@ -1,5 +1,7 @@
 # AI Fortune Telling App · yijing-agent
 
+**English** | [简体中文](README.zh-CN.md) | [Personal Website](https://zhirai.cloud)
+
 A local-first I Ching, BaZi and Tarot web app with optional local-model interpretation.
 This repository started from a clean engineering baseline; it does not reuse the legacy
 application code or its database.

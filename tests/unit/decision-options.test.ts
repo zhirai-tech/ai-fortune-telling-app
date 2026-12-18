@@ -1,4 +1,4 @@
-﻿import { describe, expect, it } from 'vitest';
+import { describe, expect, it } from 'vitest';
 import { buildDecisionOptions } from '../../apps/web/src/core/decision-options.js';
 
 describe('decision option builder', () => {
