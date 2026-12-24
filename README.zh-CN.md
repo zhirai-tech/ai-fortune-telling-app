@@ -14,7 +14,7 @@
 
 前端 React + Vite，AI 走 Supabase Edge Functions。
 
-![AI 算命应用](docs/reports/bazi-layout/core-1366.png)
+![AI 算命应用](docs/reports/stage15/bazi-desktop.png)
 
 ## 功能特性
 
@@ -85,6 +85,7 @@ MIT — see [LICENSE](LICENSE).
 
 ## 更多文档
 
+- [STANDARD.md](STANDARD.md)
 - [docs/architecture/baseline.md](docs/architecture/baseline.md)
 - [docs/api/iching.md](docs/api/iching.md)
 - [docs/api/daily-fortune.md](docs/api/daily-fortune.md)
