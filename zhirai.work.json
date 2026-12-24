@@ -174,8 +174,11 @@
     "TypeScript"
   ],
   "media": {
-    "cover": "docs/reports/bazi-layout/core-1366.png",
-    "screenshots": []
+    "cover": "docs/reports/stage15/bazi-desktop.png",
+    "screenshots": [
+      "docs/reports/stage15/bazi-desktop.png",
+      "docs/reports/stage15c/tarot-result.png"
+    ]
   },
   "links": {
     "repo": "https://github.com/zhirai-tech/ai-fortune-telling-app",
