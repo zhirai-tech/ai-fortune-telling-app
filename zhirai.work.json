@@ -1,0 +1,172 @@
+{
+  "schema": "zhirai.work/1",
+  "slug": "ai-fortune-telling-app",
+  "order": 7,
+  "name": {
+    "zh": "AI 算命应用",
+    "en": "AI Fortune Telling App"
+  },
+  "category": {
+    "zh": "应用",
+    "en": "App"
+  },
+  "version": "",
+  "status": "maintained",
+  "license": "MIT",
+  "tagline": {
+    "zh": "易经与八字排盘加 AI 解读的 Web 应用。",
+    "en": "I Ching and BaZi charting web app with AI interpretations."
+  },
+  "intro": {
+    "zh": [
+      "排盘和解读分开：盘面按传统规则算，解读交给 AI，可以接云端模型，也可以接本地 Ollama。",
+      "前端 React + Vite，AI 走 Supabase Edge Functions。"
+    ],
+    "en": [
+      "Charting and interpretation are separated: the chart follows traditional rules, the reading comes from AI, either a cloud model or a local Ollama.",
+      "React + Vite on the frontend, AI through Supabase Edge Functions."
+    ]
+  },
+  "features": {
+    "zh": [
+      "六爻 / 八字排盘与解读",
+      "可接本地 OpenAI 兼容服务（Ollama）",
+      "多轮追问会话",
+      "带端到端测试脚本"
+    ],
+    "en": [
+      "Liuyao / BaZi charting and interpretation",
+      "Works with a local OpenAI-compatible service (Ollama)",
+      "Multi-turn follow-up sessions",
+      "End-to-end test scripts included"
+    ]
+  },
+  "requirements": {
+    "zh": [
+      [
+        "Node.js",
+        ">= 24"
+      ],
+      [
+        "pnpm",
+        "10.32.1（见 packageManager 字段）"
+      ],
+      [
+        "Git",
+        "需要"
+      ],
+      [
+        "可选",
+        "本地 Ollama，用来做解读和聊天"
+      ],
+      [
+        "端到端测试",
+        "Google Chrome 或 Chromium"
+      ]
+    ],
+    "en": [
+      [
+        "Node.js",
+        ">= 24"
+      ],
+      [
+        "pnpm",
+        "10.32.1 (see the packageManager field)"
+      ],
+      [
+        "Git",
+        "Required"
+      ],
+      [
+        "Optional",
+        "Local Ollama for readings and chat"
+      ],
+      [
+        "E2E tests",
+        "Google Chrome or Chromium"
+      ]
+    ]
+  },
+  "install": {
+    "zh": [
+      {
+        "t": "装依赖",
+        "cmd": "pnpm install"
+      },
+      {
+        "t": "exFAT 磁盘注意",
+        "d": "pnpm 默认的符号链接 store 在 exFAT 上不支持，仓库已经在 .npmrc 里设了 node-linker=hoisted，克隆到 Windows / exFAT 机器时别把 .npmrc 弄丢。"
+      },
+      {
+        "t": "启动",
+        "d": "按仓库 README 的 Run 部分配好环境变量后启动前端。"
+      }
+    ],
+    "en": [
+      {
+        "t": "Install dependencies",
+        "cmd": "pnpm install"
+      },
+      {
+        "t": "exFAT disks",
+        "d": "pnpm's symlinked store is not supported on exFAT; the repository sets node-linker=hoisted in .npmrc, keep that file when cloning onto Windows or exFAT drives."
+      },
+      {
+        "t": "Start",
+        "d": "Configure the environment variables described in the Run section of the repository README, then start the frontend."
+      }
+    ]
+  },
+  "faq": {
+    "zh": [
+      {
+        "q": "pnpm install 在 exFAT 盘上报错？",
+        "a": "pnpm 的符号链接 store 不被 exFAT 支持。仓库已经用 .npmrc 里的 node-linker=hoisted 绕开，保留这个文件就行。"
+      },
+      {
+        "q": "一定要联网调模型吗？",
+        "a": "不一定，可以接本地 OpenAI 兼容服务（比如 Ollama），解读和聊天都走本地。"
+      }
+    ],
+    "en": [
+      {
+        "q": "pnpm install fails on an exFAT drive?",
+        "a": "pnpm's symlinked store is not supported there. The repository works around it with node-linker=hoisted in .npmrc; keep that file."
+      },
+      {
+        "q": "Does it have to call a cloud model?",
+        "a": "No, it can use a local OpenAI-compatible service such as Ollama for both readings and chat."
+      }
+    ]
+  },
+  "updates": [
+    {
+      "date": "2026-12-09",
+      "version": "",
+      "title": "支持接本地 Ollama 做解读",
+      "items": [
+        "云端模型和本地模型二选一",
+        "排盘规则不变，只换解读来源"
+      ]
+    },
+    {
+      "date": "2026-11-22",
+      "version": "",
+      "title": "八字排盘规则校正",
+      "items": [
+        "修正节气交界处的月柱",
+        "补了端到端测试脚本"
+      ]
+    }
+  ],
+  "media": {
+    "cover": "",
+    "screenshots": []
+  },
+  "links": {
+    "repo": "https://github.com/zhirai-tech/ai-fortune-telling-app",
+    "site": "https://zhirai.cloud/#work/ai-fortune-telling-app",
+    "releases": "https://github.com/zhirai-tech/ai-fortune-telling-app/releases"
+  },
+  "updatedAt": "2026-12-09"
+}
