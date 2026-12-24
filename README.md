@@ -14,7 +14,7 @@ Charting and interpretation are separated: the chart follows traditional rules, 
 
 React + Vite on the frontend, AI through Supabase Edge Functions.
 
-![AI Fortune Telling App](docs/reports/bazi-layout/core-1366.png)
+![AI Fortune Telling App](docs/reports/stage15/bazi-desktop.png)
 
 ## Features
 
@@ -85,6 +85,7 @@ ZHIRAI Studio · <https://zhirai.cloud> · [All works](https://zhirai.cloud/#wor
 
 ## More documentation
 
+- [STANDARD.md](STANDARD.md)
 - [docs/architecture/baseline.md](docs/architecture/baseline.md)
 - [docs/api/iching.md](docs/api/iching.md)
 - [docs/api/daily-fortune.md](docs/api/daily-fortune.md)
