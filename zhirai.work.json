@@ -12,6 +12,7 @@
   },
   "version": "",
   "status": "maintained",
+  "access": "free",
   "license": "MIT",
   "tagline": {
     "zh": "易经与八字排盘加 AI 解读的 Web 应用。",
@@ -139,6 +140,9 @@
       }
     ]
   },
+  "knownIssues": [
+    "pnpm 在 exFAT 盘需要保留 .npmrc 里的 node-linker=hoisted"
+  ],
   "updates": [
     {
       "date": "2026-12-09",
@@ -159,6 +163,16 @@
       ]
     }
   ],
+  "platforms": [
+    "Web",
+    "Node.js 24+"
+  ],
+  "stack": [
+    "React",
+    "Vite",
+    "Supabase",
+    "TypeScript"
+  ],
   "media": {
     "cover": "",
     "screenshots": []
@@ -166,7 +180,8 @@
   "links": {
     "repo": "https://github.com/zhirai-tech/ai-fortune-telling-app",
     "site": "https://zhirai.cloud/#work/ai-fortune-telling-app",
-    "releases": "https://github.com/zhirai-tech/ai-fortune-telling-app/releases"
+    "releases": "https://github.com/zhirai-tech/ai-fortune-telling-app/releases",
+    "download": ""
   },
   "updatedAt": "2026-12-09"
 }
